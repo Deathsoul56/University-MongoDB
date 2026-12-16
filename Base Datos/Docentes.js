@@ -1129,6 +1129,374 @@ db.docentes.insertMany([
                 "telescopio": "Very Large Telescope (VLT)"
             }
         ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Frederick Taylor
+    {
+        "rut": "22038728-3",
+        "datos_personales": {
+            "nombre": "Frederick Taylor",
+            "fecha_nacimiento": ISODate("1981-01-16"),
+            "correo": "frederick_taylor@universidad.cl",
+            "telefono": "919410895",
+            "direccion": "Departamento de Industrial"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2018,
+            "departamento": "Industrial",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Industrial",
+            "areas_de_especializacion": ["Industrial"],
+            "categoria": "Investigador Senior"
+        },
+        "cursos": [
+            {
+                "codigo": "IND100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida"
+            },
+            {
+                "codigo": "IND103",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial"
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [7, 8],
+                "codigo": "IND100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 1
+            },
+            {
+                "dia": "Jueves",
+                "bloque_horario": [7, 8],
+                "codigo": "IND100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 2
+            },
+            {
+                "dia": "Viernes",
+                "bloque_horario": [3, 4],
+                "codigo": "IND103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 1
+            }
+        ],
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Tecnologías de la información",
+                "anio": 2022,
+                "revista": "Revista de Industrial",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Emmy Noether
+    {
+        "rut": "19927431-7",
+        "datos_personales": {
+            "nombre": "Emmy Noether",
+            "fecha_nacimiento": ISODate("1960-02-27"),
+            "correo": "emmy_noether@universidad.cl",
+            "telefono": "933356315",
+            "direccion": "Departamento de Matemáticas"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2022,
+            "departamento": "Matemáticas",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo parcial",
+            "grado_academico": "Doctor en Matemáticas",
+            "areas_de_especializacion": ["Matemáticas"],
+            "categoria": "Profesor Invitado"
+        },
+        "cursos": [
+            {
+                "codigo": "MAT100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida"
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida"
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [5, 6],
+                "codigo": "MAT100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 1
+            },
+            {
+                "dia": "Miércoles",
+                "bloque_horario": [5, 6],
+                "codigo": "MAT100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 2
+            },
+            {
+                "dia": "Jueves",
+                "bloque_horario": [3, 4],
+                "codigo": "MAT103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 1
+            },
+            {
+                "dia": "Lunes",
+                "bloque_horario": [1, 2],
+                "codigo": "MAT103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 2
+            }
+        ],
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a las Matemáticas",
+                "anio": 2022,
+                "revista": "Revista de Matemáticas",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Alexander Fleming
+    {
+        "rut": "19853871-K",
+        "datos_personales": {
+            "nombre": "Alexander Fleming",
+            "fecha_nacimiento": ISODate("1965-03-18"),
+            "correo": "alexander_fleming@universidad.cl",
+            "telefono": "919306006",
+            "direccion": "Departamento de Biología"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2017,
+            "departamento": "Biología",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo parcial",
+            "grado_academico": "Doctor en Biología",
+            "areas_de_especializacion": ["Biología"],
+            "categoria": "Profesor Titular"
+        },
+        "cursos": [
+            {
+                "codigo": "BIO100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual"
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario"
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [1, 2],
+                "codigo": "BIO100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 1
+            },
+            {
+                "dia": "Lunes",
+                "bloque_horario": [5, 6],
+                "codigo": "BIO100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 2
+            },
+            {
+                "dia": "Miércoles",
+                "bloque_horario": [3, 4],
+                "codigo": "BIO103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 1
+            }
+        ],
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Biología",
+                "anio": 2022,
+                "revista": "Revista de Biología",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Erwin Schrödinger
+    {
+        "rut": "20130684-1",
+        "datos_personales": {
+            "nombre": "Erwin Schrödinger",
+            "fecha_nacimiento": ISODate("1959-12-24"),
+            "correo": "erwin_schrodinger@universidad.cl",
+            "telefono": "974286694",
+            "direccion": "Departamento de Física"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2010,
+            "departamento": "Física",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo parcial",
+            "grado_academico": "Doctor en Física",
+            "areas_de_especializacion": ["Física"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "FIS100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual"
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida"
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [3, 4],
+                "codigo": "FIS100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 1
+            },
+            {
+                "dia": "Viernes",
+                "bloque_horario": [3, 4],
+                "codigo": "FIS103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 1
+            }
+        ],
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Física",
+                "anio": 2022,
+                "revista": "Revista de Física",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dennis Ritchie
+    {
+        "rut": "20073348-7",
+        "datos_personales": {
+            "nombre": "Dennis Ritchie",
+            "fecha_nacimiento": ISODate("1984-10-09"),
+            "correo": "dennis_ritchie@universidad.cl",
+            "telefono": "928697976",
+            "direccion": "Departamento de Informática"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2022,
+            "departamento": "Informática",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Informática",
+            "areas_de_especializacion": ["Informática"],
+            "categoria": "Profesor Adjunto"
+        },
+        "cursos": [
+            {
+                "codigo": "INF100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida"
+            },
+            {
+                "codigo": "INF103",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario"
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Viernes",
+                "bloque_horario": [7, 8],
+                "codigo": "INF100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 1
+            },
+            {
+                "dia": "Jueves",
+                "bloque_horario": [7, 8],
+                "codigo": "INF100",
+                "anio": 2023,
+                "semestre": 1,
+                "seccion": 2
+            },
+            {
+                "dia": "Lunes",
+                "bloque_horario": [5, 6],
+                "codigo": "INF103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 1
+            },
+            {
+                "dia": "Miércoles",
+                "bloque_horario": [3, 4],
+                "codigo": "INF103",
+                "anio": 2023,
+                "semestre": 2,
+                "seccion": 2
+            }
+        ],
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Programación",
+                "anio": 2022,
+                "revista": "Revista de Informática",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
     }
 ])
 

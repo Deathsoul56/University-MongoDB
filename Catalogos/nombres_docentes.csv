@@ -1,0 +1,69 @@
+nombre,prefijo,tipo
+Ada Lovelace,INF,cientifico
+Alan Turing,INF,cientifico
+Grace Hopper,INF,cientifico
+Charles Babbage,INF,cientifico
+Margaret Hamilton,INF,cientifico
+Tim Berners-Lee,INF,cientifico
+Dennis Ritchie,INF,cientifico
+Linus Torvalds,INF,cientifico
+Galileo Galilei,AST,cientifico
+Johannes Kepler,AST,cientifico
+Carl Sagan,AST,cientifico
+Edwin Hubble,AST,cientifico
+Vera Rubin,AST,cientifico
+Niels Bohr,FIS,cientifico
+Richard Feynman,FIS,cientifico
+Max Planck,FIS,cientifico
+Erwin Schrödinger,FIS,cientifico
+Werner Heisenberg,FIS,cientifico
+James Clerk Maxwell,FIS,cientifico
+Michael Faraday,FIS,cientifico
+Robert Oppenheimer,FIS,cientifico
+Louis Pasteur,BIO,cientifico
+Charles Darwin,BIO,cientifico
+Gregor Mendel,BIO,cientifico
+Alexander Fleming,BIO,cientifico
+Jonas Salk,BIO,cientifico
+Dmitri Mendeléyev,QUI,cientifico
+Antoine Lavoisier,QUI,cientifico
+Linus Pauling,QUI,cientifico
+Emmy Noether,MAT,cientifico
+Carl Friedrich Gauss,MAT,cientifico
+Leonhard Euler,MAT,cientifico
+Bernhard Riemann,MAT,cientifico
+Kurt Gödel,MAT,cientifico
+John von Neumann,MAT,cientifico
+Blaise Pascal,MAT,cientifico
+Katherine Johnson,MAT,cientifico
+Nikola Tesla,IEL,cientifico
+Thomas Edison,IEL,cientifico
+Alexander Graham Bell,IEL,cientifico
+Henry Ford,IND,cientifico
+Frederick Taylor,IND,cientifico
+W. Edwards Deming,IND,cientifico
+Dr. Gregory House,BIO,ficticio
+Dr. James Wilson,BIO,ficticio
+Dr. Lisa Cuddy,BIO,ficticio
+Dr. Robert Chase,BIO,ficticio
+Dr. Allison Cameron,BIO,ficticio
+Dr. Eric Foreman,BIO,ficticio
+Dr. Victor von Doom,IEL,ficticio
+Dr. Emmett Brown,FIS,ficticio
+Dr. Henry Jekyll,QUI,ficticio
+Dr. Victor Frankenstein,BIO,ficticio
+Dr. Moreau,BIO,ficticio
+Dr. Ian Malcolm,MAT,ficticio
+Dr. Alan Grant,BIO,ficticio
+Dr. Ellie Sattler,BIO,ficticio
+Dr. Egon Spengler,FIS,ficticio
+Dr. Raymond Stantz,FIS,ficticio
+Dr. Peter Venkman,FIL,ficticio
+Dr. Indiana Jones,FIL,ficticio
+Dr. Leonard Hofstadter,FIS,ficticio
+Dr. Sheldon Cooper,FIS,ficticio
+Dr. Amy Farrah Fowler,BIO,ficticio
+Dr. Rajesh Koothrappali,AST,ficticio
+Dr. Howard Wolowitz,IEL,ficticio
+Dr. Meredith Grey,BIO,ficticio
+Dr. Derek Shepherd,BIO,ficticio

@@ -402,16 +402,66 @@ def validar_docentes(db, cursos, cat, ruts_alumnos):
         sorted({m for d in docentes for m in claves_invalidas(d)}),
         "Las claves deben ser minúsculas, sin tildes ni espacios.",
     )
+    return {d["rut"] for d in docentes if "rut" in d}, problemas
+
+
+# ============================================================
+# 4. VALIDACIONES DE funcionarios
+# ============================================================
+
+def validar_funcionarios(db, cat, ruts_personas):
+    problemas = 0
+    if "funcionarios" not in db.list_collection_names():
+        return problemas
+    funcionarios = list(db.funcionarios.find({}, {"_id": 0}))
+    etiqueta = lambda f: f"'{f.get('datos_personales', {}).get('nombre')}' (RUT {f.get('rut')})"
+
+    conteo = defaultdict(int)
+    for f in funcionarios:
+        conteo[f.get("rut")] += 1
+    problemas += imprimir_resultado(
+        "funcionarios: RUTs únicos y distintos de alumnos/docentes",
+        [f"RUT '{r}' repetido {n} veces." for r, n in conteo.items() if n > 1]
+        + [f"{etiqueta(f)} comparte RUT con un alumno o docente." for f in funcionarios if f.get("rut") in ruts_personas],
+    )
+    problemas += imprimir_resultado(
+        "funcionarios: RUT con formato y dígito verificador válidos",
+        [f"{etiqueta(f)} tiene un RUT inválido." for f in funcionarios if not C.rut_valido(f.get("rut"))],
+    )
+
+    errores = []
+    for f in funcionarios:
+        dl = f.get("datos_laborales", {})
+        if fuera_de_catalogo(dl.get("cargo"), cat["cargos_funcionario"], nulo_ok=False):
+            errores.append(f"{etiqueta(f)}: cargo '{dl.get('cargo')}' fuera de catálogo.")
+        if fuera_de_catalogo(dl.get("tipo_contrato"), cat["tipos_contrato"], nulo_ok=False):
+            errores.append(f"{etiqueta(f)}: tipo_contrato '{dl.get('tipo_contrato')}' fuera de catálogo.")
+        if fuera_de_catalogo(dl.get("jornada"), cat["dedicaciones"], nulo_ok=False):
+            errores.append(f"{etiqueta(f)}: jornada '{dl.get('jornada')}' fuera de catálogo.")
+        if not dl.get("facultad") or not dl.get("unidad"):
+            errores.append(f"{etiqueta(f)}: falta facultad o unidad.")
+        if fuera_de_catalogo(f.get("datos_personales", {}).get("genero"), cat["generos"], nulo_ok=False):
+            errores.append(f"{etiqueta(f)}: genero fuera de catálogo.")
+        for dia in (f.get("horario") or {}).get("dias") or []:
+            if dia not in cat["dias"]:
+                errores.append(f"{etiqueta(f)}: dia '{dia}' fuera de catálogo.")
+        tel = f.get("datos_personales", {}).get("telefono")
+        if not isinstance(tel, str) or not TELEFONO.fullmatch(tel):
+            errores.append(f"{etiqueta(f)}: telefono {tel!r} no es un string '9XXXXXXXX'.")
+        if not isinstance(dl.get("sueldo"), int) or dl.get("sueldo", 0) <= 0:
+            errores.append(f"{etiqueta(f)}: sueldo inválido {dl.get('sueldo')!r}.")
+    problemas += imprimir_resultado("funcionarios: catálogos, tipos y datos laborales", errores)
+
+    problemas += imprimir_resultado(
+        "funcionarios: claves en snake_case",
+        sorted({m for f in funcionarios for m in claves_invalidas(f)}),
+    )
     return problemas
-
-
-# ============================================================
-# Ejecución principal
-# ============================================================
 
 def cargar_catalogos():
     cat = {n: C.catalogo(n) for n in ("generos", "estados_alumno", "estados_curso", "becas", "fraternidades",
-                                      "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias")}
+                                      "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias",
+                                      "cargos_funcionario", "tipos_contrato")}
     cat["carreras"] = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
     return cat
 
@@ -431,9 +481,10 @@ def main():
 
     cursos, p1 = validar_courses(db)
     ruts_alumnos, p2 = validar_students(db, cursos, cat)
-    p3 = validar_docentes(db, cursos, cat, ruts_alumnos)
+    ruts_docentes, p3 = validar_docentes(db, cursos, cat, ruts_alumnos)
+    p4 = validar_funcionarios(db, cat, ruts_alumnos | ruts_docentes)
 
-    total = p1 + p2 + p3
+    total = p1 + p2 + p3 + p4
     print("\n" + "=" * 60)
     print(f" FIN DE VALIDACIONES - {total} problema(s) en total")
     print("=" * 60)

@@ -10,6 +10,7 @@ Si algo de aquí cambia, cámbialo aquí primero.
 |---|---|---|
 | Catálogo de cursos | `Documentacion/Universidad.xlsx`, hoja `Facultades` | `courses` en Mongo y `Base Datos/Cursos.js` (los genera `SincronizarCursos.py`) |
 | Alumnos y docentes | `Base Datos/Alumnos.js` y `Docentes.js` | `students` y `docentes` en Mongo |
+| Funcionarios | `Base Datos/Funcionarios.js` | `funcionarios` en Mongo |
 | Valores permitidos (deportes, becas, ...) | `Catalogos/*.csv` | |
 | RUTs disponibles | `rut.csv` (no se versiona, está en `.gitignore`) | |
 
@@ -49,6 +50,7 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 | `categorias_docente.csv` | `docentes.datos_academicos.categoria` |
 | `dias.csv` | `docentes.horarios[].dia` |
 | `nombres_alumnos.csv` (`nombre`, `franquicia`) | Pool de nombres temáticos que usa `NuevoAlumno.py` |
+| `nombres_docentes.csv` (`nombre`, `prefijo`, `tipo`) | Pool de docentes que usa `NuevoDocente.py` (científicos y ficticios) |
 | `cargos_funcionario.csv` | `funcionarios.datos_laborales.cargo` |
 | `tipos_contrato.csv` | `funcionarios.datos_laborales.tipo_contrato` |
 
@@ -131,8 +133,8 @@ Las publicaciones usan `tipo_publicacion`.
 
 ### `funcionarios` (colección nueva, esquema propuesto)
 
-Personal administrativo. Todavía no hay datos ni validación: solo la plantilla
-`Plantillas/Funcionario.js` y sus catálogos. El RUT también debe ser único frente a alumnos y docentes.
+Personal administrativo. Hay datos de ejemplo en `Base Datos/Funcionarios.js` y validación en
+`Validaciones.py`; el esquema sigue siendo una propuesta abierta a cambios. El RUT también debe ser único frente a alumnos y docentes.
 
 ```js
 {
@@ -195,6 +197,27 @@ py "script/NuevoAlumno.py" --n 1 --carrera INF --anio-ingreso 2022 --aplicar --c
 `--semestres N` define cuántos semestres cursó (5 cursos por semestre, tomados en orden de código
 de su carrera más tronco común e inglés) y `--seed N` hace el resultado reproducible.
 El detalle del flujo está en `.opencode/skills/agregar-datos/SKILL.md`.
+
+## 9.3 Agregar docentes con el generador
+
+`script/NuevoDocente.py` funciona igual, pero consume `Catalogos/nombres_docentes.csv`
+(científicos famosos y doctores ficticios, con el prefijo del área que dictan):
+
+```
+py "script/NuevoDocente.py" --n 3                             # simulación
+py "script/NuevoDocente.py" --n 2 --tipo cientifico --aplicar
+py "script/NuevoDocente.py" --n 1 --prefijo FIS --aplicar --cargar
+```
+
+Genera cursos de su área (con secciones y modalidad), horarios coherentes con esos cursos y una
+publicación. `--cursos 1|2` y `--anio` controlan la carga docente.
+
+## 9.4 Consultas de agregación
+
+`Base Datos/Consultas.js` reúne 8 consultas de solo lectura sobre el esquema normalizado:
+resumen por carrera, tasa de reprobación por curso, cursos sin demanda, fraternidades y deportes,
+carga docente, qué docente le hizo clase a un alumno (join por código + año + semestre), un reporte
+con `$facet` y dotación/sueldos de funcionarios.
 
 ## 10. Migración al estándar: ya aplicada
 

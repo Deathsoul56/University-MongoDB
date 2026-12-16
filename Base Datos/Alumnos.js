@@ -4929,6 +4929,689 @@ db.students.insertMany([
                 "estado": "Cursando"
             }
         ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Padmé Amidala
+    {
+        "rut": "19106848-3",
+        "datos_personales": {
+            "nombre": "Padmé Amidala",
+            "fecha_nacimiento": ISODate("2004-11-04"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "padme_amidala@gmail.com",
+            "telefono": "938621040"
+        },
+        "datos_academicos": {
+            "carrera": "Licenciatura en Biología",
+            "codigo_carrera": "BIO",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 5.2,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 150,
+            "becas": "Beca Vocación Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.9,
+            "porcentaje_pago_directo": 0.1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "buceo",
+                    "periodos": ["2022-1", "2022-2"]
+                },
+                {
+                    "nombre": "ajedrez electrónico",
+                    "periodos": ["2022-1", "2022-2"]
+                }
+            ],
+            "fraternidad": "Valde de Carnada"
+        },
+        "cursos": [
+            {
+                "codigo": "BIO100",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "BIO102",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "BIO105",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "BIO106",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "BIO107",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "BIO108",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "BIO109",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dinah Lance
+    {
+        "rut": "20241380-3",
+        "datos_personales": {
+            "nombre": "Dinah Lance",
+            "fecha_nacimiento": ISODate("2003-04-27"),
+            "genero": "Femenino",
+            "direccion": "Metrópolis",
+            "correo": "dinah_lance@gmail.com",
+            "telefono": "994419900"
+        },
+        "datos_academicos": {
+            "carrera": "Ingeniería Civil Industrial",
+            "codigo_carrera": "IND",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 6.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 120,
+            "becas": "Beca de Mérito Académico"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "fútbol",
+                    "periodos": ["2021-1", "2021-2"]
+                },
+                {
+                    "nombre": "e-sports",
+                    "periodos": ["2021-1", "2021-2"]
+                }
+            ],
+            "fraternidad": "Los Moluscos Brillantes"
+        },
+        "cursos": [
+            {
+                "codigo": "CBC100",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Reprobado"
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Manchitas
+    {
+        "rut": "19389774-6",
+        "datos_personales": {
+            "nombre": "Manchitas",
+            "fecha_nacimiento": ISODate("2004-02-05"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "manchitas@gmail.com",
+            "telefono": "974330544"
+        },
+        "datos_academicos": {
+            "carrera": "Pedagogía en Ingles",
+            "codigo_carrera": "PIN",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 5.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 120,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": null
+        },
+        "cursos": [
+            {
+                "codigo": "CBC100",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Reprobado"
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2022,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2022,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Natasha Romanoff
+    {
+        "rut": "20008815-8",
+        "datos_personales": {
+            "nombre": "Natasha Romanoff",
+            "fecha_nacimiento": ISODate("2003-12-03"),
+            "genero": "Femenino",
+            "direccion": "Nueva York",
+            "correo": "natasha_romanoff@gmail.com",
+            "telefono": "912401718"
+        },
+        "datos_academicos": {
+            "carrera": "Licenciatura en Astronomía",
+            "codigo_carrera": "AST",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 5.3,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 150,
+            "becas": "Beca Vocación de Profesor"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.9,
+            "porcentaje_pago_directo": 0.1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "tenis",
+                    "periodos": ["2021-1", "2021-2"]
+                },
+                {
+                    "nombre": "carrera de caracoles",
+                    "periodos": ["2021-1", "2021-2"]
+                }
+            ],
+            "fraternidad": "Los Constructores"
+        },
+        "cursos": [
+            {
+                "codigo": "AST100",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "AST102",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "AST103",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "AST104",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "AST105",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "AST106",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "AST107",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "AST108",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "AST109",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Wanda Maximoff
+    {
+        "rut": "21455149-7",
+        "datos_personales": {
+            "nombre": "Wanda Maximoff",
+            "fecha_nacimiento": ISODate("2002-12-17"),
+            "genero": "Masculino",
+            "direccion": "Nueva York",
+            "correo": "wanda_maximoff@gmail.com",
+            "telefono": "914062724"
+        },
+        "datos_academicos": {
+            "carrera": "Artes Musicales",
+            "codigo_carrera": "AMU",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 6.4,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 150,
+            "becas": "Beca Talento Científico"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "boxeo",
+                    "periodos": ["2020-1", "2020-2"]
+                }
+            ],
+            "fraternidad": "Valde de Carnada"
+        },
+        "cursos": [
+            {
+                "codigo": "CBC100",
+                "anio": 2020,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2020,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2020,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2020,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2020,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2020,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2020,
+                "semestre": 2,
+                "seccion": 1,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2020,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2020,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2020,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Brock
+    {
+        "rut": "19927198-9",
+        "datos_personales": {
+            "nombre": "Brock",
+            "fecha_nacimiento": ISODate("2003-02-12"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "brock@gmail.com",
+            "telefono": "990703142"
+        },
+        "datos_academicos": {
+            "carrera": "Ingeniería Civil Mecánica",
+            "codigo_carrera": "MEC",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.2,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 120,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "tenis",
+                    "periodos": ["2021-1", "2021-2"]
+                },
+                {
+                    "nombre": "ajedrez",
+                    "periodos": ["2021-1", "2021-2"]
+                }
+            ],
+            "fraternidad": "Las Industriosas"
+        },
+        "cursos": [
+            {
+                "codigo": "CBC100",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 1,
+                "estado": "Reprobado"
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 2,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2021,
+                "semestre": 1,
+                "seccion": 3,
+                "estado": "Aprobado"
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 3,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2021,
+                "semestre": 2,
+                "seccion": 2,
+                "estado": "Cursando"
+            }
+        ]
     }
 ]);
 

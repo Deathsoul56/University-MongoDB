@@ -9,7 +9,6 @@ Antes de tocar datos, lee `Documentacion/ESTANDARES.md` (fuente de verdad) y el 
 Regla de oro: **todo dato que esté en MongoDB debe quedar también en su archivo `.js` de respaldo**.
 
 ## 1. Alumnos: camino rápido (script)
-
 ```powershell
 py "script/NuevoAlumno.py" --n 3                              # simulación, no escribe nada
 py "script/NuevoAlumno.py" --n 2 --franquicia Marvel --aplicar
@@ -24,6 +23,19 @@ py "script/NuevoAlumno.py" --n 1 --carrera INF --anio-ingreso 2022 --aplicar --c
 
 Si se acaban los nombres del pool, agrega más a `nombres_alumnos.csv` (columnas `nombre,franquicia`),
 respetando una franquicia por lote. Si se acaban los RUTs, agrega más a `rut.csv`.
+
+## 1b. Docentes: camino rápido (script)
+
+```powershell
+py "script/NuevoDocente.py" --n 3                             # simulación
+py "script/NuevoDocente.py" --n 2 --tipo cientifico --aplicar
+py "script/NuevoDocente.py" --n 1 --prefijo FIS --aplicar --cargar
+```
+
+Consume `Catalogos/nombres_docentes.csv` (`nombre,prefijo,tipo`: científicos famosos y doctores
+ficticios como Dr. House o Dr. Doom). El `prefijo` define el área y por tanto los cursos que dicta.
+Genera horarios coherentes con esos cursos y una publicación. Mismas reglas de `--aplicar`/`--cargar`
+y validación posterior.
 
 ## 2. Alumnos y docentes: camino manual (plantillas)
 
@@ -52,11 +64,18 @@ Si renumeras códigos, revisa las referencias en `students.cursos` y `docentes.c
 
 ## 4. Funcionarios
 
-Es una colección nueva (`funcionarios`), con esquema propuesto en `ESTANDARES.md` sección 7.
-Por ahora solo existe la plantilla `Plantillas/Funcionario.js` y los catálogos
-`cargos_funcionario.csv` y `tipos_contrato.csv`. No hay script generador ni validación todavía.
+Colección `funcionarios` (personal administrativo), con datos de ejemplo en
+`Base Datos/Funcionarios.js`, plantilla en `Plantillas/Funcionario.js` y catálogos
+`cargos_funcionario.csv` y `tipos_contrato.csv`. Su esquema (ESTANDARES.md sección 7) aún es una
+propuesta. `CargarDatos.py` y `Validaciones.py` ya la cubren; no hay generador automático todavía.
 
-## 5. Checklist antes de terminar
+## 5. Consultas de ejemplo
+
+`Base Datos/Consultas.js` tiene 8 agregaciones listas para usar sobre el esquema normalizado
+(por carrera, tasa de reprobación, cursos sin demanda, fraternidades, carga docente, join
+alumno-docente, `$facet` y funcionarios). Son de solo lectura.
+
+## 6. Checklist antes de terminar
 
 - [ ] RUT válido (módulo 11) y único frente a alumnos y docentes.
 - [ ] Valores solo de los catálogos; si falta uno legítimo, se agrega al CSV del catálogo.

@@ -22,11 +22,12 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 
 ## Data loading order and destructive operations
 
-1. Load seed data first: `Alumnos.js`, `Docentes.js`, `Cursos.js` (order among them does not matter).
+1. Load seed data first: `Alumnos.js`, `Docentes.js`, `Cursos.js`, `Funcionarios.js` (order among them does not matter). `CargarDatos.py` loads all four without mongosh.
 2. `Docentes.js` ends with `db.docentes.deleteMany({})`, so the `docentes` collection is always empty after the script finishes. Re-running it just repeats the insert-then-wipe cycle. This appears to be intentional for resetting, not a bug.
-3. `University.js` contains only read-only queries and aggregations against the already-loaded data.
-4. `Validaciones.py` checks data consistency across collections and against the standards (course-code gaps, duplicate course names, catalogs, RUT validity/uniqueness, course references, derived credits, etc.). Run it after seeding: `py "script/Validaciones.py"` (add `--db university_test` for a test database). Requires `pymongo`.
-5. `console.js` uses hardcoded `ObjectId` values for `school.students`. Those IDs will only match if you run the file from scratch on a fresh `school` database.
+3. `University.js` and `Consultas.js` contain only read-only queries and aggregations against the already-loaded data (`Consultas.js` has 8 aggregation examples: $group, $lookup, $unwind, $facet).
+4. `Funcionarios.js` follows the same pattern (insertMany + deleteMany at the end) for the `funcionarios` collection.
+5. `Validaciones.py` checks data consistency across collections and against the standards (course-code gaps, duplicate course names, catalogs, RUT validity/uniqueness, course references, derived credits, etc.). Run it after seeding: `py "script/Validaciones.py"` (add `--db university_test` for a test database). Requires `pymongo`.
+6. `console.js` uses hardcoded `ObjectId` values for `school.students`. Those IDs will only match if you run the file from scratch on a fresh `school` database.
 
 ## Sync courses from Excel
 
@@ -69,10 +70,11 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 - `MigrarEstandares.py [--salida DIR | --aplicar]`: one-time migration of the old `.js` format to the standard (dry-run by default).
 - `Plantillas/`: single-document templates to add data by hand (`Alumno.js`, `Docente.js`, `Funcionario.js`). They end with a `deleteMany({})` like the seed files, so remove that line before running them to only insert.
 - `NuevoAlumno.py --n N [--carrera COD] [--franquicia F] [--seed S] [--aplicar] [--cargar]`: generates students from `rut.csv` + `Catalogos/nombres_alumnos.csv` + the catalogs, with coherent courses and derived credits. Dry-run by default; `--aplicar` appends to `Alumnos.js`, `--cargar` also inserts into MongoDB.
+- `NuevoDocente.py --n N [--tipo cientifico|ficticio] [--prefijo PRE] [--seed S] [--aplicar] [--cargar]`: generates docentes from `Catalogos/nombres_docentes.csv` (famous scientists + fictional doctors), with courses of their area, consistent horarios and publicaciones. Same dry-run/apply semantics.
 - `.opencode/skills/agregar-datos/SKILL.md`: step-by-step workflow for adding students/docentes/funcionarios/courses (generator, templates, catalogs, validation checklist).
 - `SincronizarCursos.py`, `SincronizarDataGrip.py`: see below.
 - Root CSVs: `rut.csv` (pool of valid RUTs, git-ignored) and `Docentes.csv` (name + RUT of each docente, kept in sync by the migration). The obsolete `Cursos.csv` was deleted; the Excel is the only source of truth for courses.
-- `funcionarios` (administrative staff) is a NEW collection, only a proposed schema for now: template `Plantillas/Funcionario.js`, catalogs `cargos_funcionario.csv` and `tipos_contrato.csv`. There is no seed data, generator or validation for it yet.
+- `funcionarios` (administrative staff) is a newer collection: seed data in `Base Datos/Funcionarios.js` (4 people), template `Plantillas/Funcionario.js`, catalogs `cargos_funcionario.csv` and `tipos_contrato.csv`, and it is covered by `CargarDatos.py` and `Validaciones.py`. Its schema is still a proposal (ESTANDARES.md section 7).
 
 ## Conventions and quirks
 
