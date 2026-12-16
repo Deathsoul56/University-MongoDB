@@ -1,28 +1,41 @@
 """
 Validaciones de consistencia para la base de datos `university`.
-Ejecutar con: py "Base Datos/Validaciones.py"
+Los estándares que se comprueban están en Documentacion/ESTANDARES.md.
+
+Uso:
+  py "script/Validaciones.py"                     # valida la base `university`
+  py "script/Validaciones.py" --db university_test
 
 Requisitos: pymongo
   py -m pip install pymongo
 """
 
+import argparse
 import re
 import sys
 from collections import defaultdict
+
 from pymongo import MongoClient
 
-# Ajusta la URI si tu MongoDB no está en localhost:27017
+import Comun as C
+
 MONGO_URI = "mongodb://localhost:27017"
 DB_NAME = "university"
 
+CLAVE_VALIDA = re.compile(r"[a-z][a-z0-9_]*")
+TELEFONO = re.compile(r"9\d{8}")
+CAMPOS_CURSO_ALUMNO = {"codigo", "anio", "semestre", "seccion", "estado"}
+CAMPOS_CURSO_DOCENTE = {"codigo", "anio", "semestre", "secciones", "modalidad"}
+CAMPOS_HORARIO = {"dia", "bloque_horario", "codigo", "anio", "semestre", "seccion"}
 
-def conectar():
+
+def conectar(uri, db_name):
     try:
-        client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
+        client = MongoClient(uri, serverSelectionTimeoutMS=5000)
         client.admin.command("ping")
-        return client[DB_NAME]
+        return client[db_name]
     except Exception as e:
-        print(f"ERROR: No se pudo conectar a MongoDB en {MONGO_URI}")
+        print(f"ERROR: No se pudo conectar a MongoDB en {uri}")
         print(f"Detalle: {e}")
         sys.exit(1)
 
@@ -37,6 +50,7 @@ def imprimir_resultado(titulo, errores, consejo=None):
             print(f"  {i}. {e}")
         if consejo:
             print(f"Consejo: {consejo}")
+    return len(errores)
 
 
 def parsear_codigo(codigo):
@@ -47,288 +61,383 @@ def parsear_codigo(codigo):
     return None
 
 
+def claves_invalidas(o, ruta=""):
+    """Claves que no cumplen snake_case sin tildes (recursivo)."""
+    malas = []
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k != "_id" and not CLAVE_VALIDA.fullmatch(k):
+                malas.append(f"{ruta}.{k}" if ruta else k)
+            malas += claves_invalidas(v, f"{ruta}.{k}" if ruta else k)
+    elif isinstance(o, list):
+        for v in o:
+            malas += claves_invalidas(v, ruta + "[]")
+    return malas
+
+
+def fuera_de_catalogo(valor, catalogo, nulo_ok=True):
+    if valor is None:
+        return not nulo_ok
+    return valor not in catalogo
+
+
 # ============================================================
 # 1. VALIDACIONES DE courses
 # ============================================================
 
 def validar_courses(db):
-    cursos = list(db.courses.find({}, {"Código": 1, "Nombre": 1, "Facultad": 1, "Créditos": 1, "_id": 0}))
-    codigos = [c.get("Código") for c in cursos]
+    problemas = 0
+    cursos = list(db.courses.find({}, {"_id": 0}))
+    codigos = [c.get("codigo") for c in cursos]
 
-    # 1.1 Códigos únicos
     conteo = defaultdict(int)
     for c in codigos:
         conteo[c] += 1
-    dup_codes = [f"Código '{c}' repetido {n} veces." for c, n in conteo.items() if n > 1]
-    imprimir_resultado(
+    problemas += imprimir_resultado(
         "courses: códigos únicos",
-        dup_codes,
-        "Elimina o renombra los cursos con código duplicado."
+        [f"Código '{c}' repetido {n} veces." for c, n in conteo.items() if n > 1],
+        "Elimina o renombra los cursos con código duplicado.",
     )
 
-    # 1.2 Formato de código y número >= 100
     formato_invalido = []
     for c in cursos:
-        codigo = c.get("Código")
-        parsed = parsear_codigo(codigo)
+        parsed = parsear_codigo(c.get("codigo"))
         if parsed is None:
-            formato_invalido.append(
-                f"Código '{codigo}' ({c.get('Nombre')}) no cumple el formato LETRAS+NÚMEROS."
-            )
+            formato_invalido.append(f"Código '{c.get('codigo')}' ({c.get('nombre')}) no cumple LETRAS+NÚMEROS.")
         elif parsed[1] < 100:
-            formato_invalido.append(
-                f"Código '{codigo}' ({c.get('Nombre')}) tiene número menor que 100."
-            )
-    imprimir_resultado(
-        "courses: formato de código y número >= 100",
-        formato_invalido,
-        "Todos los códigos deben tener el formato LETRAS+NÚMEROS y el número debe ser >= 100."
+            formato_invalido.append(f"Código '{c.get('codigo')}' ({c.get('nombre')}) tiene número menor que 100.")
+    problemas += imprimir_resultado(
+        "courses: formato de código y número >= 100", formato_invalido,
+        "Todos los códigos deben tener el formato LETRAS+NÚMEROS y el número debe ser >= 100.",
     )
 
-    # 1.3 Sin saltos numéricos por prefijo
     saltos = []
     por_prefijo = defaultdict(list)
     for c in cursos:
-        parsed = parsear_codigo(c.get("Código", ""))
+        parsed = parsear_codigo(c.get("codigo", ""))
         if parsed:
             por_prefijo[parsed[0]].append(parsed[1])
-
     for prefijo, nums in por_prefijo.items():
         nums_unicos = sorted(set(nums))
         if len(nums_unicos) < 2:
             continue
         for i in range(nums_unicos[0], nums_unicos[-1] + 1):
             if i not in nums_unicos:
-                saltos.append(
-                    f"Falta código {prefijo}{i} (prefijo {prefijo}, entre {nums_unicos[0]} y {nums_unicos[-1]})."
-                )
-    imprimir_resultado(
-        "courses: sin saltos numéricos por prefijo",
-        saltos,
-        "Si existe un rango de números para un prefijo, deben existir todos los códigos intermedios."
+                saltos.append(f"Falta código {prefijo}{i} (prefijo {prefijo}, entre {nums_unicos[0]} y {nums_unicos[-1]}).")
+    problemas += imprimir_resultado(
+        "courses: sin saltos numéricos por prefijo", saltos,
+        "Si existe un rango de números para un prefijo, deben existir todos los códigos intermedios.",
     )
 
-    # 1.4 Cursos no repetidos en diferentes facultades
     por_nombre = defaultdict(lambda: {"facultades": set(), "codigos": set()})
     for c in cursos:
-        nombre = c.get("Nombre")
-        por_nombre[nombre]["facultades"].add(c.get("Facultad"))
-        por_nombre[nombre]["codigos"].add(c.get("Código"))
-
-    repetidos = [
-        f"Curso '{nombre}' aparece en facultades: {', '.join(sorted(v['facultades']))} "
-        f"(códigos: {', '.join(sorted(v['codigos']))})."
-        for nombre, v in por_nombre.items()
-        if len(v["facultades"]) > 1
-    ]
-    imprimir_resultado(
+        por_nombre[c.get("nombre")]["facultades"].add(c.get("facultad"))
+        por_nombre[c.get("nombre")]["codigos"].add(c.get("codigo"))
+    problemas += imprimir_resultado(
         "courses: nombres de curso no repetidos entre facultades",
-        repetidos,
-        "Un curso con el mismo nombre debe pertenecer a una sola facultad."
+        [f"Curso '{n}' aparece en facultades: {', '.join(sorted(v['facultades']))} "
+         f"(códigos: {', '.join(sorted(v['codigos']))})."
+         for n, v in por_nombre.items() if len(v["facultades"]) > 1],
+        "Un curso con el mismo nombre debe pertenecer a una sola facultad.",
     )
 
-    # 1.5 Nombres no vacíos y créditos válidos
-    datos_invalidos = []
+    por_depto = defaultdict(list)
     for c in cursos:
-        nombre = c.get("Nombre")
-        if not nombre or str(nombre).strip() == "":
-            datos_invalidos.append(f"Código '{c.get('Código')}' tiene nombre vacío.")
-        creditos = c.get("Créditos")
-        if not isinstance(creditos, (int, float)) or creditos <= 0:
-            datos_invalidos.append(
-                f"Código '{c.get('Código')}' ({nombre}) tiene créditos inválidos: {creditos}."
-            )
-    imprimir_resultado(
-        "courses: nombres y créditos válidos",
-        datos_invalidos,
-        "Todo curso debe tener nombre no vacío y créditos numéricos mayores a 0."
+        por_depto[(c.get("facultad"), c.get("departamento"), c.get("nombre"))].append(c.get("codigo"))
+    problemas += imprimir_resultado(
+        "courses: nombres no repetidos dentro de un departamento",
+        [f"'{n}' ({d}) repetido en {', '.join(cs)}." for (f, d, n), cs in por_depto.items() if len(cs) > 1],
+        "Dos códigos distintos no deberían tener el mismo nombre en el mismo departamento.",
     )
 
-    return set(codigos)
+    invalidos = []
+    for c in cursos:
+        nombre = c.get("nombre")
+        if not nombre or str(nombre).strip() == "":
+            invalidos.append(f"Código '{c.get('codigo')}' tiene nombre vacío.")
+        cred = c.get("creditos")
+        if not isinstance(cred, (int, float)) or cred <= 0:
+            invalidos.append(f"Código '{c.get('codigo')}' ({nombre}) tiene créditos inválidos: {cred}.")
+    problemas += imprimir_resultado(
+        "courses: nombres y créditos válidos", invalidos,
+        "Todo curso debe tener nombre no vacío y créditos numéricos mayores a 0.",
+    )
+
+    problemas += imprimir_resultado(
+        "courses: claves en snake_case",
+        sorted({m for c in cursos for m in claves_invalidas(c)}),
+        "Las claves deben ser minúsculas, sin tildes ni espacios (codigo, creditos, ...).",
+    )
+    return {c["codigo"]: c for c in cursos if "codigo" in c}, problemas
 
 
 # ============================================================
 # 2. VALIDACIONES DE students
 # ============================================================
 
-def validar_students(db, codigos_courses):
-    estudiantes = list(db.students.find(
-        {},
-        {"rut": 1, "datos_personales.nombre": 1, "cursos": 1, "_id": 0}
-    ))
+def validar_students(db, cursos, cat):
+    problemas = 0
+    alumnos = list(db.students.find({}, {"_id": 0}))
+    etiqueta = lambda a: f"'{a.get('datos_personales', {}).get('nombre')}' (RUT {a.get('rut')})"
 
-    # 2.1 RUTs únicos
-    conteo_ruts = defaultdict(list)
-    for e in estudiantes:
-        conteo_ruts[e.get("rut")].append(e.get("datos_personales", {}).get("nombre"))
-    dup_ruts = [
-        f"RUT '{rut}' repetido {len(nombres)} veces ({', '.join(n for n in nombres if n)})."
-        for rut, nombres in conteo_ruts.items()
-        if len(nombres) > 1
-    ]
-    imprimir_resultado(
+    conteo = defaultdict(list)
+    for a in alumnos:
+        conteo[a.get("rut")].append(a.get("datos_personales", {}).get("nombre"))
+    problemas += imprimir_resultado(
         "students: RUTs únicos",
-        dup_ruts,
-        "Cada estudiante debe tener un RUT único."
+        [f"RUT '{r}' repetido {len(n)} veces ({', '.join(x for x in n if x)})." for r, n in conteo.items() if len(n) > 1],
+        "Cada estudiante debe tener un RUT único.",
     )
 
-    # 2.2 Cursos inscritos existen en courses
-    cursos_invalidos = []
-    for e in estudiantes:
-        nombre = e.get("datos_personales", {}).get("nombre")
-        rut = e.get("rut")
-        for curso in e.get("cursos", []):
-            codigo = curso.get("codigo")
-            if codigo not in codigos_courses:
-                cursos_invalidos.append(
-                    f"Estudiante '{nombre}' (RUT {rut}) tiene curso inexistente: {codigo} - {curso.get('nombre')}."
-                )
-    imprimir_resultado(
-        "students: cursos inscritos existen en courses",
-        cursos_invalidos,
-        "Todo curso en students.cursos.codigo debe existir en courses.Código."
+    problemas += imprimir_resultado(
+        "students: RUT con formato y dígito verificador válidos",
+        [f"{etiqueta(a)} tiene un RUT inválido." for a in alumnos if not C.rut_valido(a.get("rut"))],
+        "Formato 12345678-K, sin puntos. Corrige con Comun.corregir_rut.",
     )
 
-    # 2.3 Estados de cursos válidos
-    estados_validos = {"Aprobado", "Reprobado", "Cursando"}
-    estados_invalidos = []
-    for e in estudiantes:
-        nombre = e.get("datos_personales", {}).get("nombre")
-        rut = e.get("rut")
-        for curso in e.get("cursos", []):
-            estado = curso.get("estado")
-            if estado not in estados_validos:
-                estados_invalidos.append(
-                    f"Estudiante '{nombre}' (RUT {rut}) tiene estado '{estado}' en curso {curso.get('codigo')}."
-                )
-    imprimir_resultado(
-        "students: estados de cursos válidos",
-        estados_invalidos,
-        "Los estados permitidos son: Aprobado, Reprobado, Cursando."
+    errores = []
+    for a in alumnos:
+        for c in a.get("cursos") or []:
+            if c.get("codigo") not in cursos:
+                errores.append(f"{etiqueta(a)} tiene curso inexistente: {c.get('codigo')}.")
+    problemas += imprimir_resultado(
+        "students: cursos inscritos existen en courses", errores,
+        "Todo curso en students.cursos.codigo debe existir en courses.codigo.",
     )
 
-    # 2.4 Cursos duplicados en mismo año/semestre para un estudiante
-    duplicados = []
-    for e in estudiantes:
-        rut = e.get("rut")
+    errores = []
+    for a in alumnos:
+        for c in a.get("cursos") or []:
+            extra = set(c) - CAMPOS_CURSO_ALUMNO
+            if extra:
+                errores.append(f"{etiqueta(a)} curso {c.get('codigo')}: campos no permitidos {sorted(extra)}.")
+    problemas += imprimir_resultado(
+        "students: cursos sin datos duplicados de courses", errores,
+        "Solo se guardan codigo, anio, semestre, seccion y estado. El nombre y los créditos salen de courses.",
+    )
+
+    errores = []
+    for a in alumnos:
+        for c in a.get("cursos") or []:
+            if fuera_de_catalogo(c.get("estado"), cat["estados_curso"], nulo_ok=False):
+                errores.append(f"{etiqueta(a)} tiene estado '{c.get('estado')}' en curso {c.get('codigo')}.")
+    problemas += imprimir_resultado(
+        "students: estados de cursos válidos", errores,
+        f"Estados permitidos: {', '.join(cat['estados_curso'])}.",
+    )
+
+    errores = []
+    for a in alumnos:
         vistos = defaultdict(int)
-        for curso in e.get("cursos", []):
-            clave = (curso.get("codigo"), curso.get("año"), curso.get("semestre"))
-            vistos[clave] += 1
-        for (codigo, anio, semestre), count in vistos.items():
-            if count > 1:
-                duplicados.append(
-                    f"Estudiante RUT {rut} tiene {count} veces el curso {codigo} en {anio}-{semestre}."
-                )
-    imprimir_resultado(
-        "students: sin cursos duplicados en mismo año/semestre",
-        duplicados,
-        "Un estudiante no debería tener el mismo curso repetido en el mismo año y semestre."
+        for c in a.get("cursos") or []:
+            vistos[(c.get("codigo"), c.get("anio"), c.get("semestre"))] += 1
+        for (codigo, anio, sem), n in vistos.items():
+            if n > 1:
+                errores.append(f"{etiqueta(a)} tiene {n} veces el curso {codigo} en {anio}-{sem}.")
+    problemas += imprimir_resultado(
+        "students: sin cursos duplicados en mismo año/semestre", errores,
+        "Un estudiante no debería tener el mismo curso repetido en el mismo año y semestre.",
     )
+
+    errores = []
+    for a in alumnos:
+        ingreso = a.get("datos_academicos", {}).get("anio_ingreso")
+        for c in a.get("cursos") or []:
+            if ingreso and c.get("anio") and c["anio"] < ingreso:
+                errores.append(f"{etiqueta(a)} cursó {c['codigo']} en {c['anio']}, antes de su ingreso ({ingreso}).")
+    problemas += imprimir_resultado("students: cursos no anteriores al año de ingreso", errores)
+
+    errores = []
+    for a in alumnos:
+        da = a.get("datos_academicos", {})
+        aprobados = sum(cursos[c["codigo"]]["creditos"] for c in a.get("cursos") or []
+                        if c.get("estado") == "Aprobado" and c.get("codigo") in cursos)
+        if da.get("creditos_aprobados") != aprobados:
+            errores.append(f"{etiqueta(a)}: creditos_aprobados={da.get('creditos_aprobados')}, "
+                           f"suma de cursos aprobados={aprobados}.")
+    problemas += imprimir_resultado(
+        "students: creditos_aprobados coincide con los cursos aprobados", errores,
+        "Es un campo derivado: debe ser la suma de créditos de los cursos Aprobados.",
+    )
+
+    errores = []
+    for a in alumnos:
+        p, da = a.get("datos_personales", {}), a.get("datos_academicos", {})
+        ex, fi = a.get("datos_extracurriculares", {}), a.get("financiamiento", {})
+        if fuera_de_catalogo(p.get("genero"), cat["generos"], nulo_ok=False):
+            errores.append(f"{etiqueta(a)}: genero '{p.get('genero')}' fuera de catálogo.")
+        if fuera_de_catalogo(da.get("estado"), cat["estados_alumno"], nulo_ok=False):
+            errores.append(f"{etiqueta(a)}: estado '{da.get('estado')}' fuera de catálogo.")
+        if fuera_de_catalogo(da.get("becas"), cat["becas"]):
+            errores.append(f"{etiqueta(a)}: beca '{da.get('becas')}' fuera de catálogo.")
+        if fuera_de_catalogo(ex.get("fraternidad"), cat["fraternidades"]):
+            errores.append(f"{etiqueta(a)}: fraternidad '{ex.get('fraternidad')}' fuera de catálogo.")
+        for d in ex.get("deportes") or []:
+            if fuera_de_catalogo(d.get("nombre"), cat["deportes"], nulo_ok=False):
+                errores.append(f"{etiqueta(a)}: deporte '{d.get('nombre')}' fuera de catálogo.")
+        if cat["carreras"].get(da.get("codigo_carrera")) != da.get("carrera"):
+            errores.append(f"{etiqueta(a)}: carrera '{da.get('carrera')}' no corresponde al código "
+                           f"'{da.get('codigo_carrera')}'.")
+        if fi.get("porcentaje_beca") is not None and fi.get("porcentaje_pago_directo") is not None:
+            if abs(fi["porcentaje_beca"] + fi["porcentaje_pago_directo"] - 1) > 1e-9:
+                errores.append(f"{etiqueta(a)}: porcentaje_beca + porcentaje_pago_directo no suma 1.")
+    problemas += imprimir_resultado(
+        "students: valores dentro de los catálogos (Catalogos/*.csv)", errores,
+        "Agrega el valor al catálogo si es legítimo, o corrige el dato.",
+    )
+
+    errores = []
+    for a in alumnos:
+        p, da = a.get("datos_personales", {}), a.get("datos_academicos", {})
+        if not isinstance(p.get("telefono"), str) or not TELEFONO.fullmatch(p["telefono"]):
+            errores.append(f"{etiqueta(a)}: telefono {p.get('telefono')!r} no es un string '9XXXXXXXX'.")
+        pga = da.get("pga")
+        if pga is not None and not (isinstance(pga, (int, float)) and 1.0 <= pga <= 7.0):
+            errores.append(f"{etiqueta(a)}: pga {pga!r} fuera de rango 1.0-7.0.")
+    problemas += imprimir_resultado("students: tipos y rangos (telefono, pga)", errores)
+
+    problemas += imprimir_resultado(
+        "students: claves en snake_case",
+        sorted({m for a in alumnos for m in claves_invalidas(a)}),
+        "Las claves deben ser minúsculas, sin tildes ni espacios (anio_ingreso, pga, ...).",
+    )
+    return {a["rut"] for a in alumnos if "rut" in a}, problemas
 
 
 # ============================================================
 # 3. VALIDACIONES DE docentes
 # ============================================================
 
-def validar_docentes(db, codigos_courses):
-    docentes = list(db.docentes.find(
-        {},
-        {
-            "rut": 1,
-            "datos_personales.nombre": 1,
-            "datos_academicos.departamento": 1,
-            "datos_academicos.categoría": 1,
-            "datos_academicos.categoria": 1,
-            "cursos": 1,
-            "Horarios": 1,
-            "_id": 0
-        }
-    ))
+def validar_docentes(db, cursos, cat, ruts_alumnos):
+    problemas = 0
+    docentes = list(db.docentes.find({}, {"_id": 0}))
+    etiqueta = lambda d: f"'{d.get('datos_personales', {}).get('nombre')}' (RUT {d.get('rut')})"
 
-    # 3.1 RUTs únicos
-    conteo_ruts = defaultdict(list)
+    conteo = defaultdict(list)
     for d in docentes:
-        conteo_ruts[d.get("rut")].append(d.get("datos_personales", {}).get("nombre"))
-    dup_ruts = [
-        f"RUT '{rut}' repetido {len(nombres)} veces ({', '.join(n for n in nombres if n)})."
-        for rut, nombres in conteo_ruts.items()
-        if len(nombres) > 1
-    ]
-    imprimir_resultado(
+        conteo[d.get("rut")].append(d.get("datos_personales", {}).get("nombre"))
+    problemas += imprimir_resultado(
         "docentes: RUTs únicos",
-        dup_ruts,
-        "Cada docente debe tener un RUT único."
+        [f"RUT '{r}' repetido {len(n)} veces ({', '.join(x for x in n if x)})." for r, n in conteo.items() if len(n) > 1],
+        "Cada docente debe tener un RUT único.",
+    )
+    problemas += imprimir_resultado(
+        "docentes: RUT distinto al de cualquier alumno",
+        [f"{etiqueta(d)} comparte RUT con un alumno." for d in docentes if d.get("rut") in ruts_alumnos],
+        "Una persona no puede tener el mismo RUT como alumno y como docente.",
+    )
+    problemas += imprimir_resultado(
+        "docentes: RUT con formato y dígito verificador válidos",
+        [f"{etiqueta(d)} tiene un RUT inválido." for d in docentes if not C.rut_valido(d.get("rut"))],
+        "Formato 12345678-K, sin puntos.",
     )
 
-    # 3.2 Cursos dictados existen en courses
-    cursos_invalidos = []
+    errores = []
     for d in docentes:
-        nombre = d.get("datos_personales", {}).get("nombre")
-        rut = d.get("rut")
-        for curso in d.get("cursos", []):
-            codigo = curso.get("codigo")
-            if codigo not in codigos_courses:
-                cursos_invalidos.append(
-                    f"Docente '{nombre}' (RUT {rut}) dicta curso inexistente: {codigo} - {curso.get('nombre')}."
-                )
-    imprimir_resultado(
-        "docentes: cursos dictados existen en courses",
-        cursos_invalidos,
-        "Todo curso en docentes.cursos.codigo debe existir en courses.Código."
+        for c in d.get("cursos") or []:
+            if c.get("codigo") not in cursos:
+                errores.append(f"{etiqueta(d)} dicta curso inexistente: {c.get('codigo')}.")
+    problemas += imprimir_resultado(
+        "docentes: cursos dictados existen en courses", errores,
+        "Todo curso en docentes.cursos.codigo debe existir en courses.codigo.",
     )
 
-    # 3.3 Horarios consistentes con cursos dictados
-    horarios_inconsistentes = []
+    errores = []
     for d in docentes:
-        nombre = d.get("datos_personales", {}).get("nombre")
-        rut = d.get("rut")
-        cursos_dictados = {c.get("codigo") for c in d.get("cursos", [])}
-        for h in d.get("Horarios", []):
-            curso_horario = h.get("curso")
-            if curso_horario not in cursos_dictados:
-                horarios_inconsistentes.append(
-                    f"Docente '{nombre}' (RUT {rut}) tiene horario para curso {curso_horario} que no dicta."
-                )
-    imprimir_resultado(
-        "docentes: horarios consistentes con cursos dictados",
-        horarios_inconsistentes,
-        "Cada entrada de Horarios.curso debe coincidir con algún docentes.cursos.codigo."
+        for c in d.get("cursos") or []:
+            extra = set(c) - CAMPOS_CURSO_DOCENTE
+            if extra:
+                errores.append(f"{etiqueta(d)} curso {c.get('codigo')}: campos no permitidos {sorted(extra)}.")
+            if c.get("secciones") is not None and not isinstance(c["secciones"], list):
+                errores.append(f"{etiqueta(d)} curso {c.get('codigo')}: secciones debe ser lista o null.")
+        for h in d.get("horarios") or []:
+            extra = set(h) - CAMPOS_HORARIO
+            if extra:
+                errores.append(f"{etiqueta(d)} horario {h.get('codigo')}: campos no permitidos {sorted(extra)}.")
+    problemas += imprimir_resultado(
+        "docentes: estructura de cursos y horarios", errores,
+        "cursos: codigo, anio, semestre, secciones (lista), modalidad. horarios: ver ESTANDARES.md.",
     )
 
-    # 3.4 Datos académicos mínimos
-    datos_invalidos = []
+    errores = []
     for d in docentes:
-        nombre = d.get("datos_personales", {}).get("nombre", "(sin nombre)")
+        dictados = {(c.get("codigo"), c.get("anio"), c.get("semestre")): c.get("secciones") for c in d.get("cursos") or []}
+        for h in d.get("horarios") or []:
+            clave = (h.get("codigo"), h.get("anio"), h.get("semestre"))
+            if clave not in dictados:
+                errores.append(f"{etiqueta(d)} tiene horario de {clave[0]} {clave[1]}-{clave[2]} que no dicta.")
+            elif dictados[clave] is not None and h.get("seccion") not in dictados[clave]:
+                errores.append(f"{etiqueta(d)}: horario de {clave[0]} sección {h.get('seccion')} "
+                               f"no está en sus secciones {dictados[clave]}.")
+    problemas += imprimir_resultado(
+        "docentes: horarios consistentes con cursos dictados", errores,
+        "Cada horario debe coincidir con un curso de docentes.cursos (codigo, anio, semestre, seccion).",
+    )
+
+    errores = []
+    for d in docentes:
         da = d.get("datos_academicos", {})
         if not da.get("departamento") or str(da.get("departamento")).strip() == "":
-            datos_invalidos.append(f"Docente '{nombre}' no tiene departamento.")
-        if not da.get("categoría") and not da.get("categoria"):
-            datos_invalidos.append(f"Docente '{nombre}' no tiene categoría.")
-    imprimir_resultado(
-        "docentes: departamento y categoría presentes",
-        datos_invalidos,
-        "Todo docente debe tener departamento y categoría definidos."
+            errores.append(f"{etiqueta(d)} no tiene departamento.")
+        if fuera_de_catalogo(da.get("categoria"), cat["categorias_docente"], nulo_ok=False):
+            errores.append(f"{etiqueta(d)}: categoria '{da.get('categoria')}' fuera de catálogo.")
+        if fuera_de_catalogo(da.get("dedicacion"), cat["dedicaciones"], nulo_ok=False):
+            errores.append(f"{etiqueta(d)}: dedicacion '{da.get('dedicacion')}' fuera de catálogo.")
+        for c in d.get("cursos") or []:
+            if fuera_de_catalogo(c.get("modalidad"), cat["modalidades"], nulo_ok=False):
+                errores.append(f"{etiqueta(d)}: modalidad '{c.get('modalidad')}' fuera de catálogo.")
+        for h in d.get("horarios") or []:
+            if fuera_de_catalogo(h.get("dia"), cat["dias"], nulo_ok=False):
+                errores.append(f"{etiqueta(d)}: dia '{h.get('dia')}' fuera de catálogo.")
+        tel = d.get("datos_personales", {}).get("telefono")
+        if not isinstance(tel, str) or not TELEFONO.fullmatch(tel):
+            errores.append(f"{etiqueta(d)}: telefono {tel!r} no es un string '9XXXXXXXX'.")
+    problemas += imprimir_resultado(
+        "docentes: departamento, catálogos y teléfono", errores,
+        "Agrega el valor al catálogo si es legítimo, o corrige el dato.",
     )
+
+    problemas += imprimir_resultado(
+        "docentes: claves en snake_case",
+        sorted({m for d in docentes for m in claves_invalidas(d)}),
+        "Las claves deben ser minúsculas, sin tildes ni espacios.",
+    )
+    return problemas
 
 
 # ============================================================
 # Ejecución principal
 # ============================================================
 
+def cargar_catalogos():
+    cat = {n: C.catalogo(n) for n in ("generos", "estados_alumno", "estados_curso", "becas", "fraternidades",
+                                      "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias")}
+    cat["carreras"] = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
+    return cat
+
+
 def main():
-    db = conectar()
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description="Valida la consistencia de la base de datos.")
+    ap.add_argument("--db", default=DB_NAME, help=f"Base a validar. Por defecto: {DB_NAME}.")
+    ap.add_argument("--uri", default=MONGO_URI)
+    args = ap.parse_args()
+
+    db = conectar(args.uri, args.db)
+    cat = cargar_catalogos()
     print("=" * 60)
-    print(" VALIDACIONES DE CONSISTENCIA - UNIVERSITY")
+    print(f" VALIDACIONES DE CONSISTENCIA - {args.db}")
     print("=" * 60)
 
-    codigos_courses = validar_courses(db)
-    validar_students(db, codigos_courses)
-    validar_docentes(db, codigos_courses)
+    cursos, p1 = validar_courses(db)
+    ruts_alumnos, p2 = validar_students(db, cursos, cat)
+    p3 = validar_docentes(db, cursos, cat, ruts_alumnos)
 
+    total = p1 + p2 + p3
     print("\n" + "=" * 60)
-    print(" FIN DE VALIDACIONES")
+    print(f" FIN DE VALIDACIONES - {total} problema(s) en total")
     print("=" * 60)
+    sys.exit(1 if total else 0)
 
 
 if __name__ == "__main__":

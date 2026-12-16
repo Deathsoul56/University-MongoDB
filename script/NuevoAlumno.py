@@ -1,0 +1,195 @@
+"""
+Genera alumnos nuevos y los agrega a `Base Datos/Alumnos.js` (el respaldo).
+
+Consume:
+  - `rut.csv`: RUTs válidos no usados por alumnos ni docentes.
+  - `Catalogos/nombres_alumnos.csv`: nombres temáticos (Bob Esponja, Marvel, DC).
+  - `Catalogos/*.csv`: carreras, becas, fraternidades, deportes, géneros.
+  - `Base Datos/Cursos.js`: los cursos que cursa cada alumno (por prefijo de su carrera).
+
+Uso:
+  py "script/NuevoAlumno.py" --n 3                              # simulación: solo muestra los alumnos
+  py "script/NuevoAlumno.py" --n 2 --franquicia Marvel --aplicar
+  py "script/NuevoAlumno.py" --n 1 --carrera INF --anio-ingreso 2022 --aplicar --cargar
+  py "script/NuevoAlumno.py" --n 1 --seed 7 --aplicar           # reproducible
+
+Por defecto NO escribe nada. `--aplicar` actualiza Alumnos.js; `--cargar` además inserta en MongoDB.
+Después de aplicar conviene validar: py "script/Validaciones.py".
+"""
+
+import argparse
+import random
+import sys
+import unicodedata
+from datetime import date, timedelta
+
+import Comun as C
+
+DIRECCIONES = {
+    "Bob Esponja": "Fondo de Bikini",
+    "Marvel": "Nueva York",
+    "DC": "Metrópolis",
+}
+DOMINIO_CORREO = "gmail.com"
+
+
+def slug(nombre):
+    s = unicodedata.normalize("NFD", nombre).encode("ascii", "ignore").decode().lower()
+    return "_".join("".join(ch for ch in s if ch.isalnum() or ch == " ").split())
+
+
+class Generador:
+    def __init__(self, args):
+        self.rnd = random.Random(args.seed)
+        self.args = args
+        self.alumnos, self.pre, self.post = C.leer_js(C.DIR_JS / "Alumnos.js")
+        docentes, _, _ = C.leer_js(C.DIR_JS / "Docentes.js")
+        self.ruts_usados = {a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
+        self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
+        self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
+        self.carreras = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
+        self.becas = C.catalogo("becas")
+        self.fraternidades = C.catalogo("fraternidades")
+        self.deportes = C.catalogo("deportes")
+        self.generos = C.catalogo("generos")
+        pool = [f["rut"].strip() for f in C.leer_csv(C.RAIZ / "rut.csv")]
+        self.ruts_libres = [r for r in dict.fromkeys(pool) if r not in self.ruts_usados and C.rut_valido(r)]
+        nombres = C.leer_csv(C.DIR_CATALOGOS / "nombres_alumnos.csv")
+        if args.franquicia:
+            nombres = [n for n in nombres if n["franquicia"].lower() == args.franquicia.lower()]
+            if not nombres:
+                sys.exit(f"No hay nombres de la franquicia '{args.franquicia}'. "
+                         f"Disponibles: {sorted({n['franquicia'] for n in C.leer_csv(C.DIR_CATALOGOS / 'nombres_alumnos.csv')})}")
+        self.nombres_libres = [n for n in nombres if n["nombre"] not in self.nombres_usados]
+        self.rnd.shuffle(self.nombres_libres)
+
+    def cursos_de_carrera(self, codigo_carrera):
+        """Cursos de la carrera en orden de código, más tronco común e idiomas."""
+        prefijos = (codigo_carrera, "CBC", "CIC", "ENG")
+        return [c for c in self.cursos if c["codigo"][:3] in prefijos]
+
+    def generar_cursos(self, codigo_carrera, anio_ingreso, semestres):
+        disponibles = self.cursos_de_carrera(codigo_carrera)
+        por_semestre = 5
+        elegidos = disponibles[:semestres * por_semestre]
+        cursos = []
+        for i, curso in enumerate(elegidos):
+            n_semestre = i // por_semestre
+            ultimo = n_semestre == semestres - 1
+            if ultimo:
+                estado = "Cursando"
+            else:
+                estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
+            cursos.append({
+                "codigo": curso["codigo"],
+                "anio": anio_ingreso + n_semestre // 2,
+                "semestre": n_semestre % 2 + 1,
+                "seccion": self.rnd.randint(1, 3),
+                "estado": estado,
+            })
+        return cursos
+
+    def generar(self):
+        a = self.args
+        if not self.ruts_libres:
+            sys.exit("No quedan RUTs libres en rut.csv.")
+        if not self.nombres_libres:
+            sys.exit("No quedan nombres libres en Catalogos/nombres_alumnos.csv (agrega más o cambia de franquicia).")
+        if a.carrera and a.carrera not in self.carreras:
+            sys.exit(f"Carrera '{a.carrera}' no existe. Disponibles: {sorted(self.carreras)}")
+
+        persona = self.nombres_libres.pop(0)
+        nombre = persona["nombre"]
+        rut = self.ruts_libres.pop(0)
+        codigo_carrera = a.carrera or self.rnd.choice(sorted(self.carreras))
+        anio_ingreso = a.anio_ingreso or self.rnd.randint(2020, 2022)
+        semestres = a.semestres
+        cursos = self.generar_cursos(codigo_carrera, anio_ingreso, semestres)
+        creditos = {c["codigo"]: c["creditos"] for c in self.cursos}
+        aprobados = sum(creditos[c["codigo"]] for c in cursos if c["estado"] == "Aprobado")
+
+        beca = self.rnd.choice(self.becas + [None]) if self.rnd.random() < 0.7 else None
+        porcentaje_beca = round(self.rnd.uniform(0.3, 0.9), 1) if beca else 0
+        nacimiento = date(anio_ingreso - 18, 1, 1) + timedelta(days=self.rnd.randint(0, 364))
+        deportes = []
+        for nombre_deporte in self.rnd.sample(self.deportes, self.rnd.randint(0, 2)):
+            periodos = [f"{anio_ingreso}-{s}" for s in range(1, semestres + 1)]
+            deportes.append({"nombre": nombre_deporte, "periodos": periodos})
+
+        alumno = {
+            "rut": rut,
+            "datos_personales": {
+                "nombre": nombre,
+                "fecha_nacimiento": C.ISODate(nacimiento.isoformat()),
+                "genero": self.rnd.choice(self.generos),
+                "direccion": f"{DIRECCIONES.get(persona['franquicia'], 'Fondo de Bikini')}",
+                "correo": f"{slug(nombre)}@{DOMINIO_CORREO}",
+                "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
+            },
+            "datos_academicos": {
+                "carrera": self.carreras[codigo_carrera],
+                "codigo_carrera": codigo_carrera,
+                "anio_ingreso": anio_ingreso,
+                "estado": "Alumno Activo",
+                "pga": round(self.rnd.uniform(4.0, 6.8), 1) if aprobados else None,
+                "cambios_carrera": None,
+                "cambios_universidad": None,
+                "asignaturas_convalidadas": None,
+                "creditos_aprobados": aprobados,
+                "becas": beca,
+            },
+            "financiamiento": {
+                "porcentaje_beca": porcentaje_beca,
+                "porcentaje_pago_directo": round(1 - porcentaje_beca, 1),
+                "cuotas_impagas": 0,
+            },
+            "datos_extracurriculares": {
+                "deportes": deportes or None,
+                "fraternidad": self.rnd.choice(self.fraternidades) if self.rnd.random() < 0.6 else None,
+            },
+            "cursos": cursos,
+        }
+        assert C.rut_valido(rut) and rut not in self.ruts_usados
+        return alumno
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--n", type=int, default=1, help="Cantidad de alumnos a generar. Por defecto: 1.")
+    ap.add_argument("--carrera", help="Código de carrera (INF, BIO, ...). Por defecto: aleatoria.")
+    ap.add_argument("--anio-ingreso", type=int, help="Año de ingreso. Por defecto: aleatorio 2020-2022.")
+    ap.add_argument("--semestres", type=int, default=2, help="Semestres cursados. Por defecto: 2.")
+    ap.add_argument("--franquicia", help="Filtra los nombres por franquicia (Bob Esponja, Marvel, DC).")
+    ap.add_argument("--seed", type=int, help="Semilla aleatoria, para reproducir el mismo resultado.")
+    ap.add_argument("--aplicar", action="store_true", help="Escribe los alumnos en Alumnos.js.")
+    ap.add_argument("--cargar", action="store_true", help="Además inserta los alumnos en MongoDB (requiere --aplicar).")
+    ap.add_argument("--db", default="university", help="Base de destino si usas --cargar.")
+    args = ap.parse_args()
+
+    gen = Generador(args)
+    nuevos = [gen.generar() for _ in range(args.n)]
+    for a in nuevos:
+        p, da = a["datos_personales"], a["datos_academicos"]
+        print(f"\n{p['nombre']} ({a['rut']}) - {da['carrera']} {da['anio_ingreso']}, "
+              f"{len(a['cursos'])} cursos, {da['creditos_aprobados']} créditos aprobados")
+        print(C.serializar(a, 1))
+
+    if not args.aplicar:
+        print("\n[SIMULACIÓN] No se escribió nada. Usa --aplicar para guardar en Alumnos.js.")
+        return
+
+    C.escribir_js(C.DIR_JS / "Alumnos.js", gen.alumnos + nuevos, gen.pre, gen.post,
+                  lambda d: d["datos_personales"]["nombre"])
+    print(f"\nAlumnos.js actualizado: {len(gen.alumnos) + len(nuevos)} alumnos.")
+
+    if args.cargar:
+        from CargarDatos import a_bson
+        from pymongo import MongoClient
+        db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
+        db.students.insert_many([a_bson(a) for a in nuevos])
+        print(f"{args.db}.students: {len(nuevos)} alumnos insertados.")
+
+
+if __name__ == "__main__":
+    main()

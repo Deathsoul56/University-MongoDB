@@ -89,10 +89,10 @@ def cargar_cursos_desde_excel(ruta_excel):
                 continue
 
             cursos.append({
-                "Código": codigo,
-                "Nombre": nombre,
-                "Facultad": facultad,
-                "Departamento": departamento,
+                "codigo": codigo,
+                "nombre": nombre,
+                "facultad": facultad,
+                "departamento": departamento,
             })
 
     return cursos
@@ -101,7 +101,7 @@ def cargar_cursos_desde_excel(ruta_excel):
 def detectar_duplicados_excel(cursos):
     conteo = defaultdict(list)
     for c in cursos:
-        conteo[c["Código"]].append(c)
+        conteo[c["codigo"]].append(c)
     return {k: v for k, v in conteo.items() if len(v) > 1}
 
 
@@ -120,12 +120,12 @@ def construir_cursos_finales(cursos_excel, actuales, default_credits=30):
     """Combina los datos del Excel con los créditos actuales de MongoDB."""
     cursos_finales = []
     for curso_excel in cursos_excel:
-        codigo = curso_excel["Código"]
+        codigo = curso_excel["codigo"]
         curso_final = dict(curso_excel)
-        if codigo in actuales and isinstance(actuales[codigo].get("Créditos"), (int, float)):
-            curso_final["Créditos"] = actuales[codigo]["Créditos"]
+        if codigo in actuales and isinstance(actuales[codigo].get("creditos"), (int, float)):
+            curso_final["creditos"] = actuales[codigo]["creditos"]
         else:
-            curso_final["Créditos"] = default_credits
+            curso_final["creditos"] = default_credits
         cursos_finales.append(curso_final)
     return cursos_finales
 
@@ -150,11 +150,11 @@ def escribir_cursos_js(cursos, ruta_salida):
     for i, c in enumerate(cursos):
         sufijo = "," if i < len(cursos) - 1 else ""
         lineas.append("{")
-        lineas.append(f'  "Código": "{escapar(c["Código"])}",')
-        lineas.append(f'  "Nombre": "{escapar(c["Nombre"])}",')
-        lineas.append(f'  "Facultad": "{escapar(c["Facultad"])}",')
-        lineas.append(f'  "Departamento": "{escapar(c["Departamento"])}",')
-        lineas.append(f'  "Créditos": {c["Créditos"]}')
+        lineas.append(f'  "codigo": "{escapar(c["codigo"])}",')
+        lineas.append(f'  "nombre": "{escapar(c["nombre"])}",')
+        lineas.append(f'  "facultad": "{escapar(c["facultad"])}",')
+        lineas.append(f'  "departamento": "{escapar(c["departamento"])}",')
+        lineas.append(f'  "creditos": {c["creditos"]}')
         lineas.append("}" + sufijo)
 
     lineas.extend([
@@ -168,8 +168,8 @@ def escribir_cursos_js(cursos, ruta_salida):
 
 def preparar_cambios(db, cursos_excel, delete_missing=False, default_credits=30):
     """Calcula las diferencias entre Excel y MongoDB. Retorna (a_insertar, a_actualizar, a_eliminar, actuales)."""
-    excel_by_code = {c["Código"]: c for c in cursos_excel}
-    actuales = {c["Código"]: c for c in db.courses.find({}, {"_id": 0})}
+    excel_by_code = {c["codigo"]: c for c in cursos_excel}
+    actuales = {c["codigo"]: c for c in db.courses.find({}, {"_id": 0})}
 
     a_insertar = []
     a_actualizar = []
@@ -177,12 +177,12 @@ def preparar_cambios(db, cursos_excel, delete_missing=False, default_credits=30)
     for codigo, curso_excel in excel_by_code.items():
         if codigo not in actuales:
             curso_nuevo = dict(curso_excel)
-            curso_nuevo["Créditos"] = default_credits
+            curso_nuevo["creditos"] = default_credits
             a_insertar.append(curso_nuevo)
         else:
             actual = actuales[codigo]
             cambios = {}
-            for campo in ["Nombre", "Facultad", "Departamento"]:
+            for campo in ["nombre", "facultad", "departamento"]:
                 if actual.get(campo) != curso_excel.get(campo):
                     cambios[campo] = curso_excel[campo]
             if cambios:
@@ -210,7 +210,7 @@ def mostrar_reporte(a_insertar, a_actualizar, a_eliminar, solo_mongodb, actuales
     if a_insertar:
         print("\n--- Cursos a insertar ---")
         for c in a_insertar:
-            print(f"  {c['Código']}: {c['Nombre']} ({c['Facultad']} - {c['Departamento']})")
+            print(f"  {c['codigo']}: {c['nombre']} ({c['facultad']} - {c['departamento']})")
 
     if a_actualizar:
         print("\n--- Cursos a actualizar ---")
@@ -223,7 +223,7 @@ def mostrar_reporte(a_insertar, a_actualizar, a_eliminar, solo_mongodb, actuales
         print("\n--- Cursos a eliminar ---")
         for codigo in sorted(a_eliminar):
             actual = actuales[codigo]
-            print(f"  {codigo}: {actual.get('Nombre')} ({actual.get('Facultad')} - {actual.get('Departamento')})")
+            print(f"  {codigo}: {actual.get('nombre')} ({actual.get('facultad')} - {actual.get('departamento')})")
 
         rotas = detectar_referencias_rotas(db, a_eliminar)
         if rotas:
@@ -236,7 +236,7 @@ def mostrar_reporte(a_insertar, a_actualizar, a_eliminar, solo_mongodb, actuales
         print("\n--- Cursos solo en MongoDB (no están en el Excel) ---")
         for codigo in sorted(solo_mongodb):
             actual = actuales[codigo]
-            print(f"  {codigo}: {actual.get('Nombre')} ({actual.get('Facultad')} - {actual.get('Departamento')})")
+            print(f"  {codigo}: {actual.get('nombre')} ({actual.get('facultad')} - {actual.get('departamento')})")
 
 
 def sincronizar(db, cursos_excel, delete_missing=False, dry_run=False, default_credits=30):
@@ -245,7 +245,7 @@ def sincronizar(db, cursos_excel, delete_missing=False, dry_run=False, default_c
         print("ERROR: Hay códigos duplicados en el Excel. Corrígelos antes de continuar.")
         for codigo, items in sorted(duplicados.items()):
             for item in items:
-                print(f"  {codigo}: {item['Nombre']} ({item['Facultad']} - {item['Departamento']})")
+                print(f"  {codigo}: {item['nombre']} ({item['facultad']} - {item['departamento']})")
         return None
 
     a_insertar, a_actualizar, a_eliminar, solo_mongodb, actuales = preparar_cambios(
@@ -269,12 +269,12 @@ def aplicar_cambios(db, a_insertar, a_actualizar, a_eliminar):
         print(f"Insertados {len(a_insertar)} cursos.")
 
     for codigo, cambios, _, _ in a_actualizar:
-        db.courses.update_one({"Código": codigo}, {"$set": cambios})
+        db.courses.update_one({"codigo": codigo}, {"$set": cambios})
     if a_actualizar:
         print(f"Actualizados {len(a_actualizar)} cursos.")
 
     if a_eliminar:
-        result = db.courses.delete_many({"Código": {"$in": a_eliminar}})
+        result = db.courses.delete_many({"codigo": {"$in": a_eliminar}})
         print(f"Eliminados {result.deleted_count} cursos.")
 
 
@@ -346,13 +346,13 @@ def main():
     db = conectar_db()
 
     if args.mongo_only:
-        excel_by_code = {c["Código"]: c for c in cursos_excel}
-        actuales = {c["Código"]: c for c in db.courses.find({}, {"_id": 0})}
+        excel_by_code = {c["codigo"]: c for c in cursos_excel}
+        actuales = {c["codigo"]: c for c in db.courses.find({}, {"_id": 0})}
         solo_mongodb = [codigo for codigo in actuales if codigo not in excel_by_code]
         print(f"\nCursos exclusivos de MongoDB (no están en el Excel): {len(solo_mongodb)}")
         for codigo in sorted(solo_mongodb):
             actual = actuales[codigo]
-            print(f"  {codigo}: {actual.get('Nombre')} ({actual.get('Facultad')} - {actual.get('Departamento')})")
+            print(f"  {codigo}: {actual.get('nombre')} ({actual.get('facultad')} - {actual.get('departamento')})")
         return
 
     resultado = sincronizar(
@@ -378,7 +378,7 @@ def main():
         print("Sincronización con MongoDB completada.")
 
     if args.update_js:
-        actuales = {c["Código"]: c for c in db.courses.find({}, {"_id": 0})}
+        actuales = {c["codigo"]: c for c in db.courses.find({}, {"_id": 0})}
         cursos_finales = construir_cursos_finales(cursos_excel, actuales, args.default_credits)
         escribir_cursos_js(cursos_finales, args.js_output)
         print("Archivo Cursos.js regenerado desde el Excel.")

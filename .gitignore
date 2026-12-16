@@ -5,7 +5,12 @@ Universidad.toc
 
 __pycache__
 
+.vscode
+
 node_modules
 package.json
 package-lock.json
 bun.lock
+
+rut.csv
+Docentes.csv

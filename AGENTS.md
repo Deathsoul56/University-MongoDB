@@ -25,7 +25,7 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 1. Load seed data first: `Alumnos.js`, `Docentes.js`, `Cursos.js` (order among them does not matter).
 2. `Docentes.js` ends with `db.docentes.deleteMany({})`, so the `docentes` collection is always empty after the script finishes. Re-running it just repeats the insert-then-wipe cycle. This appears to be intentional for resetting, not a bug.
 3. `University.js` contains only read-only queries and aggregations against the already-loaded data.
-4. `Validaciones.py` checks data consistency across collections (course-code gaps, duplicate course names across faculties, student/teacher course references, unique RUTs, etc.). Run it after seeding: `py "script/Validaciones.py"`. Requires `pymongo`.
+4. `Validaciones.py` checks data consistency across collections and against the standards (course-code gaps, duplicate course names, catalogs, RUT validity/uniqueness, course references, derived credits, etc.). Run it after seeding: `py "script/Validaciones.py"` (add `--db university_test` for a test database). Requires `pymongo`.
 5. `console.js` uses hardcoded `ObjectId` values for `school.students`. Those IDs will only match if you run the file from scratch on a fresh `school` database.
 
 ## Sync courses from Excel
@@ -49,14 +49,38 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 
 - `.opencode/skills/curriculum-grid/SKILL.md` contains guidance for editing or extending curriculum grids (`mallas curriculares`) in `Documentacion/Universidad.tex`, including changing from 6 to 10 semesters.
 
+## Standards (read before touching data)
+
+`Documentacion/ESTANDARES.md` is the source of truth for naming, types, catalogs, RUT rules and schemas. Summary:
+
+- Field names: `snake_case`, lowercase, no accents, `ñ` -> `ni` (`anio`, `codigo`, `creditos`, `pga`). Same concept, same name in every collection.
+- Allowed values come from `Catalogos/*.csv` (generos, estados_alumno, estados_curso, carreras, becas, fraternidades, deportes, modalidades, dedicaciones, categorias_docente, dias). A legitimate new value is added to the catalog, never as a one-off variant.
+- Missing data stays `null` (the field is always present). `telefono` is a 9-digit string, `secciones` (docentes) is always a list, RUT is `12345678-K` with a valid check digit and is unique across students AND docentes.
+- `students.cursos[]` and `docentes.cursos[]` store only `codigo` plus their own data (`anio`, `semestre`, `seccion(es)`, `estado`/`modalidad`). Never copy `nombre` or `creditos` from `courses`; use `$lookup`. `creditos_aprobados` is derived from the approved courses.
+- Sample data is themed: students are Bob Esponja characters (one franchise per batch), docentes are real historical/public figures with courses in their area.
+- Everything in MongoDB must also exist in its `Base Datos/*.js` file (the backup). Never leave data only in the database.
+- `ESTANDARES.md` section 10 describes the (already applied) one-time migration to this standard and the manual corrections it included.
+
+## Scripts (`script/`)
+
+- `Comun.py`: shared helpers (RUT, catalogs, reading/writing the `.js` files). Imported by the other scripts.
+- `Validaciones.py [--db NAME]`: checks every standard above. Exit code 1 if there are problems. Run it after any data change.
+- `CargarDatos.py --db NAME [--origen DIR]`: loads the three `.js` files into a database without mongosh. Use `--db university_test` to try changes safely; `--db university` needs `--yes`.
+- `MigrarEstandares.py [--salida DIR | --aplicar]`: one-time migration of the old `.js` format to the standard (dry-run by default).
+- `Plantillas/`: single-document templates to add data by hand (`Alumno.js`, `Docente.js`, `Funcionario.js`). They end with a `deleteMany({})` like the seed files, so remove that line before running them to only insert.
+- `NuevoAlumno.py --n N [--carrera COD] [--franquicia F] [--seed S] [--aplicar] [--cargar]`: generates students from `rut.csv` + `Catalogos/nombres_alumnos.csv` + the catalogs, with coherent courses and derived credits. Dry-run by default; `--aplicar` appends to `Alumnos.js`, `--cargar` also inserts into MongoDB.
+- `.opencode/skills/agregar-datos/SKILL.md`: step-by-step workflow for adding students/docentes/funcionarios/courses (generator, templates, catalogs, validation checklist).
+- `SincronizarCursos.py`, `SincronizarDataGrip.py`: see below.
+- Root CSVs: `rut.csv` (pool of valid RUTs, git-ignored) and `Docentes.csv` (name + RUT of each docente, kept in sync by the migration). The obsolete `Cursos.csv` was deleted; the Excel is the only source of truth for courses.
+- `funcionarios` (administrative staff) is a NEW collection, only a proposed schema for now: template `Plantillas/Funcionario.js`, catalogs `cargos_funcionario.csv` and `tipos_contrato.csv`. There is no seed data, generator or validation for it yet.
+
 ## Conventions and quirks
 
-- Field naming is inconsistent between collections:
-  - `students` uses lowercase Spanish keys (`datos_personales`, `datos_academicos`, `cursos`, etc.).
-  - `docentes` uses Spanish keys with capitalized nested arrays (`Horarios`, `Publicaciones`).
-  - `courses` uses capitalized Spanish keys (`Código`, `Nombre`, `Facultad`, `Departamento`, `Créditos`).
-- Course codes are duplicated in both `students.cursos` and `courses.Código`; they are not formally referenced.
+- The `.js` files are generated/rewritten by scripts with a fixed format (4-space indent, one `/*----*/` separator between documents, `// Nombre` above each person). Edit by hand if you must, but keep valid JSON-like syntax; `Comun.leer_js` also accepts comments, trailing commas, single quotes and `ISODate(...)`.
+- Course codes are duplicated in `students.cursos.codigo`, `docentes.cursos.codigo` and `courses.codigo`; they are not formally referenced, so the validator is what keeps them consistent. When the Excel renumbers courses, students/docentes must be remapped by name (see `MigrarEstandares.py` for how it was done).
 - `students.cursos` is an embedded array per student, not a separate collection.
+- `mongosh` is not on this machine's PATH; use `CargarDatos.py` and pymongo for scripted checks.
+- Console output on Windows may show garbled accents; run Python with `py -X utf8` or read files with an explicit UTF-8 encoding.
 
 ## Documentation
 

@@ -14,14 +14,31 @@ db.students.find(
 )
 
 // Todos los Alumnos que tengan algun Calculo dentro de sus cursos en el año 2022
-db.students.find({
-  "cursos": {
-    $elemMatch: {
-      "nombre": /Cálculo/,
-      "año": 2022
+// El nombre del curso ya no esta en students, se obtiene de courses con $lookup
+db.students.aggregate([
+  { $unwind: "$cursos" },
+  { $match: { "cursos.anio": 2022 } },
+  {
+    $lookup: {
+      from: "courses",
+      localField: "cursos.codigo",
+      foreignField: "codigo",
+      as: "curso"
+    }
+  },
+  { $unwind: "$curso" },
+  { $match: { "curso.nombre": /Cálculo/ } },
+  {
+    $project: {
+      _id: 0,
+      rut: 1,
+      nombre: "$datos_personales.nombre",
+      curso: "$curso.nombre",
+      semestre: "$cursos.semestre",
+      estado: "$cursos.estado"
     }
   }
-})
+])
 
 // Todos los Alumnos que tengan algun el curso MAT103
 db.students.find({
@@ -38,7 +55,7 @@ db.students.find(
     "datos_personales.nombre": "Larry Langosta",
     "cursos": {
       $elemMatch: {
-        "año": 2020,
+        "anio": 2020,
         "semestre": 1
       }
     }
@@ -59,7 +76,8 @@ db.students.find({
 {"datos_personales.nombre": 1, "rut": 1, "_id": 0, "cursos": 1})
 
 
-db.students.find({"rut": "17894562-8"})
+// Los RUT estan en formato 12345678-K. Se puede buscar por cualquiera de los alumnos existentes
+db.students.find({"rut": "17894562-9"})
 
 
 
@@ -82,7 +100,7 @@ db.docentes.find(
 db.students.aggregate([
   {
     $match: {
-      "cursos.año": 2021,
+      "cursos.anio": 2021,
       "cursos.semestre": 2
     }
   },
@@ -97,7 +115,7 @@ db.students.aggregate([
           as: "curso",
           cond: {
             $and: [
-              { $eq: ["$$curso.año", 2021] },
+              { $eq: ["$$curso.anio", 2021] },
               { $eq: ["$$curso.semestre", 2] }
             ]
           }
@@ -108,12 +126,14 @@ db.students.aggregate([
 ])
 
 
-// Todos los Alumnos que aprobaron Frances II
+// Todos los Alumnos que aprobaron Frances II (FRA101)
+db.courses.find({"nombre": "Frances II"})
+
 db.students.find(
     {
         "cursos": {
             $elemMatch: {
-                "nombre": "Frances II",
+                "codigo": "FRA101",
                 "estado": "Aprobado"
             }
         }
@@ -128,11 +148,7 @@ db.students.find(
 // Todos los Alumnos que han cursodo o estan cursando Frances II
 db.students.find(
     {
-        "cursos": {
-            $elemMatch: {
-                "nombre": "Frances II"
-            }
-        }
+        "cursos.codigo": "FRA101"
     },
     {
         "datos_personales.nombre": 1,

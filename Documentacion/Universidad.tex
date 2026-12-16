@@ -1874,15 +1874,15 @@
 		\hline
 		\endfoot
 		
-		Código & String & Código único del curso (ej: MAT103, INF100) \\
+		codigo & String & Código único del curso (ej: MAT103, INF100) \\
 		\hline
-		Nombre & String & Nombre completo del curso \\
+		nombre & String & Nombre completo del curso \\
 		\hline
-		Facultad & String & Facultad a la que pertenece el curso \\
+		facultad & String & Facultad a la que pertenece el curso \\
 		\hline
-		Sub-Facultad & String & Departamento o sub-facultad específica \\
+		departamento & String & Departamento al que pertenece el curso \\
 		\hline
-		Créditos & Number & Cantidad de créditos del curso \\
+		creditos & Number & Cantidad de créditos del curso \\
 		\hline
 	\end{longtable}
 	
@@ -1893,9 +1893,9 @@
 			"_id": ObjectId("..."),
 			"codigo": "MAT103",
 			"nombre": "Cálculo I",
-			"facultad": "Ciencias",
-			"subfacultad": "Matemáticas",
-			"creditos": 6
+			"facultad": "Ciencias Básicas",
+			"departamento": "Matemáticas",
+			"creditos": 30
 		}
 	\end{verbatim}
 	
@@ -1922,45 +1922,66 @@
 		\hline
 		\endfoot
 		
-		RUT & String & Identificador único del estudiante \\
+		RUT & String & Identificador único del estudiante (rut) \\
 		\hline
-		Datos Personales & Object & Información personal del estudiante \\
+		Datos Personales & Object & Información personal del estudiante (datos\_personales) \\
 		\hline
-		Datos Académicos & Object & Información académica del estudiante \\
+		Datos Académicos & Object & Información académica del estudiante (datos\_academicos) \\
 		\hline
-		Cursos & Array & Lista de cursos cursados \\
+		Financiamiento & Object & Beca y pago directo (financiamiento) \\
+		\hline
+		Datos Extracurriculares & Object & Deportes y fraternidad (datos\_extracurriculares) \\
+		\hline
+		Cursos & Array & Cursos cursados; solo el código y los datos de la inscripción \\
 		\hline
 	\end{longtable}
+	
+	Los nombres de campo siguen el estándar del proyecto (\texttt{Documentacion/ESTANDARES.md}):
+	\texttt{snake\_case} sin tildes. Los cursos no repiten \texttt{nombre} ni \texttt{creditos}, que se
+	obtienen de \texttt{courses} con \texttt{\$lookup}.
 	
 	\subsubsection{Ejemplo de Documento MongoDB}
 	
 	\begin{verbatim}
 		{
 			"_id": ObjectId("..."),
-			"rut": "16483921-9",
+			"rut": "16483921-4",
 			"datos_personales": {
-				"nombre": "Juan",
-				"apellido": "Pérez",
-				"fecha_nacimiento": "2000-05-15",
-				"correo": "juan.perez@universidad.cl",
-				"telefono": "+56912345678"
+				"nombre": "Bob Esponja",
+				"fecha_nacimiento": ISODate("1999-05-01"),
+				"genero": "Masculino",
+				"direccion": "Barrio Residencial, Fondo de Bikini",
+				"correo": "bob_esponja@gmail.com",
+				"telefono": "919359566"
 			},
 			"datos_academicos": {
+				"carrera": "Ingeniería Civil Informática",
 				"codigo_carrera": "INF",
-				"nombre_carrera": "Ingeniería Informática",
-				"año_ingreso": 2020,
-				"estado": "Activo"
+				"anio_ingreso": 2022,
+				"estado": "Alumno Activo",
+				"pga": null,
+				"creditos_aprobados": 150,
+				"becas": "Beca Estatal"
+			},
+			"financiamiento": {
+				"porcentaje_beca": 0.8,
+				"porcentaje_pago_directo": 0.2,
+				"cuotas_impagas": null
+			},
+			"datos_extracurriculares": {
+				"deportes": [
+					{ "nombre": "surf", "periodos": ["2022-1", "2022-2"] }
+				],
+				"fraternidad": "Los Cascarudos"
 			},
 			"cursos": [
-			{
-				"codigo": "MAT103",
-				"nombre": "Cálculo I",
-				"año": 2020,
-				"semestre": 1,
-				"creditos": 6,
-				"nota": 5.5,
-				"estado": "Aprobado"
-			}
+				{
+					"codigo": "MAT103",
+					"anio": 2022,
+					"semestre": 1,
+					"seccion": 3,
+					"estado": "Aprobado"
+				}
 			]
 		}
 	\end{verbatim}
@@ -1979,7 +2000,7 @@
 	
 	\begin{verbatim}
 		// Buscar alumno por RUT
-		db.students.find({"rut": "16483921-9"})
+		db.students.find({"rut": "16483921-4"})
 		
 		// Buscar alumnos de una carrera
 		db.students.find({"datos_academicos.codigo_carrera": "INF"})
@@ -1987,5 +2008,82 @@
 		// Buscar alumnos cursando
 		db.students.find({"cursos": {$elemMatch: {"estado": "Cursando"}}})
 	\end{verbatim}
+	
+	%--------------------------------------------
+	\subsection{Tabla: Docentes (docentes)}
+	%--------------------------------------------
+	
+	\subsubsection{Descripción}
+	Almacena los datos personales y académicos de los docentes, los cursos que dictan, sus horarios
+	y su trayectoria (publicaciones, proyectos, obras, entre otras secciones opcionales).
+	
+	\subsubsection{Estructura de la Tabla}
+	
+	\begin{longtable}{|p{3cm}|p{3cm}|p{8cm}|}
+		\hline
+		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
+		\hline
+		\endfirsthead
+		
+		\hline
+		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
+		\hline
+		\endhead
+		
+		\hline
+		\endfoot
+		
+		rut & String & Identificador único del docente, distinto al de cualquier alumno \\
+		\hline
+		datos\_personales & Object & Nombre, fecha de nacimiento, correo, teléfono y dirección \\
+		\hline
+		datos\_academicos & Object & Contratación, departamento, cargo, dedicación y categoría \\
+		\hline
+		cursos & Array & codigo, anio, semestre, secciones (lista) y modalidad \\
+		\hline
+		horarios & Array & dia, bloque\_horario, codigo, anio, semestre y seccion \\
+		\hline
+		publicaciones & Array & Trayectoria opcional (también proyectos, obras, premios, etc.) \\
+		\hline
+	\end{longtable}
+	
+	\subsubsection{Ejemplo de Documento MongoDB}
+	
+	\begin{verbatim}
+		{
+			"rut": "9157739-9",
+			"datos_personales": {
+				"nombre": "Isaac Newton",
+				"fecha_nacimiento": ISODate("1643-01-04"),
+				"correo": "isaac_newton@cambridge.uk",
+				"telefono": "975949566",
+				"direccion": "Westminster Abbey"
+			},
+			"datos_academicos": {
+				"anio_contratacion": 2022,
+				"departamento": "Ciencias Básicas",
+				"cargo": ["Rector", "Académico", "Investigador"],
+				"dedicacion": "Tiempo completo",
+				"grado_academico": "Doctor en Ciencias Físicas",
+				"areas_de_especializacion": ["Física", "Matemáticas"],
+				"categoria": "Profesor Titular"
+			},
+			"cursos": [
+				{ "codigo": "MAT103", "anio": 2022, "semestre": 1,
+				  "secciones": [3], "modalidad": "Presencial" }
+			],
+			"horarios": [
+				{ "dia": "Lunes", "bloque_horario": [1, 2], "codigo": "MAT103",
+				  "anio": 2022, "semestre": 1, "seccion": 3 }
+			]
+		}
+	\end{verbatim}
+	
+	\subsubsection{Colección propuesta: Funcionarios (funcionarios)}
+	
+	Personal administrativo. Por ahora es solo un esquema propuesto, con plantilla en
+	\texttt{Plantillas/Funcionario.js}: \texttt{rut}, \texttt{datos\_personales},
+	\texttt{datos\_laborales} (cargo, facultad, unidad, año de contratación, tipo de contrato,
+	jornada y sueldo) y \texttt{horario}.
 	
 \end{document}
