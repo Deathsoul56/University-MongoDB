@@ -77,7 +77,16 @@ propuesta. `CargarDatos.py` y `Validaciones.py` ya la cubren; no hay generador a
 (por carrera, tasa de reprobación, cursos sin demanda, fraternidades, carga docente, join
 alumno-docente, `$facet` y funcionarios). Son de solo lectura.
 
-## 6. Checklist antes de terminar
+## 6. Calificaciones
+
+El esquema de evaluación va en `docentes.cursos[].evaluacion` (por curso+año+semestre) y las notas en
+`students.cursos[].notas`, con `promedio` y `estado` derivados. Si agregas una oferta nueva a un
+docente, dale un esquema cuyas ponderaciones sumen 1 (`Comun.ESQUEMAS` tiene tres listos, o
+`Comun.normalizar_esquema()` normaliza pesos crudos). Si agregas un curso a un alumno, sus notas deben
+referenciar las evaluaciones de ese esquema; `Comun.generar_notas()` las crea coherentes con el estado.
+Nunca escribas `promedio` a mano: se calcula con `Comun.promedio_ponderado()`.
+
+## 7. Checklist antes de terminar
 
 - [ ] RUT válido (módulo 11) y único frente a alumnos y docentes.
 - [ ] Valores solo de los catálogos; si falta uno legítimo, se agrega al CSV del catálogo.

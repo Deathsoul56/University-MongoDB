@@ -24,8 +24,8 @@ DB_NAME = "university"
 
 CLAVE_VALIDA = re.compile(r"[a-z][a-z0-9_]*")
 TELEFONO = re.compile(r"9\d{8}")
-CAMPOS_CURSO_ALUMNO = {"codigo", "anio", "semestre", "seccion", "estado"}
-CAMPOS_CURSO_DOCENTE = {"codigo", "anio", "semestre", "secciones", "modalidad"}
+CAMPOS_CURSO_ALUMNO = {"codigo", "anio", "semestre", "seccion", "estado", "notas", "promedio"}
+CAMPOS_CURSO_DOCENTE = {"codigo", "anio", "semestre", "secciones", "modalidad", "evaluacion"}
 CAMPOS_HORARIO = {"dia", "bloque_horario", "codigo", "anio", "semestre", "seccion"}
 
 
@@ -182,7 +182,7 @@ def validar_courses(db, departamentos):
 # 2. VALIDACIONES DE students
 # ============================================================
 
-def validar_students(db, cursos, cat, carreras):
+def validar_students(db, cursos, cat, carreras, ofertas):
     problemas = 0
     alumnos = list(db.students.find({}, {"_id": 0}))
     etiqueta = lambda a: f"'{a.get('datos_personales', {}).get('nombre')}' (RUT {a.get('rut')})"
@@ -267,6 +267,18 @@ def validar_students(db, cursos, cat, carreras):
         "Es un campo derivado: debe ser la suma de créditos de los cursos Aprobados.",
     )
 
+    creditos = {k: v.get("creditos", 0) for k, v in cursos.items()}
+    errores = []
+    for a in alumnos:
+        pga = C.calcular_pga(a.get("cursos"), creditos)
+        if pga != a.get("datos_academicos", {}).get("pga"):
+            errores.append(f"{etiqueta(a)}: pga guardado {a.get('datos_academicos', {}).get('pga')} "
+                           f"!= calculado {pga}.")
+    problemas += imprimir_resultado(
+        "students: pga es el promedio ponderado por créditos", errores,
+        "El pga se calcula sobre cursos completados, ponderado por sus créditos.",
+    )
+
     errores = []
     for a in alumnos:
         p, da = a.get("datos_personales", {}), a.get("datos_academicos", {})
@@ -309,7 +321,49 @@ def validar_students(db, cursos, cat, carreras):
         sorted({m for a in alumnos for m in claves_invalidas(a)}),
         "Las claves deben ser minúsculas, sin tildes ni espacios (anio_ingreso, pga, ...).",
     )
+    problemas += imprimir_resultado(
+        "students: notas, promedio ponderado y estado coherentes",
+        errores_notas(alumnos, ofertas),
+        "El promedio se calcula con las ponderaciones del docente (que suman 1) y el estado se deriva de él.",
+    )
     return {a["rut"] for a in alumnos if "rut" in a}, problemas
+
+
+def errores_notas(alumnos, ofertas):
+    errores = []
+    for a in alumnos:
+        etiqueta = f"'{a.get('datos_personales', {}).get('nombre')}' (RUT {a.get('rut')})"
+        for c in a.get("cursos") or []:
+            clave = (c.get("codigo"), c.get("anio"), c.get("semestre"))
+            esquema = next((es for secciones, es in ofertas.get(clave, []) if c.get("seccion") in secciones), None)
+            if esquema is None:
+                if c.get("notas") is not None:
+                    errores.append(f"{etiqueta} {c.get('codigo')}: tiene notas pero ningún docente "
+                                   f"define el esquema de esa oferta y sección.")
+                continue
+            notas = c.get("notas")
+            if notas is None:
+                errores.append(f"{etiqueta} {c.get('codigo')}: no tiene notas pese a tener esquema.")
+                continue
+            nombres = [n.get("evaluacion") for n in notas]
+            validas = {e["nombre"] for e in esquema}
+            if set(nombres) != validas:
+                errores.append(f"{etiqueta} {c.get('codigo')}: evaluaciones {nombres} no calzan con el esquema.")
+            if len(set(nombres)) != len(nombres):
+                errores.append(f"{etiqueta} {c.get('codigo')}: evaluaciones repetidas.")
+            for n in notas:
+                nota = n.get("nota")
+                if nota is not None and not (isinstance(nota, (int, float)) and 1.0 <= nota <= 7.0):
+                    errores.append(f"{etiqueta} {c.get('codigo')}: nota {nota!r} fuera de 1.0-7.0.")
+            promedio, completo = C.promedio_ponderado(notas, esquema)
+            if promedio != c.get("promedio"):
+                errores.append(f"{etiqueta} {c.get('codigo')}: promedio guardado {c.get('promedio')} "
+                               f"!= calculado {promedio}.")
+            estado = C.estado_desde_notas(promedio, completo)
+            if estado != c.get("estado"):
+                errores.append(f"{etiqueta} {c.get('codigo')}: estado '{c.get('estado')}' "
+                               f"no corresponde a sus notas ({estado}).")
+    return errores
 
 
 # ============================================================
@@ -409,6 +463,18 @@ def validar_docentes(db, cursos, cat, ruts_alumnos, departamentos):
         "docentes: claves en snake_case",
         sorted({m for d in docentes for m in claves_invalidas(d)}),
         "Las claves deben ser minúsculas, sin tildes ni espacios.",
+    )
+
+    errores = []
+    for d in docentes:
+        for c in d.get("cursos") or []:
+            try:
+                C.validar_esquema(c.get("evaluacion"))
+            except ValueError as e:
+                errores.append(f"{etiqueta(d)} {c.get('codigo')} {c.get('anio')}-{c.get('semestre')}: {e}")
+    problemas += imprimir_resultado(
+        "docentes: esquemas de evaluación con ponderaciones que suman 1", errores,
+        "Cada curso del docente debe tener evaluacion con nombres únicos y ponderaciones en (0,1] que sumen 1.",
     )
     return {d["rut"] for d in docentes if "rut" in d}, problemas
 
@@ -530,10 +596,15 @@ def main():
 
     departamentos = {d["codigo"]: d for d in db.departamentos.find({}, {"_id": 0})}
     carreras = {c["codigo"]: c for c in db.carreras.find({}, {"_id": 0})}
+    ofertas = defaultdict(list)
+    for d in db.docentes.find({}, {"cursos": 1, "_id": 0}):
+        for c in d.get("cursos") or []:
+            ofertas[(c.get("codigo"), c.get("anio"), c.get("semestre"))].append(
+                (c.get("secciones") or [], c.get("evaluacion")))
     p0 = validar_entidades(departamentos, carreras)
     cursos, p1 = validar_courses(db, departamentos)
     p0 += validar_malla(carreras, cursos)
-    ruts_alumnos, p2 = validar_students(db, cursos, cat, carreras)
+    ruts_alumnos, p2 = validar_students(db, cursos, cat, carreras, ofertas)
     ruts_docentes, p3 = validar_docentes(db, cursos, cat, ruts_alumnos, departamentos)
     p4 = validar_funcionarios(db, cat, ruts_alumnos | ruts_docentes,
                               {d["facultad"] for d in departamentos.values()})

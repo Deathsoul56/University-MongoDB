@@ -58,70 +58,240 @@ db.students.insertMany([
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
-                "estado": "Aprobado"
+                "estado": "Aprobado",
+                "notas": [
+                    {
+                        "evaluacion": "Informe",
+                        "nota": 6.2
+                    },
+                    {
+                        "evaluacion": "Presentación",
+                        "nota": 3.9
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": 5.5
+                    }
+                ],
+                "promedio": 5.2
             },
             {
                 "codigo": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
-                "estado": "Aprobado"
+                "estado": "Aprobado",
+                "notas": [
+                    {
+                        "evaluacion": "Informe",
+                        "nota": 4.9
+                    },
+                    {
+                        "evaluacion": "Presentación",
+                        "nota": 1.9
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": 6.5
+                    }
+                ],
+                "promedio": 4.8
             },
             {
                 "codigo": "CIC100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 2,
-                "estado": "Aprobado"
+                "estado": "Aprobado",
+                "notas": [
+                    {
+                        "evaluacion": "Control 1",
+                        "nota": 5.3
+                    },
+                    {
+                        "evaluacion": "Control 2",
+                        "nota": 5.0
+                    },
+                    {
+                        "evaluacion": "Tarea",
+                        "nota": 5.3
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": 5.6
+                    }
+                ],
+                "promedio": 5.3
             },
             {
                 "codigo": "INF100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 1,
-                "estado": "Aprobado"
+                "estado": "Aprobado",
+                "notas": [
+                    {
+                        "evaluacion": "Control 1",
+                        "nota": 1.9
+                    },
+                    {
+                        "evaluacion": "Control 2",
+                        "nota": 4.7
+                    },
+                    {
+                        "evaluacion": "Tarea",
+                        "nota": 3.5
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": 6.0
+                    }
+                ],
+                "promedio": 4.0
             },
             {
                 "codigo": "ENG100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
-                "estado": "Aprobado"
+                "estado": "Aprobado",
+                "notas": [
+                    {
+                        "evaluacion": "Informe",
+                        "nota": 6.0
+                    },
+                    {
+                        "evaluacion": "Presentación",
+                        "nota": 6.4
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": 1.9
+                    }
+                ],
+                "promedio": 4.1
             },
             {
                 "codigo": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,
-                "estado": "Cursando"
+                "estado": "Cursando",
+                "notas": [
+                    {
+                        "evaluacion": "Informe",
+                        "nota": 6.4
+                    },
+                    {
+                        "evaluacion": "Presentación",
+                        "nota": 6.5
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": null
+                    }
+                ],
+                "promedio": 6.5
             },
             {
                 "codigo": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,
-                "estado": "Cursando"
+                "estado": "Cursando",
+                "notas": [
+                    {
+                        "evaluacion": "Informe",
+                        "nota": 6.6
+                    },
+                    {
+                        "evaluacion": "Presentación",
+                        "nota": 3.9
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": null
+                    }
+                ],
+                "promedio": 5.0
             },
             {
                 "codigo": "QUI101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 1,
-                "estado": "Cursando"
+                "estado": "Cursando",
+                "notas": [
+                    {
+                        "evaluacion": "Control 1",
+                        "nota": 4.2
+                    },
+                    {
+                        "evaluacion": "Control 2",
+                        "nota": 3.9
+                    },
+                    {
+                        "evaluacion": "Tarea",
+                        "nota": 3.6
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": null
+                    }
+                ],
+                "promedio": 3.9
             },
             {
                 "codigo": "INF101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 2,
-                "estado": "Cursando"
+                "estado": "Cursando",
+                "notas": [
+                    {
+                        "evaluacion": "Control 1",
+                        "nota": 6.3
+                    },
+                    {
+                        "evaluacion": "Control 2",
+                        "nota": 6.2
+                    },
+                    {
+                        "evaluacion": "Tarea",
+                        "nota": 5.6
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": null
+                    }
+                ],
+                "promedio": 6.0
             },
             {
                 "codigo": "ENG101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,
-                "estado": "Cursando"
+                "estado": "Cursando",
+                "notas": [
+                    {
+                        "evaluacion": "Control 1",
+                        "nota": 6.2
+                    },
+                    {
+                        "evaluacion": "Control 2",
+                        "nota": 5.6
+                    },
+                    {
+                        "evaluacion": "Tarea",
+                        "nota": 4.4
+                    },
+                    {
+                        "evaluacion": "Examen",
+                        "nota": null
+                    }
+                ],
+                "promedio": 5.4
             }
         ]
     }

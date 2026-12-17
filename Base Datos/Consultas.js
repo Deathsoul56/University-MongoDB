@@ -323,3 +323,33 @@ db.students.aggregate([
     }
   }
 ])
+
+// ============================================================
+// 10. Alumnos en riesgo: promedio bajo en cursos que aun estan cursando
+//     (el promedio ya viene calculado con las ponderaciones del docente)
+// ============================================================
+db.students.aggregate([
+  { $unwind: "$cursos" },
+  { $match: { "cursos.estado": "Cursando", "cursos.promedio": { $lt: 4.0 } } },
+  {
+    $lookup: {
+      from: "courses",
+      localField: "cursos.codigo",
+      foreignField: "codigo",
+      as: "curso"
+    }
+  },
+  { $unwind: "$curso" },
+  {
+    $project: {
+      _id: 0,
+      alumno: "$datos_personales.nombre",
+      curso: "$curso.nombre",
+      anio: "$cursos.anio",
+      semestre: "$cursos.semestre",
+      promedio_parcial: "$cursos.promedio"
+    }
+  },
+  { $sort: { promedio_parcial: 1 } },
+  { $limit: 15 }
+])

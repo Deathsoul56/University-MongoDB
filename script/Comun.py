@@ -188,6 +188,121 @@ def desde_bson(o):
     return o
 
 
+# ============================================================
+# Evaluación y calificaciones
+# ============================================================
+
+# El esquema de evaluación vive en docentes.cursos[].evaluacion (por codigo+anio+semestre)
+# y es transversal a todos los alumnos de esa oferta. Los alumnos solo tienen notas.
+ESQUEMAS = [
+    [{"nombre": "Certamen 1", "ponderacion": 0.3},
+     {"nombre": "Certamen 2", "ponderacion": 0.3},
+     {"nombre": "Examen", "ponderacion": 0.4}],
+    [{"nombre": "Control 1", "ponderacion": 0.25},
+     {"nombre": "Control 2", "ponderacion": 0.25},
+     {"nombre": "Tarea", "ponderacion": 0.25},
+     {"nombre": "Examen", "ponderacion": 0.25}],
+    [{"nombre": "Informe", "ponderacion": 0.2},
+     {"nombre": "Presentación", "ponderacion": 0.3},
+     {"nombre": "Examen", "ponderacion": 0.5}],
+]
+NOTA_APROBACION = 4.0
+
+
+def validar_esquema(esquema):
+    """Exige nombres únicos, ponderaciones en (0, 1] y suma exactamente 1."""
+    if not esquema:
+        raise ValueError("El esquema de evaluación está vacío")
+    nombres = [e["nombre"] for e in esquema]
+    if len(set(nombres)) != len(nombres):
+        raise ValueError("Hay evaluaciones con el mismo nombre")
+    for e in esquema:
+        if not 0 < e["ponderacion"] <= 1:
+            raise ValueError(f"Ponderación fuera de rango en '{e['nombre']}': {e['ponderacion']}")
+    total = sum(e["ponderacion"] for e in esquema)
+    if abs(total - 1) > 1e-6:
+        raise ValueError(f"Las ponderaciones suman {total}, deben sumar 1")
+    return True
+
+
+def normalizar_esquema(pesos):
+    """Convierte pesos arbitrarios ([30, 30, 40] o [1, 1, 2]) en un esquema que suma 1.
+
+    `pesos` es una lista de (nombre, peso). Así quien escribe el esquema no puede dejarlo
+    desnormalizado.
+    """
+    total = sum(p for _, p in pesos)
+    if total <= 0:
+        raise ValueError("La suma de los pesos debe ser positiva")
+    esquema = [{"nombre": n, "ponderacion": round(p / total, 6)} for n, p in pesos]
+    return esquema
+
+
+def promedio_ponderado(notas, esquema):
+    """Devuelve (promedio, completo).
+
+    - Sin notas pendientes: suma(nota * ponderacion), pues las ponderaciones suman 1.
+    - Con notas pendientes (None): promedio parcial renormalizado por lo rendido y completo=False.
+    - Sin ninguna nota rendida: (None, False).
+    """
+    pesos = {e["nombre"]: e["ponderacion"] for e in esquema}
+    suma = pesos_rendidos = 0.0
+    completo = True
+    for e in esquema:
+        nota = next((n.get("nota") for n in notas or [] if n["evaluacion"] == e["nombre"]), None)
+        if nota is None:
+            completo = False
+            continue
+        suma += nota * pesos[e["nombre"]]
+        pesos_rendidos += pesos[e["nombre"]]
+    if pesos_rendidos == 0:
+        return None, False
+    promedio = suma if completo else suma / pesos_rendidos
+    return round(promedio, 1), completo
+
+
+def estado_desde_notas(promedio, completo):
+    if not completo:
+        return "Cursando"
+    return "Aprobado" if promedio >= NOTA_APROBACION else "Reprobado"
+
+
+def generar_notas(esquema, estado, rnd):
+    """Notas aleatorias coherentes con un estado (Aprobado, Reprobado o Cursando)."""
+    if estado == "Cursando":
+        return [{"evaluacion": e["nombre"],
+                 "nota": None if i == len(esquema) - 1 else round(rnd.uniform(3.5, 6.8), 1)}
+                for i, e in enumerate(esquema)]
+    for _ in range(200):
+        notas = [{"evaluacion": e["nombre"], "nota": round(rnd.uniform(1.5, 7.0), 1)} for e in esquema]
+        promedio, completo = promedio_ponderado(notas, esquema)
+        if completo and ((estado == "Aprobado" and promedio >= NOTA_APROBACION)
+                         or (estado == "Reprobado" and promedio < NOTA_APROBACION)):
+            return notas
+    raise ValueError(f"No se pudieron generar notas para estado {estado}")
+
+
+def calcular_pga(cursos_alumno, creditos):
+    """PGA del alumno: promedio de los promedios de curso ponderado por créditos.
+
+    PGA = sum(promedio_curso * creditos_curso) / sum(creditos_curso), solo sobre cursos
+    completados (Aprobado o Reprobado). Los cursos en Cursando no cuentan, porque su
+    promedio es parcial. Devuelve None si no hay cursos completados.
+
+    `creditos` es un mapa {codigo: creditos} sacado de la colección courses.
+    """
+    suma = total_creditos = 0.0
+    for c in cursos_alumno or []:
+        if c.get("estado") not in ("Aprobado", "Reprobado") or c.get("promedio") is None:
+            continue
+        cred = creditos.get(c["codigo"], 0)
+        suma += c["promedio"] * cred
+        total_creditos += cred
+    if total_creditos == 0:
+        return None
+    return round(suma / total_creditos, 1)
+
+
 def serializar_array(docs, comentar=None):
     """Array JS con un separador entre documentos. `comentar(doc)` puede devolver un
     comentario de una línea que se escribe sobre el documento."""

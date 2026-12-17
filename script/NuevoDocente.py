@@ -83,6 +83,7 @@ class Generador:
                 "semestre": semestre,
                 "secciones": secciones,
                 "modalidad": self.rnd.choice(self.modalidades),
+                "evaluacion": self.rnd.choice(C.ESQUEMAS),
             })
             for j, seccion in enumerate(secciones):
                 horarios.append({

@@ -38,29 +38,294 @@ db.docentes.insertMany([
                 "codigo": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
-                "secciones": [3],
-                "modalidad": "Presencial"
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
-                "secciones": [1, 2],
-                "modalidad": "Presencial"
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
-                "secciones": [3],
-                "modalidad": "Presencial"
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT115",
+                "anio": 2021,
+                "semestre": 2,
                 "secciones": [2],
-                "modalidad": "Presencial"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT117",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT124",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [

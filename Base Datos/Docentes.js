@@ -29,29 +29,294 @@ db.docentes.insertMany([
                 "codigo": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
-                "secciones": [3],
-                "modalidad": "Presencial"
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
-                "secciones": [1, 2],
-                "modalidad": "Presencial"
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
-                "secciones": [3],
-                "modalidad": "Presencial"
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT115",
+                "anio": 2021,
+                "semestre": 2,
                 "secciones": [2],
-                "modalidad": "Presencial"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT117",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT124",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -136,14 +401,599 @@ db.docentes.insertMany([
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Virtual"
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             },
             {
                 "codigo": "QUI117",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS105",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS108",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS113",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS114",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS117",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS120",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS123",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -212,14 +1062,721 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "ALI123",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN108",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN116",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN116",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN117",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN117",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN119",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PIN120",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -288,14 +1845,837 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             },
             {
                 "codigo": "AVI108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
-                "modalidad": "Taller"
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI108",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI109",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI111",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI113",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI115",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI116",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI117",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI120",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI122",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI123",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI125",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI126",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI128",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI131",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI132",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI134",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI136",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI138",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI142",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -364,14 +2744,607 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             },
             {
                 "codigo": "FIS116",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS102",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS102",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS107",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS109",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS109",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS112",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS116",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS117",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS119",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS124",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -415,14 +3388,486 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "BIO120",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO102",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO114",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO116",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO117",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO119",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO122",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO126",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO132",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -493,14 +3938,498 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Virtual"
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "AST107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Virtual"
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST104",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST108",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST112",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -550,14 +4479,481 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "FIL100",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Virtual"
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO102",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO105",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO106",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO107",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO108",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO109",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO113",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO114",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO116",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO118",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO119",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO123",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO127",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -607,14 +5003,477 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "BIO116",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Virtual"
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO106",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO108",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO109",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO112",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO115",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO120",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO124",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO128",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -665,14 +5524,289 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "IND100",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IND110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -723,14 +5857,883 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "ATE150",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Taller"
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU109",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU109",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU110",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU113",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU113",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU114",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU114",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU117",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU120",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AMU122",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -798,14 +6801,293 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "MAT117",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT104",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT105",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT115",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT116",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT117",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT125",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT136",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -862,7 +7144,197 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEL120",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -921,14 +7393,636 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "PED111",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Taller"
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PED100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PED102",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PED103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED106",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED106",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED107",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PED108",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PED110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PED111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1008,14 +8102,813 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "AVI133",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": null,
-                "modalidad": "Taller"
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI106",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI108",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI114",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI115",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI116",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI117",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI118",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI119",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI123",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI124",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI125",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI127",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI129",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI132",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI133",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI135",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI137",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI141",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AVI143",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1101,7 +8994,490 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST102",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST106",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST109",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "AST110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "AST111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "AST112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": null,
@@ -1157,14 +9533,268 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "IND103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Presencial"
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IND100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IND106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IND109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IND111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IND115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1229,14 +9859,272 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
             },
             {
                 "codigo": "MAT103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT115",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT116",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT132",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MAT135",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1308,15 +10196,482 @@ db.docentes.insertMany([
                 "codigo": "BIO100",
                 "anio": 2023,
                 "semestre": 1,
-                "secciones": [1, 2],
-                "modalidad": "Virtual"
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             },
             {
                 "codigo": "BIO103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO112",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO114",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO117",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO119",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO125",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "BIO129",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1380,15 +10735,575 @@ db.docentes.insertMany([
                 "codigo": "FIS100",
                 "anio": 2023,
                 "semestre": 1,
-                "secciones": [1],
-                "modalidad": "Virtual"
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "FIS103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS104",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS104",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS108",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS114",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS115",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS118",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS119",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FIS122",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1445,14 +11360,318 @@ db.docentes.insertMany([
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
-                "modalidad": "Híbrida"
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
             },
             {
                 "codigo": "INF103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
-                "modalidad": "Seminario"
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "INF100",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "INF100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "INF100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "INF101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "INF101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "INF101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "INF101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "INF101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "INF102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "INF102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "INF102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "INF106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
             }
         ],
         "horarios": [
@@ -1497,6 +11716,8017 @@ db.docentes.insertMany([
                 "tipo_publicacion": "Artículo de revista"
             }
         ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Gabriel García Márquez
+    {
+        "rut": "25864112-4",
+        "datos_personales": {
+            "nombre": "Gabriel García Márquez",
+            "fecha_nacimiento": ISODate("1970-01-15"),
+            "correo": "gabriel_garcia_marquez@universidad.cl",
+            "telefono": "930246633",
+            "direccion": "Departamento de Artes Literarias"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2014,
+            "departamento": "ALI",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Artes Literarias",
+            "areas_de_especializacion": ["Artes Literarias"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "ALI100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI107",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI112",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI115",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI115",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI116",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI117",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ALI118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // William Shakespeare
+    {
+        "rut": "16657871-K",
+        "datos_personales": {
+            "nombre": "William Shakespeare",
+            "fecha_nacimiento": ISODate("1975-01-15"),
+            "correo": "william_shakespeare@universidad.cl",
+            "telefono": "962472380",
+            "direccion": "Departamento de Artes Teatrales"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2015,
+            "departamento": "ATE",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Artes Teatrales",
+            "areas_de_especializacion": ["Artes Teatrales"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "ATE100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE122",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE139",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE139",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE143",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ATE144",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // René Descartes
+    {
+        "rut": "17961936-9",
+        "datos_personales": {
+            "nombre": "René Descartes",
+            "fecha_nacimiento": ISODate("1958-01-15"),
+            "correo": "rene_descartes@universidad.cl",
+            "telefono": "912871813",
+            "direccion": "Departamento de Común"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2008,
+            "departamento": "CBC",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Común",
+            "areas_de_especializacion": ["Común"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "CBC100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC101",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC102",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC103",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC104",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC105",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC106",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC107",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC108",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC109",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC110",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC112",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CBC112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Confucio
+    {
+        "rut": "26191570-7",
+        "datos_personales": {
+            "nombre": "Confucio",
+            "fecha_nacimiento": ISODate("1985-01-15"),
+            "correo": "confucio@universidad.cl",
+            "telefono": "913740078",
+            "direccion": "Departamento de Chino"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2020,
+            "departamento": "CHI",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Chino",
+            "areas_de_especializacion": ["Chino"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "CHI100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CHI101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CHI102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CHI103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // René Descartes
+    {
+        "rut": "18336231-3",
+        "datos_personales": {
+            "nombre": "René Descartes",
+            "fecha_nacimiento": ISODate("1982-01-15"),
+            "correo": "rene_descartes@universidad.cl",
+            "telefono": "991354422",
+            "direccion": "Departamento de Común"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2016,
+            "departamento": "CIC",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Común",
+            "areas_de_especializacion": ["Común"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "CIC100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "CIC103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Noam Chomsky
+    {
+        "rut": "18088680-K",
+        "datos_personales": {
+            "nombre": "Noam Chomsky",
+            "fecha_nacimiento": ISODate("1962-01-15"),
+            "correo": "noam_chomsky@universidad.cl",
+            "telefono": "970066221",
+            "direccion": "Departamento de Ingles"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2010,
+            "departamento": "ENG",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Ingles",
+            "areas_de_especializacion": ["Ingles"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "ENG100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ENG105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Adam Smith
+    {
+        "rut": "12720361-K",
+        "datos_personales": {
+            "nombre": "Adam Smith",
+            "fecha_nacimiento": ISODate("1956-01-15"),
+            "correo": "adam_smith@universidad.cl",
+            "telefono": "963453132",
+            "direccion": "Departamento de Economía"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2015,
+            "departamento": "FEN",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Economía",
+            "areas_de_especializacion": ["Economía"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "FEN100",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN106",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN110",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN111",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "FEN119",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Victor Hugo
+    {
+        "rut": "19001845-8",
+        "datos_personales": {
+            "nombre": "Victor Hugo",
+            "fecha_nacimiento": ISODate("1951-01-15"),
+            "correo": "victor_hugo@universidad.cl",
+            "telefono": "977867728",
+            "direccion": "Departamento de Frances"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2016,
+            "departamento": "FRA",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Frances",
+            "areas_de_especializacion": ["Frances"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "FRA100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FRA100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "FRA101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FRA101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FRA102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "FRA103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Johann Wolfgang von Goethe
+    {
+        "rut": "10864638-1",
+        "datos_personales": {
+            "nombre": "Johann Wolfgang von Goethe",
+            "fecha_nacimiento": ISODate("1977-01-15"),
+            "correo": "johann_wolfgang_von_goethe@universidad.cl",
+            "telefono": "998115205",
+            "direccion": "Departamento de Aleman"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2015,
+            "departamento": "GER",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Aleman",
+            "areas_de_especializacion": ["Aleman"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "GER100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "GER101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Gustave Eiffel
+    {
+        "rut": "18393864-9",
+        "datos_personales": {
+            "nombre": "Gustave Eiffel",
+            "fecha_nacimiento": ISODate("1982-01-15"),
+            "correo": "gustave_eiffel@universidad.cl",
+            "telefono": "951309941",
+            "direccion": "Departamento de Civil"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2019,
+            "departamento": "ICV",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Civil",
+            "areas_de_especializacion": ["Civil"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "ICV100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "ICV117",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Nikola Tesla
+    {
+        "rut": "20968696-1",
+        "datos_personales": {
+            "nombre": "Nikola Tesla",
+            "fecha_nacimiento": ISODate("1960-01-15"),
+            "correo": "nikola_tesla@universidad.cl",
+            "telefono": "946109495",
+            "direccion": "Departamento de Electrónica"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2015,
+            "departamento": "IEL",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Electrónica",
+            "areas_de_especializacion": ["Electrónica"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "IEL100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL100",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "IEL113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Nikolaus Otto
+    {
+        "rut": "22299439-K",
+        "datos_personales": {
+            "nombre": "Nikolaus Otto",
+            "fecha_nacimiento": ISODate("1965-01-15"),
+            "correo": "nikolaus_otto@universidad.cl",
+            "telefono": "937543830",
+            "direccion": "Departamento de Mecanica"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2011,
+            "departamento": "MEC",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Mecanica",
+            "areas_de_especializacion": ["Mecanica"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "MEC100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC103",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC107",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC108",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC109",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC112",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC113",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC114",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "MEC116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Pierre de Coubertin
+    {
+        "rut": "20902826-3",
+        "datos_personales": {
+            "nombre": "Pierre de Coubertin",
+            "fecha_nacimiento": ISODate("1955-01-15"),
+            "correo": "pierre_de_coubertin@universidad.cl",
+            "telefono": "929024111",
+            "direccion": "Departamento de Educacion Fisica"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2019,
+            "departamento": "PEF",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Educacion Fisica",
+            "areas_de_especializacion": ["Educacion Fisica"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "PEF100",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF100",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF102",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF103",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF104",
+                "anio": 2020,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF105",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF106",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF108",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF110",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF111",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF112",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF119",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF119",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF120",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF121",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF122",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF123",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF124",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF125",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEF126",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // George Pólya
+    {
+        "rut": "12485806-2",
+        "datos_personales": {
+            "nombre": "George Pólya",
+            "fecha_nacimiento": ISODate("1974-01-15"),
+            "correo": "george_polya@universidad.cl",
+            "telefono": "989077952",
+            "direccion": "Departamento de Matemáticas"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2009,
+            "departamento": "PEM",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Matemáticas",
+            "areas_de_especializacion": ["Matemáticas"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "PEM100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM102",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM103",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM104",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM104",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM105",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "PEM107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dmitri Mendeléyev
+    {
+        "rut": "12272095-0",
+        "datos_personales": {
+            "nombre": "Dmitri Mendeléyev",
+            "fecha_nacimiento": ISODate("1980-01-15"),
+            "correo": "dmitri_mendeleyev@universidad.cl",
+            "telefono": "984802452",
+            "direccion": "Departamento de Química"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2018,
+            "departamento": "QUI",
+            "cargo": ["Académico"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Química",
+            "areas_de_especializacion": ["Química"],
+            "categoria": "Profesor Asociado"
+        },
+        "cursos": [
+            {
+                "codigo": "QUI100",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI100",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI100",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2020,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2, 3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI101",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI102",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI102",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI102",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI102",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI103",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI103",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI103",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI104",
+                "anio": 2021,
+                "semestre": 1,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI104",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI104",
+                "anio": 2023,
+                "semestre": 1,
+                "secciones": [1],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI105",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI105",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI105",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI106",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI106",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI106",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI107",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI107",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI107",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI108",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI108",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI108",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI109",
+                "anio": 2021,
+                "semestre": 2,
+                "secciones": [2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI109",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2, 3],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI109",
+                "anio": 2023,
+                "semestre": 2,
+                "secciones": [1],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI110",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI111",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI112",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [2],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI113",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI114",
+                "anio": 2022,
+                "semestre": 1,
+                "secciones": [1, 2],
+                "modalidad": "Presencial",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI115",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 2],
+                "modalidad": "Seminario",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI116",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Control 1",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Control 2",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Tarea",
+                        "ponderacion": 0.25
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.25
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI117",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [2],
+                "modalidad": "Taller",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI118",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [3],
+                "modalidad": "Híbrida",
+                "evaluacion": [
+                    {
+                        "nombre": "Informe",
+                        "ponderacion": 0.2
+                    },
+                    {
+                        "nombre": "Presentación",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.5
+                    }
+                ]
+            },
+            {
+                "codigo": "QUI119",
+                "anio": 2022,
+                "semestre": 2,
+                "secciones": [1, 3],
+                "modalidad": "Virtual",
+                "evaluacion": [
+                    {
+                        "nombre": "Certamen 1",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Certamen 2",
+                        "ponderacion": 0.3
+                    },
+                    {
+                        "nombre": "Examen",
+                        "ponderacion": 0.4
+                    }
+                ]
+            }
+        ],
+        "horarios": []
     }
 ])
 

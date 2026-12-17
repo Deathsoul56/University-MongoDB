@@ -21,6 +21,7 @@ import argparse
 import random
 import sys
 import unicodedata
+from collections import defaultdict
 from datetime import date, timedelta
 
 import Comun as C
@@ -47,6 +48,11 @@ class Generador:
         funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
         self.ruts_usados = ({a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
                             | {f["rut"] for f in funcionarios})
+        self.ofertas = defaultdict(list)
+        for d in docentes:
+            for c in d["cursos"]:
+                self.ofertas[(c["codigo"], c["anio"], c["semestre"])].append(
+                    (c.get("secciones") or [], c.get("evaluacion")))
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
         self.carreras = {c["codigo"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
@@ -76,12 +82,21 @@ class Generador:
                     estado = "Cursando"
                 else:
                     estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
+                anio = anio_ingreso + (n - 1) // 2
+                semestre = (n - 1) % 2 + 1
+                seccion = self.rnd.randint(1, 3)
+                esquema = next((es for secs, es in self.ofertas.get((codigo, anio, semestre), [])
+                                if seccion in secs), None)
+                notas = C.generar_notas(esquema, estado, self.rnd) if esquema else None
+                promedio = C.promedio_ponderado(notas, esquema)[0] if esquema else None
                 cursos.append({
                     "codigo": codigo,
-                    "anio": anio_ingreso + (n - 1) // 2,
-                    "semestre": (n - 1) % 2 + 1,
-                    "seccion": self.rnd.randint(1, 3),
+                    "anio": anio,
+                    "semestre": semestre,
+                    "seccion": seccion,
                     "estado": estado,
+                    "notas": notas,
+                    "promedio": promedio,
                 })
         return cursos
 
@@ -126,7 +141,7 @@ class Generador:
                 "codigo_carrera": codigo_carrera,
                 "anio_ingreso": anio_ingreso,
                 "estado": "Alumno Activo",
-                "pga": round(self.rnd.uniform(4.0, 6.8), 1) if aprobados else None,
+                "pga": C.calcular_pga(cursos, creditos),
                 "cambios_carrera": None,
                 "cambios_universidad": None,
                 "asignaturas_convalidadas": None,
