@@ -22,7 +22,7 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 
 ## Data loading order and destructive operations
 
-1. Load seed data first: `Alumnos.js`, `Docentes.js`, `Cursos.js`, `Funcionarios.js` (order among them does not matter). `CargarDatos.py` loads all four without mongosh.
+1. Load seed data first: `Alumnos.js`, `Docentes.js`, `Cursos.js`, `Funcionarios.js`, `Departamentos.js`, `Carreras.js` (order among them does not matter). `CargarDatos.py` loads all six without mongosh.
 2. `Docentes.js` ends with `db.docentes.deleteMany({})`, so the `docentes` collection is always empty after the script finishes. Re-running it just repeats the insert-then-wipe cycle. This appears to be intentional for resetting, not a bug.
 3. `University.js` and `Consultas.js` contain only read-only queries and aggregations against the already-loaded data (`Consultas.js` has 8 aggregation examples: $group, $lookup, $unwind, $facet).
 4. `Funcionarios.js` follows the same pattern (insertMany + deleteMany at the end) for the `funcionarios` collection.
@@ -55,6 +55,7 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 `Documentacion/ESTANDARES.md` is the source of truth for naming, types, catalogs, RUT rules and schemas. Summary:
 
 - Field names: `snake_case`, lowercase, no accents, `ñ` -> `ni` (`anio`, `codigo`, `creditos`, `pga`). Same concept, same name in every collection.
+- Six collections: `students`, `docentes`, `courses`, `funcionarios`, `departamentos` (30, with `facultad` embedded), `carreras` (19, with per-semester `malla`). References are by code: `courses.departamento` = departamento code (= course-code prefix), `students.datos_academicos.codigo_carrera` = carrera code, `docentes.datos_academicos.departamento` = departamento code. Names/facultad/malla come via `$lookup`. `Catalogos/carreras.csv` was removed; carreras live in `Base Datos/Carreras.js`.
 - Allowed values come from `Catalogos/*.csv` (generos, estados_alumno, estados_curso, carreras, becas, fraternidades, deportes, modalidades, dedicaciones, categorias_docente, dias). A legitimate new value is added to the catalog, never as a one-off variant.
 - Missing data stays `null` (the field is always present). `telefono` is a 9-digit string, `secciones` (docentes) is always a list, RUT is `12345678-K` with a valid check digit and is unique across students AND docentes.
 - `students.cursos[]` and `docentes.cursos[]` store only `codigo` plus their own data (`anio`, `semestre`, `seccion(es)`, `estado`/`modalidad`). Never copy `nombre` or `creditos` from `courses`; use `$lookup`. `creditos_aprobados` is derived from the approved courses.
@@ -68,8 +69,9 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 - `Validaciones.py [--db NAME]`: checks every standard above. Exit code 1 if there are problems. Run it after any data change.
 - `CargarDatos.py --db NAME [--origen DIR]`: loads the three `.js` files into a database without mongosh. Use `--db university_test` to try changes safely; `--db university` needs `--yes`.
 - `MigrarEstandares.py [--salida DIR | --aplicar]`: one-time migration of the old `.js` format to the standard (dry-run by default).
+- `RefactorEntidades.py [--aplicar]`: one-time migration that created `departamentos`/`carreras` and switched the other collections to code references. Kept for reference; its inputs are the pre-refactor files.
 - `Plantillas/`: single-document templates to add data by hand (`Alumno.js`, `Docente.js`, `Funcionario.js`). They end with a `deleteMany({})` like the seed files, so remove that line before running them to only insert.
-- `NuevoAlumno.py --n N [--carrera COD] [--franquicia F] [--seed S] [--aplicar] [--cargar]`: generates students from `rut.csv` + `Catalogos/nombres_alumnos.csv` + the catalogs, with coherent courses and derived credits. Dry-run by default; `--aplicar` appends to `Alumnos.js`, `--cargar` also inserts into MongoDB.
+- `NuevoAlumno.py --n N [--carrera COD] [--franquicia F] [--seed S] [--aplicar] [--cargar]`: generates students from `rut.csv` + `Catalogos/nombres_alumnos.csv` + the catalogs, with courses taken from the carrera's `malla` and derived credits. Dry-run by default; `--aplicar` appends to `Alumnos.js`, `--cargar` also inserts into MongoDB.
 - `NuevoDocente.py --n N [--tipo cientifico|ficticio] [--prefijo PRE] [--seed S] [--aplicar] [--cargar]`: generates docentes from `Catalogos/nombres_docentes.csv` (famous scientists + fictional doctors), with courses of their area, consistent horarios and publicaciones. Same dry-run/apply semantics. Both generators exclude RUTs already used by students, docentes AND funcionarios.
 - `.opencode/skills/agregar-datos/SKILL.md`: step-by-step workflow for adding students/docentes/funcionarios/courses (generator, templates, catalogs, validation checklist).
 - `SincronizarCursos.py`, `SincronizarDataGrip.py`: see below.

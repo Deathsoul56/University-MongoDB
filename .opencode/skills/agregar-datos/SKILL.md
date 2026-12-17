@@ -59,8 +59,10 @@ py "script/SincronizarCursos.py" --dry-run
 py "script/SincronizarCursos.py" --yes --update-js
 ```
 El código debe ser prefijo de letras + número >= 100, sin dejar huecos dentro del prefijo.
-Si renumeras códigos, revisa las referencias en `students.cursos` y `docentes.cursos`
-(el remapeo por nombre está documentado en `script/MigrarEstandares.py`).
+El prefijo del curso ES el código del departamento (colección `departamentos`), así que un prefijo
+nuevo requiere agregar ese departamento a `Base Datos/Departamentos.js`.
+Si renumeras códigos, revisa las referencias en `students.cursos`, `docentes.cursos` y en las mallas
+de `carreras` (el remapeo por nombre está documentado en `script/MigrarEstandares.py`).
 
 ## 4. Funcionarios
 

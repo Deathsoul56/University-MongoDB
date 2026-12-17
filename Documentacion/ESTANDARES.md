@@ -9,6 +9,8 @@ Si algo de aquí cambia, cámbialo aquí primero.
 | Dato | Fuente de verdad | Respaldo / derivado |
 |---|---|---|
 | Catálogo de cursos | `Documentacion/Universidad.xlsx`, hoja `Facultades` | `courses` en Mongo y `Base Datos/Cursos.js` (los genera `SincronizarCursos.py`) |
+| Departamentos | `Base Datos/Departamentos.js` (derivado del Excel) | `departamentos` en Mongo |
+| Carreras y mallas | `Base Datos/Carreras.js` (mallas derivadas de `Universidad.tex`) | `carreras` en Mongo |
 | Alumnos y docentes | `Base Datos/Alumnos.js` y `Docentes.js` | `students` y `docentes` en Mongo |
 | Funcionarios | `Base Datos/Funcionarios.js` | `funcionarios` en Mongo |
 | Valores permitidos (deportes, becas, ...) | `Catalogos/*.csv` | |
@@ -21,7 +23,7 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 
 - `snake_case`, minúsculas, **sin tildes ni `ñ`** (`ñ` se escribe `ni`): `anio_ingreso`, `creditos`, `codigo`.
 - Sin mayúsculas, espacios ni guiones. Las siglas también van en minúscula: `pga`.
-- Las colecciones son `students`, `docentes` y `courses` (no se renombran).
+- Las colecciones son `students`, `docentes`, `courses`, `funcionarios`, `departamentos` y `carreras`.
 - Un mismo concepto se llama igual en todas las colecciones: `codigo` (de curso), `anio`, `semestre`, `seccion`.
 - Los arrays llevan nombre en plural: `cursos`, `horarios`, `publicaciones`, `deportes`.
 
@@ -41,7 +43,6 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 | `generos.csv` | `students.datos_personales.genero` |
 | `estados_alumno.csv` | `students.datos_academicos.estado` |
 | `estados_curso.csv` | `students.cursos[].estado` |
-| `carreras.csv` (`codigo`, `valor`) | `students.datos_academicos.codigo_carrera` y `.carrera` (deben corresponderse) |
 | `becas.csv` | `students.datos_academicos.becas` |
 | `fraternidades.csv` | `students.datos_extracurriculares.fraternidad` |
 | `deportes.csv` | `students.datos_extracurriculares.deportes[].nombre` |
@@ -55,6 +56,7 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 | `tipos_contrato.csv` | `funcionarios.datos_laborales.tipo_contrato` |
 
 Los CSV tienen la columna `valor` (más `nota`, opcional). `Comun.catalogo("deportes")` los lee.
+Las carreras ya no son un CSV: viven en la colección `carreras` (`Base Datos/Carreras.js`).
 
 ## 4. Nulos y tipos
 
@@ -81,6 +83,15 @@ Los CSV tienen la columna `valor` (más `nota`, opcional). `Comun.catalogo("depo
 inscripción o dictado. El nombre, los créditos, la facultad y el departamento se obtienen de `courses`
 (con `$lookup`). Prohibido copiar `nombre` o `creditos` dentro de alumnos o docentes.
 
+Lo mismo para las demás entidades:
+
+- `courses.departamento` es el **código** del departamento (que coincide con el prefijo del código de
+  curso). El nombre del departamento y la facultad se obtienen de `departamentos` con `$lookup`.
+- `students.datos_academicos` guarda solo `codigo_carrera`; el nombre de la carrera y su malla se
+  obtienen de `carreras`. No se repite el nombre de la carrera en el alumno.
+- `docentes.datos_academicos.departamento` también es el código del departamento.
+- `funcionarios.datos_laborales.facultad` es texto, pero debe ser una facultad que exista en `departamentos`.
+
 - Todo `codigo` debe existir en `courses.codigo`.
 - Un alumno no puede tener el mismo curso dos veces en el mismo `anio` y `semestre`.
 - Un alumno no puede cursar antes de su `anio_ingreso`.
@@ -92,8 +103,7 @@ inscripción o dictado. El nombre, los créditos, la facultad y el departamento 
 
 ### `courses`
 ```js
-{ "codigo": "MAT103", "nombre": "Cálculo I", "facultad": "Ciencias Básicas",
-  "departamento": "Matemáticas", "creditos": 30 }
+{ "codigo": "MAT103", "nombre": "Cálculo I", "departamento": "MAT", "creditos": 30 }
 ```
 Código: prefijo de letras + número `>= 100`, sin saltos dentro de un prefijo. El mismo nombre no puede
 estar en dos facultades ni repetirse en un departamento.
@@ -103,7 +113,7 @@ estar en dos facultades ni repetirse en un departamento.
 {
   "rut": "16483921-4",
   "datos_personales": { "nombre", "fecha_nacimiento", "genero", "direccion", "correo", "telefono" },
-  "datos_academicos": { "carrera", "codigo_carrera", "anio_ingreso", "estado", "pga",
+  "datos_academicos": { "codigo_carrera", "anio_ingreso", "estado", "pga",
                         "cambios_carrera", "cambios_universidad", "asignaturas_convalidadas",
                         "creditos_aprobados", "becas" },
   "financiamiento": { "porcentaje_beca", "porcentaje_pago_directo", "cuotas_impagas" },
@@ -130,6 +140,34 @@ documentos de una colección pueden variar en esto): `publicaciones`, `proyectos
 `direcciones_tesis`, `premios`, `obras`, `exposiciones`, `exposiciones_individuales`,
 `participaciones_colectivas`, `observatorios`. Todas en `snake_case` y con `anio` en lugar de `año`.
 Las publicaciones usan `tipo_publicacion`.
+
+### `departamentos`
+
+30 departamentos. La facultad va embebida (no hay colección `facultades`: solo serían 7 documentos con
+un nombre y ningún atributo propio). El `codigo` coincide con el prefijo de los códigos de sus cursos.
+
+```js
+{ "codigo": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
+```
+
+### `carreras`
+
+19 carreras. La malla se derivó de `Documentacion/Universidad.tex` (16 carreras) y se generó por orden
+de código para AMU, MEC y PEF, que no tenían malla en el `.tex` (campo `fuente_malla`).
+Los cursos de titulación (Seminario de Titulación I/II, Tesis I, etc.) aún no tienen código en el
+catálogo y quedaron fuera de la malla: es un pendiente.
+
+```js
+{
+  "codigo": "INF",
+  "nombre": "Ingeniería Civil Informática",
+  "departamento": "INF",
+  "duracion_semestres": 6,
+  "creditos_totales": 990,
+  "malla": [ { "semestre": 1, "cursos": ["MAT103", "MAT115", "CIC100", "INF100", "CIC101"] } ],
+  "fuente_malla": "Universidad.tex"
+}
+```
 
 ### `funcionarios` (colección nueva, esquema propuesto)
 
@@ -194,8 +232,8 @@ py "script/NuevoAlumno.py" --n 1 --carrera INF --anio-ingreso 2022 --aplicar --c
 ```
 
 `--aplicar` agrega los alumnos a `Alumnos.js`; `--cargar` además los inserta en MongoDB.
-`--semestres N` define cuántos semestres cursó (5 cursos por semestre, tomados en orden de código
-de su carrera más tronco común e inglés) y `--seed N` hace el resultado reproducible.
+`--semestres N` define cuántos semestres cursó, siguiendo la **malla de su carrera** (colección
+`carreras`), y `--seed N` hace el resultado reproducible.
 El detalle del flujo está en `.opencode/skills/agregar-datos/SKILL.md`.
 
 ## 9.3 Agregar docentes con el generador
@@ -239,3 +277,16 @@ Correcciones puntuales aplicadas además de la conversión de formato:
 
 Pendiente menor (no afecta la validación): las fraternidades `Los Maestroa` y `Valde de Carnada`
 tienen posible error de ortografía y están marcadas en el catálogo para revisarlas.
+
+## 11. Refactorización a entidades (aplicada)
+
+`script/RefactorEntidades.py` (migración de una sola vez, conservada como referencia) creó las
+colecciones `departamentos` y `carreras`, y dejó `courses`, `students` y `docentes` referenciando
+por código, como se describe en las secciones 6 y 7. `Catalogos/carreras.csv` se eliminó: la fuente
+de verdad de las carreras es `Base Datos/Carreras.js`.
+
+Pendientes de esta etapa:
+
+- Los cursos de titulación no tienen código en el catálogo; al agregarlos habrá que completar las
+  mallas (hoy solo la de AST los mencionaba).
+- AMU, MEC y PEF tienen malla generada por orden de código, no la oficial del `.tex`.

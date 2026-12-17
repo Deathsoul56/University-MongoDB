@@ -49,7 +49,7 @@ class Generador:
                             | {f["rut"] for f in funcionarios})
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-        self.carreras = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
+        self.carreras = {c["codigo"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
         self.becas = C.catalogo("becas")
         self.fraternidades = C.catalogo("fraternidades")
         self.deportes = C.catalogo("deportes")
@@ -65,30 +65,24 @@ class Generador:
         self.nombres_libres = [n for n in nombres if n["nombre"] not in self.nombres_usados]
         self.rnd.shuffle(self.nombres_libres)
 
-    def cursos_de_carrera(self, codigo_carrera):
-        """Cursos de la carrera en orden de código, más tronco común e idiomas."""
-        prefijos = (codigo_carrera, "CBC", "CIC", "ENG")
-        return [c for c in self.cursos if c["codigo"][:3] in prefijos]
-
     def generar_cursos(self, codigo_carrera, anio_ingreso, semestres):
-        disponibles = self.cursos_de_carrera(codigo_carrera)
-        por_semestre = 5
-        elegidos = disponibles[:semestres * por_semestre]
+        """Cursos según la malla de la carrera (colección carreras), semestre a semestre."""
+        malla = self.carreras[codigo_carrera]["malla"]
         cursos = []
-        for i, curso in enumerate(elegidos):
-            n_semestre = i // por_semestre
-            ultimo = n_semestre == semestres - 1
-            if ultimo:
-                estado = "Cursando"
-            else:
-                estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
-            cursos.append({
-                "codigo": curso["codigo"],
-                "anio": anio_ingreso + n_semestre // 2,
-                "semestre": n_semestre % 2 + 1,
-                "seccion": self.rnd.randint(1, 3),
-                "estado": estado,
-            })
+        for s in malla[:semestres]:
+            n = s["semestre"]
+            for codigo in s["cursos"]:
+                if n == semestres:
+                    estado = "Cursando"
+                else:
+                    estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
+                cursos.append({
+                    "codigo": codigo,
+                    "anio": anio_ingreso + (n - 1) // 2,
+                    "semestre": (n - 1) % 2 + 1,
+                    "seccion": self.rnd.randint(1, 3),
+                    "estado": estado,
+                })
         return cursos
 
     def generar(self):
@@ -129,7 +123,6 @@ class Generador:
                 "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
             },
             "datos_academicos": {
-                "carrera": self.carreras[codigo_carrera],
                 "codigo_carrera": codigo_carrera,
                 "anio_ingreso": anio_ingreso,
                 "estado": "Alumno Activo",
@@ -173,7 +166,7 @@ def main():
     nuevos = [gen.generar() for _ in range(args.n)]
     for a in nuevos:
         p, da = a["datos_personales"], a["datos_academicos"]
-        print(f"\n{p['nombre']} ({a['rut']}) - {da['carrera']} {da['anio_ingreso']}, "
+        print(f"\n{p['nombre']} ({a['rut']}) - {gen.carreras[da['codigo_carrera']]['nombre']} {da['anio_ingreso']}, "
               f"{len(a['cursos'])} cursos, {da['creditos_aprobados']} créditos aprobados")
         print(C.serializar(a, 1))
 

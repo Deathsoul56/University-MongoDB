@@ -83,7 +83,7 @@ db.students.find({"rut": "17894562-9"})
 
 db.students.find(
   {},
-  {"datos_personales.nombre": 1, "datos_academicos.carrera": 1,"rut": 1, "_id": 0}
+  {"datos_personales.nombre": 1, "datos_academicos.codigo_carrera": 1,"rut": 1, "_id": 0}
 )
 
 db.docentes.find(
@@ -140,7 +140,7 @@ db.students.find(
     },
     {
         "datos_personales.nombre": 1,
-        "datos_academicos.carrera": 1,
+        "datos_academicos.codigo_carrera": 1,
         "_id": 0
     }
 );
@@ -152,7 +152,7 @@ db.students.find(
     },
     {
         "datos_personales.nombre": 1,
-        "datos_academicos.carrera": 1,
+        "datos_academicos.codigo_carrera": 1,
         "_id": 0
     }
 );
@@ -168,7 +168,7 @@ db.students.find(
     {
         "rut": 1,
         "datos_personales.nombre": 1,
-        "datos_academicos.carrera": 1,
+        "datos_academicos.codigo_carrera": 1,
         "_id": 0
     }
 )

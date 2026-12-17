@@ -39,6 +39,7 @@ class Generador:
                             | {f["rut"] for f in funcionarios})
         self.nombres_usados = {d["datos_personales"]["nombre"] for d in self.docentes}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
+        self.departamentos = {d["codigo"]: d["nombre"] for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
         self.categorias = C.catalogo("categorias_docente")
         self.dedicaciones = C.catalogo("dedicaciones")
         self.modalidades = C.catalogo("modalidades")
@@ -65,6 +66,7 @@ class Generador:
         if not del_area:
             sys.exit(f"No hay cursos con prefijo {prefijo} en Cursos.js.")
         departamento = del_area[0]["departamento"]
+        nombre_departamento = self.departamentos[departamento]
         rut = self.ruts_libres.pop(0)
 
         # Dos cursos del área: uno inicial y otro avanzado, en semestres distintos.
@@ -95,7 +97,7 @@ class Generador:
         publicaciones = [{
             "titulo": f"Avances en la enseñanza de {curso['nombre']}",
             "anio": a.anio - 1,
-            "revista": f"Revista de {departamento}",
+            "revista": f"Revista de {nombre_departamento}",
             "tipo_publicacion": "Artículo de revista",
         } for curso in elegidos[:1]]
 
@@ -107,15 +109,15 @@ class Generador:
                                               f"{self.rnd.randint(1, 12):02d}-{self.rnd.randint(1, 28):02d}"),
                 "correo": f"{slug(nombre)}@universidad.cl",
                 "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
-                "direccion": f"Departamento de {departamento}",
+                "direccion": f"Departamento de {nombre_departamento}",
             },
             "datos_academicos": {
                 "anio_contratacion": self.rnd.randint(2010, 2023),
                 "departamento": departamento,
                 "cargo": ["Académico", "Investigador"],
                 "dedicacion": self.rnd.choice(self.dedicaciones),
-                "grado_academico": f"Doctor en {departamento}",
-                "areas_de_especializacion": [departamento],
+                "grado_academico": f"Doctor en {nombre_departamento}",
+                "areas_de_especializacion": [nombre_departamento],
                 "categoria": self.rnd.choice(self.categorias),
             },
             "cursos": cursos,
@@ -144,7 +146,7 @@ def main():
     nuevos = [gen.generar() for _ in range(args.n)]
     for d in nuevos:
         da = d["datos_academicos"]
-        print(f"\n{d['datos_personales']['nombre']} ({d['rut']}) - {da['departamento']}, "
+        print(f"\n{d['datos_personales']['nombre']} ({d['rut']}) - {gen.departamentos[da['departamento']]}, "
               f"{len(d['cursos'])} cursos, {len(d['horarios'])} horarios")
         print(C.serializar(d, 1))
 

@@ -85,7 +85,7 @@ def fuera_de_catalogo(valor, catalogo, nulo_ok=True):
 # 1. VALIDACIONES DE courses
 # ============================================================
 
-def validar_courses(db):
+def validar_courses(db, departamentos):
     problemas = 0
     cursos = list(db.courses.find({}, {"_id": 0}))
     codigos = [c.get("codigo") for c in cursos]
@@ -131,7 +131,8 @@ def validar_courses(db):
 
     por_nombre = defaultdict(lambda: {"facultades": set(), "codigos": set()})
     for c in cursos:
-        por_nombre[c.get("nombre")]["facultades"].add(c.get("facultad"))
+        fac = departamentos.get(c.get("departamento"), {}).get("facultad")
+        por_nombre[c.get("nombre")]["facultades"].add(fac)
         por_nombre[c.get("nombre")]["codigos"].add(c.get("codigo"))
     problemas += imprimir_resultado(
         "courses: nombres de curso no repetidos entre facultades",
@@ -143,10 +144,10 @@ def validar_courses(db):
 
     por_depto = defaultdict(list)
     for c in cursos:
-        por_depto[(c.get("facultad"), c.get("departamento"), c.get("nombre"))].append(c.get("codigo"))
+        por_depto[(c.get("departamento"), c.get("nombre"))].append(c.get("codigo"))
     problemas += imprimir_resultado(
         "courses: nombres no repetidos dentro de un departamento",
-        [f"'{n}' ({d}) repetido en {', '.join(cs)}." for (f, d, n), cs in por_depto.items() if len(cs) > 1],
+        [f"'{n}' (departamento {d}) repetido en {', '.join(cs)}." for (d, n), cs in por_depto.items() if len(cs) > 1],
         "Dos códigos distintos no deberían tener el mismo nombre en el mismo departamento.",
     )
 
@@ -168,6 +169,12 @@ def validar_courses(db):
         sorted({m for c in cursos for m in claves_invalidas(c)}),
         "Las claves deben ser minúsculas, sin tildes ni espacios (codigo, creditos, ...).",
     )
+    problemas += imprimir_resultado(
+        "courses: departamento es un código válido de departamentos",
+        [f"{c.get('codigo')}: departamento '{c.get('departamento')}' no existe en departamentos."
+         for c in cursos if c.get("departamento") not in departamentos],
+        "courses solo guarda el código del departamento; el nombre y la facultad salen por $lookup.",
+    )
     return {c["codigo"]: c for c in cursos if "codigo" in c}, problemas
 
 
@@ -175,7 +182,7 @@ def validar_courses(db):
 # 2. VALIDACIONES DE students
 # ============================================================
 
-def validar_students(db, cursos, cat):
+def validar_students(db, cursos, cat, carreras):
     problemas = 0
     alumnos = list(db.students.find({}, {"_id": 0}))
     etiqueta = lambda a: f"'{a.get('datos_personales', {}).get('nombre')}' (RUT {a.get('rut')})"
@@ -275,9 +282,10 @@ def validar_students(db, cursos, cat):
         for d in ex.get("deportes") or []:
             if fuera_de_catalogo(d.get("nombre"), cat["deportes"], nulo_ok=False):
                 errores.append(f"{etiqueta(a)}: deporte '{d.get('nombre')}' fuera de catálogo.")
-        if cat["carreras"].get(da.get("codigo_carrera")) != da.get("carrera"):
-            errores.append(f"{etiqueta(a)}: carrera '{da.get('carrera')}' no corresponde al código "
-                           f"'{da.get('codigo_carrera')}'.")
+        if da.get("codigo_carrera") not in carreras:
+            errores.append(f"{etiqueta(a)}: codigo_carrera '{da.get('codigo_carrera')}' no existe en carreras.")
+        if "carrera" in da:
+            errores.append(f"{etiqueta(a)}: tiene el campo 'carrera' duplicado; el nombre sale de la colección carreras.")
         if fi.get("porcentaje_beca") is not None and fi.get("porcentaje_pago_directo") is not None:
             if abs(fi["porcentaje_beca"] + fi["porcentaje_pago_directo"] - 1) > 1e-9:
                 errores.append(f"{etiqueta(a)}: porcentaje_beca + porcentaje_pago_directo no suma 1.")
@@ -308,7 +316,7 @@ def validar_students(db, cursos, cat):
 # 3. VALIDACIONES DE docentes
 # ============================================================
 
-def validar_docentes(db, cursos, cat, ruts_alumnos):
+def validar_docentes(db, cursos, cat, ruts_alumnos, departamentos):
     problemas = 0
     docentes = list(db.docentes.find({}, {"_id": 0}))
     etiqueta = lambda d: f"'{d.get('datos_personales', {}).get('nombre')}' (RUT {d.get('rut')})"
@@ -377,8 +385,8 @@ def validar_docentes(db, cursos, cat, ruts_alumnos):
     errores = []
     for d in docentes:
         da = d.get("datos_academicos", {})
-        if not da.get("departamento") or str(da.get("departamento")).strip() == "":
-            errores.append(f"{etiqueta(d)} no tiene departamento.")
+        if da.get("departamento") not in departamentos:
+            errores.append(f"{etiqueta(d)}: departamento '{da.get('departamento')}' no es un código válido.")
         if fuera_de_catalogo(da.get("categoria"), cat["categorias_docente"], nulo_ok=False):
             errores.append(f"{etiqueta(d)}: categoria '{da.get('categoria')}' fuera de catálogo.")
         if fuera_de_catalogo(da.get("dedicacion"), cat["dedicaciones"], nulo_ok=False):
@@ -409,7 +417,7 @@ def validar_docentes(db, cursos, cat, ruts_alumnos):
 # 4. VALIDACIONES DE funcionarios
 # ============================================================
 
-def validar_funcionarios(db, cat, ruts_personas):
+def validar_funcionarios(db, cat, ruts_personas, facultades):
     problemas = 0
     if "funcionarios" not in db.list_collection_names():
         return problemas
@@ -438,8 +446,10 @@ def validar_funcionarios(db, cat, ruts_personas):
             errores.append(f"{etiqueta(f)}: tipo_contrato '{dl.get('tipo_contrato')}' fuera de catálogo.")
         if fuera_de_catalogo(dl.get("jornada"), cat["dedicaciones"], nulo_ok=False):
             errores.append(f"{etiqueta(f)}: jornada '{dl.get('jornada')}' fuera de catálogo.")
-        if not dl.get("facultad") or not dl.get("unidad"):
-            errores.append(f"{etiqueta(f)}: falta facultad o unidad.")
+        if not dl.get("unidad"):
+            errores.append(f"{etiqueta(f)}: falta unidad.")
+        if dl.get("facultad") not in facultades:
+            errores.append(f"{etiqueta(f)}: facultad '{dl.get('facultad')}' no existe en departamentos.")
         if fuera_de_catalogo(f.get("datos_personales", {}).get("genero"), cat["generos"], nulo_ok=False):
             errores.append(f"{etiqueta(f)}: genero fuera de catálogo.")
         for dia in (f.get("horario") or {}).get("dias") or []:
@@ -458,11 +468,50 @@ def validar_funcionarios(db, cat, ruts_personas):
     )
     return problemas
 
+# ============================================================
+# 5. VALIDACIONES DE departamentos y carreras
+# ============================================================
+
+def validar_entidades(departamentos, carreras):
+    problemas = 0
+    problemas += imprimir_resultado(
+        "departamentos: nombre y facultad presentes",
+        [f"{d['codigo']}: datos incompletos." for d in departamentos.values()
+         if not d.get("nombre") or not d.get("facultad")],
+    )
+    errores = []
+    for c in carreras.values():
+        if c.get("departamento") not in departamentos:
+            errores.append(f"{c['codigo']}: departamento '{c.get('departamento')}' no existe.")
+        malla = c.get("malla") or []
+        if c.get("duracion_semestres") != len(malla):
+            errores.append(f"{c['codigo']}: duracion_semestres={c.get('duracion_semestres')} "
+                           f"pero la malla tiene {len(malla)} semestres.")
+        for i, s in enumerate(malla, 1):
+            if s.get("semestre") != i:
+                errores.append(f"{c['codigo']}: semestres desordenados o incompletos en la posición {i}.")
+    problemas += imprimir_resultado("carreras: departamento y malla coherentes", errores)
+    return problemas
+
+
+def validar_malla(carreras, cursos):
+    errores = []
+    for c in carreras.values():
+        for s in c.get("malla") or []:
+            for cod in s.get("cursos") or []:
+                if cod not in cursos:
+                    errores.append(f"{c['codigo']} S{s.get('semestre')}: curso inexistente {cod}.")
+    return imprimir_resultado("carreras: los cursos de la malla existen en courses", errores)
+
+
+# ============================================================
+# Ejecución principal
+# ============================================================
+
 def cargar_catalogos():
     cat = {n: C.catalogo(n) for n in ("generos", "estados_alumno", "estados_curso", "becas", "fraternidades",
                                       "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias",
                                       "cargos_funcionario", "tipos_contrato")}
-    cat["carreras"] = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
     return cat
 
 
@@ -479,12 +528,17 @@ def main():
     print(f" VALIDACIONES DE CONSISTENCIA - {args.db}")
     print("=" * 60)
 
-    cursos, p1 = validar_courses(db)
-    ruts_alumnos, p2 = validar_students(db, cursos, cat)
-    ruts_docentes, p3 = validar_docentes(db, cursos, cat, ruts_alumnos)
-    p4 = validar_funcionarios(db, cat, ruts_alumnos | ruts_docentes)
+    departamentos = {d["codigo"]: d for d in db.departamentos.find({}, {"_id": 0})}
+    carreras = {c["codigo"]: c for c in db.carreras.find({}, {"_id": 0})}
+    p0 = validar_entidades(departamentos, carreras)
+    cursos, p1 = validar_courses(db, departamentos)
+    p0 += validar_malla(carreras, cursos)
+    ruts_alumnos, p2 = validar_students(db, cursos, cat, carreras)
+    ruts_docentes, p3 = validar_docentes(db, cursos, cat, ruts_alumnos, departamentos)
+    p4 = validar_funcionarios(db, cat, ruts_alumnos | ruts_docentes,
+                              {d["facultad"] for d in departamentos.values()})
 
-    total = p1 + p2 + p3 + p4
+    total = p0 + p1 + p2 + p3 + p4
     print("\n" + "=" * 60)
     print(f" FIN DE VALIDACIONES - {total} problema(s) en total")
     print("=" * 60)

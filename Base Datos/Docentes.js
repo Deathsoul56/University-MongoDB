@@ -17,7 +17,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2022,
-            "departamento": "Ciencias Básicas",
+            "departamento": "MAT",
             "cargo": ["Rector", "Académico", "Investigador"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Ciencias Físicas",
@@ -123,7 +123,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2021,
-            "departamento": "Ciencias Naturales",
+            "departamento": "FIS",
             "cargo": ["Profesora", "Investigadora"],
             "dedicacion": "Medio tiempo",
             "grado_academico": "Doctora en Física",
@@ -199,7 +199,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1917,
-            "departamento": "Humanidades",
+            "departamento": "PIN",
             "cargo": ["Profesora", "Escritora"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Licenciatura en Letras",
@@ -275,7 +275,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1904,
-            "departamento": "Artes Visuales",
+            "departamento": "AVI",
             "cargo": ["Profesor", "Artista"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Autodidacta",
@@ -351,7 +351,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1933,
-            "departamento": "Física Teórica",
+            "departamento": "FIS",
             "cargo": ["Profesor Emérito", "Investigador"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Física",
@@ -402,7 +402,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1951,
-            "departamento": "Biofísica",
+            "departamento": "BIO",
             "cargo": ["Investigadora Principal", "Profesora Asociada"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctora en Química Física",
@@ -480,7 +480,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1979,
-            "departamento": "Física Teórica y Matemática Aplicada",
+            "departamento": "AST",
             "cargo": ["Profesor Lucasiano de Matemáticas", "Investigador"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Física Teórica",
@@ -537,7 +537,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1965,
-            "departamento": "Primatología y Antropología",
+            "departamento": "BIO",
             "cargo": ["Profesora Visitante", "Investigadora"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Doctora en Etología",
@@ -594,7 +594,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1998,
-            "departamento": "Genómica y Biología Sintética",
+            "departamento": "BIO",
             "cargo": ["Investigador Principal", "Profesor Adjunto"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Fisiología y Farmacología",
@@ -652,7 +652,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2010,
-            "departamento": "Ingeniería Industrial",
+            "departamento": "IND",
             "cargo": ["Investigadora Principal", "Profesora Asociada"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctora en Ciencias de la Ingeniería",
@@ -710,7 +710,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2018,
-            "departamento": "Música",
+            "departamento": "AMU",
             "cargo": ["Profesora", "Compositora"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctora en Música",
@@ -785,7 +785,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2005,
-            "departamento": "Matemáticas",
+            "departamento": "MAT",
             "cargo": ["Investigador Principal", "Profesor Titular"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Matemáticas",
@@ -849,7 +849,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1955,
-            "departamento": "Humanidades",
+            "departamento": "PEL",
             "cargo": ["Profesor", "Escritor"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Doctor en Letras",
@@ -908,7 +908,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 1985,
-            "departamento": "Educación",
+            "departamento": "PED",
             "cargo": ["Profesora Titular", "Investigadora"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctora en Educación",
@@ -995,7 +995,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2000,
-            "departamento": "Artes Visuales",
+            "departamento": "AVI",
             "cargo": ["Profesora Titular", "Artista Visual"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctora en Artes Visuales",
@@ -1088,7 +1088,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2010,
-            "departamento": "Astronomía",
+            "departamento": "AST",
             "cargo": ["Investigador Principal", "Profesor Asociado"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Astrofísica",
@@ -1144,7 +1144,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2018,
-            "departamento": "Industrial",
+            "departamento": "IND",
             "cargo": ["Académico", "Investigador"],
             "dedicacion": "Medio tiempo",
             "grado_academico": "Doctor en Industrial",
@@ -1216,7 +1216,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2022,
-            "departamento": "Matemáticas",
+            "departamento": "MAT",
             "cargo": ["Académico", "Investigador"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Doctor en Matemáticas",
@@ -1296,7 +1296,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2017,
-            "departamento": "Biología",
+            "departamento": "BIO",
             "cargo": ["Académico", "Investigador"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Doctor en Biología",
@@ -1368,7 +1368,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2010,
-            "departamento": "Física",
+            "departamento": "FIS",
             "cargo": ["Académico", "Investigador"],
             "dedicacion": "Tiempo parcial",
             "grado_academico": "Doctor en Física",
@@ -1432,7 +1432,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2022,
-            "departamento": "Informática",
+            "departamento": "INF",
             "cargo": ["Académico", "Investigador"],
             "dedicacion": "Medio tiempo",
             "grado_academico": "Doctor en Informática",

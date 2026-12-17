@@ -24,7 +24,6 @@ db.students.insertMany([
             "telefono": "919359566"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",

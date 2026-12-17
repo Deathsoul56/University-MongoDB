@@ -26,7 +26,7 @@ db.docentes.insertMany([
         },
         "datos_academicos": {
             "anio_contratacion": 2022,
-            "departamento": "Ciencias Básicas",
+            "departamento": "MAT",
             "cargo": ["Rector", "Académico", "Investigador"],
             "dedicacion": "Tiempo completo",
             "grado_academico": "Doctor en Ciencias Físicas",

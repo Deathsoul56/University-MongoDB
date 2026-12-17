@@ -10,7 +10,6 @@ db.students.aggregate([
   {
     $group: {
       _id: "$datos_academicos.codigo_carrera",
-      carrera: { $first: "$datos_academicos.carrera" },
       alumnos: { $sum: 1 },
       creditos_promedio: { $avg: "$datos_academicos.creditos_aprobados" },
       pga_promedio: { $avg: "$datos_academicos.pga" }
@@ -18,10 +17,19 @@ db.students.aggregate([
   },
   { $sort: { alumnos: -1 } },
   {
+    $lookup: {
+      from: "carreras",
+      localField: "_id",
+      foreignField: "codigo",
+      as: "carrera"
+    }
+  },
+  { $unwind: "$carrera" },
+  {
     $project: {
       _id: 0,
       codigo: "$_id",
-      carrera: 1,
+      carrera: "$carrera.nombre",
       alumnos: 1,
       creditos_promedio: { $round: ["$creditos_promedio", 1] },
       pga_promedio: { $round: ["$pga_promedio", 2] }
@@ -90,9 +98,19 @@ db.courses.aggregate([
     }
   },
   {
+    $lookup: {
+      from: "departamentos",
+      localField: "_id",
+      foreignField: "codigo",
+      as: "departamento"
+    }
+  },
+  { $unwind: "$departamento" },
+  {
     $project: {
       _id: 0,
-      departamento: "$_id",
+      departamento: "$departamento.nombre",
+      facultad: "$departamento.facultad",
       cursos_sin_alumnos: 1,
       ejemplos: { $slice: ["$ejemplos", 3] }
     }
@@ -157,11 +175,20 @@ db.docentes.aggregate([
   },
   { $sort: { secciones_totales: -1 } },
   {
+    $lookup: {
+      from: "departamentos",
+      localField: "departamento",
+      foreignField: "codigo",
+      as: "depto"
+    }
+  },
+  { $unwind: "$depto" },
+  {
     $project: {
       _id: 0,
       rut: "$_id",
       nombre: 1,
-      departamento: 1,
+      departamento: "$depto.nombre",
       cursos: 1,
       secciones_totales: 1,
       bloques_semanales: 1
@@ -265,4 +292,34 @@ db.funcionarios.aggregate([
     }
   },
   { $sort: { funcionarios: -1 } }
+])
+
+// ============================================================
+// 9. Avance de un alumno en su carrera, usando la malla (coleccion carreras)
+// ============================================================
+db.students.aggregate([
+  { $match: { "datos_personales.nombre": "Bob Esponja" } },
+  {
+    $lookup: {
+      from: "carreras",
+      localField: "datos_academicos.codigo_carrera",
+      foreignField: "codigo",
+      as: "carrera"
+    }
+  },
+  { $unwind: "$carrera" },
+  {
+    $project: {
+      _id: 0,
+      nombre: "$datos_personales.nombre",
+      carrera: "$carrera.nombre",
+      creditos_aprobados: "$datos_academicos.creditos_aprobados",
+      creditos_totales: "$carrera.creditos_totales",
+      avance: {
+        $round: [{
+          $divide: ["$datos_academicos.creditos_aprobados", "$carrera.creditos_totales"]
+        }, 3]
+      }
+    }
+  }
 ])

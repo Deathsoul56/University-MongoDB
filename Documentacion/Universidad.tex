@@ -1955,7 +1955,6 @@
 				"telefono": "919359566"
 			},
 			"datos_academicos": {
-				"carrera": "Ingeniería Civil Informática",
 				"codigo_carrera": "INF",
 				"anio_ingreso": 2022,
 				"estado": "Alumno Activo",
@@ -2076,6 +2075,46 @@
 				{ "dia": "Lunes", "bloque_horario": [1, 2], "codigo": "MAT103",
 				  "anio": 2022, "semestre": 1, "seccion": 3 }
 			]
+		}
+	\end{verbatim}
+	
+	%--------------------------------------------
+	\subsection{Tabla: Departamentos (departamentos)}
+	%--------------------------------------------
+	
+	\subsubsection{Descripción}
+	Catálogo de los 30 departamentos de la universidad. La facultad va embebida: no hay una colección
+	de facultades porque solo serían 7 documentos con un nombre y ningún atributo propio.
+	El código del departamento coincide con el prefijo de los códigos de sus cursos.
+	
+	\begin{verbatim}
+		{ "codigo": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
+	\end{verbatim}
+	
+	%--------------------------------------------
+	\subsection{Tabla: Carreras (carreras)}
+	%--------------------------------------------
+	
+	\subsubsection{Descripción}
+	Catálogo de las 19 carreras, con su malla curricular por semestre. Las mallas se derivaron de este
+	mismo documento (16 carreras) y se generaron por orden de código para AMU, MEC y PEF.
+	Los alumnos solo guardan \texttt{datos\_academicos.codigo\_carrera}: el nombre de la carrera y su
+	malla se obtienen de esta colección con \texttt{\$lookup}.
+	
+	\subsubsection{Ejemplo de Documento MongoDB}
+	
+	\begin{verbatim}
+		{
+			"codigo": "INF",
+			"nombre": "Ingeniería Civil Informática",
+			"departamento": "INF",
+			"duracion_semestres": 6,
+			"creditos_totales": 990,
+			"malla": [
+				{ "semestre": 1,
+				  "cursos": ["MAT103", "MAT115", "CIC100", "INF100", "CIC101"] }
+			],
+			"fuente_malla": "Universidad.tex"
 		}
 	\end{verbatim}
 	

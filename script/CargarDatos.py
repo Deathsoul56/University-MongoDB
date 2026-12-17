@@ -21,7 +21,14 @@ from pymongo import MongoClient
 
 import Comun as C
 
-COLECCIONES = {"students": "Alumnos", "docentes": "Docentes", "courses": "Cursos", "funcionarios": "Funcionarios"}
+COLECCIONES = {
+    "students": "Alumnos",
+    "docentes": "Docentes",
+    "courses": "Cursos",
+    "funcionarios": "Funcionarios",
+    "departamentos": "Departamentos",
+    "carreras": "Carreras",
+}
 
 
 def a_bson(o):

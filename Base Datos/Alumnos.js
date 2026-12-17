@@ -17,7 +17,6 @@ db.students.insertMany([
             "telefono": "919359566"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -133,7 +132,6 @@ db.students.insertMany([
             "telefono": "923456789"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -241,7 +239,6 @@ db.students.insertMany([
             "telefono": "981804542"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -499,7 +496,6 @@ db.students.insertMany([
             "telefono": "919572536"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -702,7 +698,6 @@ db.students.insertMany([
             "telefono": "946832915"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -777,7 +772,6 @@ db.students.insertMany([
             "telefono": "980415623"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -893,7 +887,6 @@ db.students.insertMany([
             "telefono": "974853158"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -1049,7 +1042,6 @@ db.students.insertMany([
             "telefono": "957812085"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -1350,7 +1342,6 @@ db.students.insertMany([
             "telefono": "998765432"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -1564,7 +1555,6 @@ db.students.insertMany([
             "telefono": "914763708"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -1886,7 +1876,6 @@ db.students.insertMany([
             "telefono": "981467381"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -2098,7 +2087,6 @@ db.students.insertMany([
             "telefono": "901585244"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno en Proceso de Matrícula",
@@ -2219,7 +2207,6 @@ db.students.insertMany([
             "telefono": "930374212"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -2373,7 +2360,6 @@ db.students.insertMany([
             "telefono": "912345678"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -2503,7 +2489,6 @@ db.students.insertMany([
             "telefono": "945548320"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -2610,7 +2595,6 @@ db.students.insertMany([
             "telefono": "948548828"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -2731,7 +2715,6 @@ db.students.insertMany([
             "telefono": "952385664"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -2873,7 +2856,6 @@ db.students.insertMany([
             "telefono": "985511564"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -2994,7 +2976,6 @@ db.students.insertMany([
             "telefono": "912488854"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -3288,7 +3269,6 @@ db.students.insertMany([
             "telefono": "912345678"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -3414,7 +3394,6 @@ db.students.insertMany([
             "telefono": "940166055"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -3540,7 +3519,6 @@ db.students.insertMany([
             "telefono": "945678123"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -3666,7 +3644,6 @@ db.students.insertMany([
             "telefono": "956789012"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -3787,7 +3764,6 @@ db.students.insertMany([
             "telefono": "945678123"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -4041,7 +4017,6 @@ db.students.insertMany([
             "telefono": "912345678"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -4265,7 +4240,6 @@ db.students.insertMany([
             "telefono": "932456789"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -4545,7 +4519,6 @@ db.students.insertMany([
             "telefono": "912345678"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -4944,7 +4917,6 @@ db.students.insertMany([
             "telefono": "938621040"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -5060,7 +5032,6 @@ db.students.insertMany([
             "telefono": "994419900"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -5176,7 +5147,6 @@ db.students.insertMany([
             "telefono": "974330544"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -5283,7 +5253,6 @@ db.students.insertMany([
             "telefono": "912401718"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -5399,7 +5368,6 @@ db.students.insertMany([
             "telefono": "914062724"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -5511,7 +5479,6 @@ db.students.insertMany([
             "telefono": "990703142"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -5627,7 +5594,6 @@ db.students.insertMany([
             "telefono": "915075463"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -5743,7 +5709,6 @@ db.students.insertMany([
             "telefono": "925626756"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -5850,7 +5815,6 @@ db.students.insertMany([
             "telefono": "976505386"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -5962,7 +5926,6 @@ db.students.insertMany([
             "telefono": "950509581"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6069,7 +6032,6 @@ db.students.insertMany([
             "telefono": "932049451"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6185,7 +6147,6 @@ db.students.insertMany([
             "telefono": "918585464"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6292,7 +6253,6 @@ db.students.insertMany([
             "telefono": "911704763"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6408,7 +6368,6 @@ db.students.insertMany([
             "telefono": "950936733"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6524,7 +6483,6 @@ db.students.insertMany([
             "telefono": "953019285"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6631,7 +6589,6 @@ db.students.insertMany([
             "telefono": "976232085"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6743,7 +6700,6 @@ db.students.insertMany([
             "telefono": "917148012"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6859,7 +6815,6 @@ db.students.insertMany([
             "telefono": "999686195"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -6966,7 +6921,6 @@ db.students.insertMany([
             "telefono": "988013178"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7082,7 +7036,6 @@ db.students.insertMany([
             "telefono": "951412798"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7194,7 +7147,6 @@ db.students.insertMany([
             "telefono": "955955761"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7301,7 +7253,6 @@ db.students.insertMany([
             "telefono": "972180628"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7417,7 +7368,6 @@ db.students.insertMany([
             "telefono": "914337981"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7524,7 +7474,6 @@ db.students.insertMany([
             "telefono": "980614849"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7636,7 +7585,6 @@ db.students.insertMany([
             "telefono": "976351291"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7743,7 +7691,6 @@ db.students.insertMany([
             "telefono": "994141191"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7859,7 +7806,6 @@ db.students.insertMany([
             "telefono": "936280227"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -7975,7 +7921,6 @@ db.students.insertMany([
             "telefono": "964610979"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8087,7 +8032,6 @@ db.students.insertMany([
             "telefono": "928660546"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8199,7 +8143,6 @@ db.students.insertMany([
             "telefono": "975809636"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8311,7 +8254,6 @@ db.students.insertMany([
             "telefono": "946911100"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8423,7 +8365,6 @@ db.students.insertMany([
             "telefono": "983001050"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8535,7 +8476,6 @@ db.students.insertMany([
             "telefono": "976547461"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8642,7 +8582,6 @@ db.students.insertMany([
             "telefono": "958315140"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8758,7 +8697,6 @@ db.students.insertMany([
             "telefono": "949802017"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8870,7 +8808,6 @@ db.students.insertMany([
             "telefono": "981388523"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -8982,7 +8919,6 @@ db.students.insertMany([
             "telefono": "948977359"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9098,7 +9034,6 @@ db.students.insertMany([
             "telefono": "974610328"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9210,7 +9145,6 @@ db.students.insertMany([
             "telefono": "961948859"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9326,7 +9260,6 @@ db.students.insertMany([
             "telefono": "983876375"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9433,7 +9366,6 @@ db.students.insertMany([
             "telefono": "911587315"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9549,7 +9481,6 @@ db.students.insertMany([
             "telefono": "956214725"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9661,7 +9592,6 @@ db.students.insertMany([
             "telefono": "953088147"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9777,7 +9707,6 @@ db.students.insertMany([
             "telefono": "958813454"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -9884,7 +9813,6 @@ db.students.insertMany([
             "telefono": "918783033"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10000,7 +9928,6 @@ db.students.insertMany([
             "telefono": "922639355"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10107,7 +10034,6 @@ db.students.insertMany([
             "telefono": "953499325"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10214,7 +10140,6 @@ db.students.insertMany([
             "telefono": "995590530"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10321,7 +10246,6 @@ db.students.insertMany([
             "telefono": "916777953"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10437,7 +10361,6 @@ db.students.insertMany([
             "telefono": "979177999"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10544,7 +10467,6 @@ db.students.insertMany([
             "telefono": "971033268"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10660,7 +10582,6 @@ db.students.insertMany([
             "telefono": "974924426"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10767,7 +10688,6 @@ db.students.insertMany([
             "telefono": "933303035"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10879,7 +10799,6 @@ db.students.insertMany([
             "telefono": "983736247"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -10995,7 +10914,6 @@ db.students.insertMany([
             "telefono": "942895938"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11107,7 +11025,6 @@ db.students.insertMany([
             "telefono": "923814353"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11223,7 +11140,6 @@ db.students.insertMany([
             "telefono": "956314593"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11330,7 +11246,6 @@ db.students.insertMany([
             "telefono": "960740799"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11442,7 +11357,6 @@ db.students.insertMany([
             "telefono": "937845947"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11558,7 +11472,6 @@ db.students.insertMany([
             "telefono": "918836706"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11665,7 +11578,6 @@ db.students.insertMany([
             "telefono": "929134835"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11772,7 +11684,6 @@ db.students.insertMany([
             "telefono": "914108743"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -11888,7 +11799,6 @@ db.students.insertMany([
             "telefono": "945314576"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Informática",
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -12000,7 +11910,6 @@ db.students.insertMany([
             "telefono": "985113559"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -12112,7 +12021,6 @@ db.students.insertMany([
             "telefono": "930939020"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -12224,7 +12132,6 @@ db.students.insertMany([
             "telefono": "969448987"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
@@ -12331,7 +12238,6 @@ db.students.insertMany([
             "telefono": "944863410"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -12508,7 +12414,6 @@ db.students.insertMany([
             "telefono": "962429780"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -12694,7 +12599,6 @@ db.students.insertMany([
             "telefono": "947983078"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -12880,7 +12784,6 @@ db.students.insertMany([
             "telefono": "966700253"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13062,7 +12965,6 @@ db.students.insertMany([
             "telefono": "911022265"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13239,7 +13141,6 @@ db.students.insertMany([
             "telefono": "942464566"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13421,7 +13322,6 @@ db.students.insertMany([
             "telefono": "987892334"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13603,7 +13503,6 @@ db.students.insertMany([
             "telefono": "992321041"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13789,7 +13688,6 @@ db.students.insertMany([
             "telefono": "966832889"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -13971,7 +13869,6 @@ db.students.insertMany([
             "telefono": "970913562"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -14157,7 +14054,6 @@ db.students.insertMany([
             "telefono": "963289390"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -14334,7 +14230,6 @@ db.students.insertMany([
             "telefono": "956283546"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -14516,7 +14411,6 @@ db.students.insertMany([
             "telefono": "919577773"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -14702,7 +14596,6 @@ db.students.insertMany([
             "telefono": "953024738"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -14888,7 +14781,6 @@ db.students.insertMany([
             "telefono": "923863658"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15065,7 +14957,6 @@ db.students.insertMany([
             "telefono": "985547798"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15247,7 +15138,6 @@ db.students.insertMany([
             "telefono": "946656201"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15433,7 +15323,6 @@ db.students.insertMany([
             "telefono": "932022902"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15619,7 +15508,6 @@ db.students.insertMany([
             "telefono": "978773817"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15805,7 +15693,6 @@ db.students.insertMany([
             "telefono": "955815919"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -15991,7 +15878,6 @@ db.students.insertMany([
             "telefono": "927744112"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -16168,7 +16054,6 @@ db.students.insertMany([
             "telefono": "946678066"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -16345,7 +16230,6 @@ db.students.insertMany([
             "telefono": "976955683"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -16527,7 +16411,6 @@ db.students.insertMany([
             "telefono": "941798562"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -16713,7 +16596,6 @@ db.students.insertMany([
             "telefono": "974174147"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -16899,7 +16781,6 @@ db.students.insertMany([
             "telefono": "956714979"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17085,7 +16966,6 @@ db.students.insertMany([
             "telefono": "921885423"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17267,7 +17147,6 @@ db.students.insertMany([
             "telefono": "937329492"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17444,7 +17323,6 @@ db.students.insertMany([
             "telefono": "933275060"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17626,7 +17504,6 @@ db.students.insertMany([
             "telefono": "953051517"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17812,7 +17689,6 @@ db.students.insertMany([
             "telefono": "919180344"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -17994,7 +17870,6 @@ db.students.insertMany([
             "telefono": "995246534"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -18171,7 +18046,6 @@ db.students.insertMany([
             "telefono": "982977931"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -18353,7 +18227,6 @@ db.students.insertMany([
             "telefono": "951141607"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -18539,7 +18412,6 @@ db.students.insertMany([
             "telefono": "930886121"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -18725,7 +18597,6 @@ db.students.insertMany([
             "telefono": "922984872"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -18902,7 +18773,6 @@ db.students.insertMany([
             "telefono": "946573804"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -19079,7 +18949,6 @@ db.students.insertMany([
             "telefono": "921735616"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -19261,7 +19130,6 @@ db.students.insertMany([
             "telefono": "991523005"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -19443,7 +19311,6 @@ db.students.insertMany([
             "telefono": "982573217"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -19629,7 +19496,6 @@ db.students.insertMany([
             "telefono": "950823810"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -19815,7 +19681,6 @@ db.students.insertMany([
             "telefono": "973545013"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20001,7 +19866,6 @@ db.students.insertMany([
             "telefono": "956268517"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20178,7 +20042,6 @@ db.students.insertMany([
             "telefono": "997363906"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20360,7 +20223,6 @@ db.students.insertMany([
             "telefono": "947253868"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20546,7 +20408,6 @@ db.students.insertMany([
             "telefono": "910469888"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20723,7 +20584,6 @@ db.students.insertMany([
             "telefono": "931415503"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -20905,7 +20765,6 @@ db.students.insertMany([
             "telefono": "921759287"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -21091,7 +20950,6 @@ db.students.insertMany([
             "telefono": "938425678"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -21268,7 +21126,6 @@ db.students.insertMany([
             "telefono": "919065699"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
@@ -21445,7 +21302,6 @@ db.students.insertMany([
             "telefono": "928429494"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -21701,7 +21557,6 @@ db.students.insertMany([
             "telefono": "954945069"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -21957,7 +21812,6 @@ db.students.insertMany([
             "telefono": "941335816"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -22213,7 +22067,6 @@ db.students.insertMany([
             "telefono": "916406733"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -22460,7 +22313,6 @@ db.students.insertMany([
             "telefono": "960491545"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -22716,7 +22568,6 @@ db.students.insertMany([
             "telefono": "936821829"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -22972,7 +22823,6 @@ db.students.insertMany([
             "telefono": "964619296"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -23219,7 +23069,6 @@ db.students.insertMany([
             "telefono": "936026588"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -23471,7 +23320,6 @@ db.students.insertMany([
             "telefono": "939501034"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -23723,7 +23571,6 @@ db.students.insertMany([
             "telefono": "963907535"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -23979,7 +23826,6 @@ db.students.insertMany([
             "telefono": "970224827"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -24226,7 +24072,6 @@ db.students.insertMany([
             "telefono": "997265725"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -24482,7 +24327,6 @@ db.students.insertMany([
             "telefono": "947553165"
         },
         "datos_academicos": {
-            "carrera": "Artes Musicales",
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -24738,7 +24582,6 @@ db.students.insertMany([
             "telefono": "966376478"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -24994,7 +24837,6 @@ db.students.insertMany([
             "telefono": "954144429"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -25250,7 +25092,6 @@ db.students.insertMany([
             "telefono": "919358207"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -25502,7 +25343,6 @@ db.students.insertMany([
             "telefono": "979012477"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -25754,7 +25594,6 @@ db.students.insertMany([
             "telefono": "923439046"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -26001,7 +25840,6 @@ db.students.insertMany([
             "telefono": "978249859"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -26253,7 +26091,6 @@ db.students.insertMany([
             "telefono": "947289356"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -26505,7 +26342,6 @@ db.students.insertMany([
             "telefono": "986326930"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -26761,7 +26597,6 @@ db.students.insertMany([
             "telefono": "918489678"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Mecánica",
             "codigo_carrera": "MEC",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -27017,7 +26852,6 @@ db.students.insertMany([
             "telefono": "921475260"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -27269,7 +27103,6 @@ db.students.insertMany([
             "telefono": "944850512"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -27525,7 +27358,6 @@ db.students.insertMany([
             "telefono": "981374181"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Astronomía",
             "codigo_carrera": "AST",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -27781,7 +27613,6 @@ db.students.insertMany([
             "telefono": "913374741"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -28033,7 +27864,6 @@ db.students.insertMany([
             "telefono": "929354147"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -28289,7 +28119,6 @@ db.students.insertMany([
             "telefono": "982275394"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -28536,7 +28365,6 @@ db.students.insertMany([
             "telefono": "992485236"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -28788,7 +28616,6 @@ db.students.insertMany([
             "telefono": "967797963"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -29040,7 +28867,6 @@ db.students.insertMany([
             "telefono": "981059587"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -29287,7 +29113,6 @@ db.students.insertMany([
             "telefono": "923481407"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -29543,7 +29368,6 @@ db.students.insertMany([
             "telefono": "924227660"
         },
         "datos_academicos": {
-            "carrera": "Artes Visuales",
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -29799,7 +29623,6 @@ db.students.insertMany([
             "telefono": "952263817"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -30055,7 +29878,6 @@ db.students.insertMany([
             "telefono": "948441830"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -30302,7 +30124,6 @@ db.students.insertMany([
             "telefono": "935706129"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Industrial",
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -30558,7 +30379,6 @@ db.students.insertMany([
             "telefono": "936983838"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -30814,7 +30634,6 @@ db.students.insertMany([
             "telefono": "950259085"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -31070,7 +30889,6 @@ db.students.insertMany([
             "telefono": "942277601"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -31317,7 +31135,6 @@ db.students.insertMany([
             "telefono": "938181568"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
@@ -31569,7 +31386,6 @@ db.students.insertMany([
             "telefono": "987612668"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -31676,7 +31492,6 @@ db.students.insertMany([
             "telefono": "961845980"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -31792,7 +31607,6 @@ db.students.insertMany([
             "telefono": "978840187"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Física",
             "codigo_carrera": "FIS",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -31908,7 +31722,6 @@ db.students.insertMany([
             "telefono": "918552120"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32024,7 +31837,6 @@ db.students.insertMany([
             "telefono": "988404537"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32140,7 +31952,6 @@ db.students.insertMany([
             "telefono": "919355152"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Educación Física",
             "codigo_carrera": "PEF",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32256,7 +32067,6 @@ db.students.insertMany([
             "telefono": "968597553"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32372,7 +32182,6 @@ db.students.insertMany([
             "telefono": "975814505"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Matemáticas",
             "codigo_carrera": "PEM",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32488,7 +32297,6 @@ db.students.insertMany([
             "telefono": "926180548"
         },
         "datos_academicos": {
-            "carrera": "Artes Teatrales",
             "codigo_carrera": "ATE",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32600,7 +32408,6 @@ db.students.insertMany([
             "telefono": "953122153"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Química",
             "codigo_carrera": "QUI",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32716,7 +32523,6 @@ db.students.insertMany([
             "telefono": "940301441"
         },
         "datos_academicos": {
-            "carrera": "Licenciatura en Biología",
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32823,7 +32629,6 @@ db.students.insertMany([
             "telefono": "936227384"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Comercial",
             "codigo_carrera": "FEN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -32939,7 +32744,6 @@ db.students.insertMany([
             "telefono": "987226614"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil Electrónica",
             "codigo_carrera": "IEL",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -33055,7 +32859,6 @@ db.students.insertMany([
             "telefono": "993962517"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -33162,7 +32965,6 @@ db.students.insertMany([
             "telefono": "995177788"
         },
         "datos_academicos": {
-            "carrera": "Ingeniería Civil",
             "codigo_carrera": "ICV",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -33269,7 +33071,6 @@ db.students.insertMany([
             "telefono": "946218464"
         },
         "datos_academicos": {
-            "carrera": "Pedagogía en Ingles",
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
@@ -33376,7 +33177,6 @@ db.students.insertMany([
             "telefono": "940139678"
         },
         "datos_academicos": {
-            "carrera": "Artes Literarias",
             "codigo_carrera": "ALI",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
