@@ -44,7 +44,9 @@ class Generador:
         self.args = args
         self.alumnos, self.pre, self.post = C.leer_js(C.DIR_JS / "Alumnos.js")
         docentes, _, _ = C.leer_js(C.DIR_JS / "Docentes.js")
-        self.ruts_usados = {a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
+        funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
+        self.ruts_usados = ({a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
+                            | {f["rut"] for f in funcionarios})
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
         self.carreras = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}

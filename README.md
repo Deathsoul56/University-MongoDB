@@ -5,7 +5,7 @@ con datos ficticios temáticos (Bob Esponja, Marvel, DC, científicos famosos, e
 
 ## Colecciones
 
-- **`students`** (33): datos personales, académicos, financiamiento, extracurriculares y cursos cursados.
+- **`students`** (200): datos personales, académicos, financiamiento, extracurriculares y cursos cursados.
 - **`docentes`** (21): datos personales y académicos, cursos dictados, horarios y trayectoria.
 - **`courses`** (618): catálogo de asignaturas con código, facultad, departamento y créditos.
 - **`funcionarios`** (4): personal administrativo (esquema propuesto).
