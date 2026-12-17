@@ -1120,7 +1120,7 @@
 		\hline
 		\endfoot
 		
-		codigo & String & Código único del curso (ej: MAT103, INF100) \\
+		codigo\_curso & String & Código único del curso (ej: MAT103, INF100) \\
 		\hline
 		nombre & String & Nombre completo del curso \\
 		\hline
@@ -1137,7 +1137,7 @@
 	\begin{verbatim}
 		{
 			"_id": ObjectId("..."),
-			"codigo": "MAT103",
+			"codigo_curso": "MAT103",
 			"nombre": "Cálculo I",
 			"facultad": "Ciencias Básicas",
 			"departamento": "Matemáticas",
@@ -1221,7 +1221,7 @@
 			},
 			"cursos": [
 				{
-					"codigo": "MAT103",
+					"codigo_curso": "MAT103",
 					"anio": 2022,
 					"semestre": 1,
 					"seccion": 3,
@@ -1314,11 +1314,11 @@
 				"categoria": "Profesor Titular"
 			},
 			"cursos": [
-				{ "codigo": "MAT103", "anio": 2022, "semestre": 1,
+				{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1,
 				  "secciones": [3], "modalidad": "Presencial" }
 			],
 			"horarios": [
-				{ "dia": "Lunes", "bloque_horario": [1, 2], "codigo": "MAT103",
+				{ "dia": "Lunes", "bloque_horario": [1, 2], "codigo_curso": "MAT103",
 				  "anio": 2022, "semestre": 1, "seccion": 3 }
 			]
 		}
@@ -1334,7 +1334,7 @@
 	El código del departamento coincide con el prefijo de los códigos de sus cursos.
 	
 	\begin{verbatim}
-		{ "codigo": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
+		{ "codigo_departamento": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
 	\end{verbatim}
 	
 	%--------------------------------------------
@@ -1342,8 +1342,10 @@
 	%--------------------------------------------
 	
 	\subsubsection{Descripción}
-	Catálogo de las 19 carreras, con su malla curricular por semestre. Las mallas se derivaron de este
-	mismo documento (16 carreras) y se generaron por orden de código para AMU, MEC y PEF.
+	Catálogo de las 19 carreras, todas con malla curricular de 10 semestres (5 años). Las mallas se
+	derivaron de este mismo documento (16 carreras) y se generaron por orden de código para AMU, MEC
+	y PEF, extendidas luego a 10 semestres. No hay campo \texttt{departamento}: es el mismo código de
+	la carrera, así que el departamento y la facultad se obtienen por \texttt{\$lookup}.
 	Los alumnos solo guardan \texttt{datos\_academicos.codigo\_carrera}: el nombre de la carrera y su
 	malla se obtienen de esta colección con \texttt{\$lookup}.
 	
@@ -1351,10 +1353,9 @@
 	
 	\begin{verbatim}
 		{
-			"codigo": "INF",
+			"codigo_carrera": "INF",
 			"nombre": "Ingeniería Civil Informática",
-			"departamento": "INF",
-			"duracion_semestres": 6,
+			"duracion_semestres": 10,
 			"creditos_totales": 990,
 			"malla": [
 				{ "semestre": 1,

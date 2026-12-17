@@ -22,7 +22,7 @@ db.students.aggregate([
     $lookup: {
       from: "courses",
       localField: "cursos.codigo",
-      foreignField: "codigo",
+      foreignField: "codigo_curso",
       as: "curso"
     }
   },
@@ -44,7 +44,7 @@ db.students.aggregate([
 db.students.find({
   "cursos": {
     $elemMatch: {
-      "codigo": "MAT103"
+      "codigo_curso": "MAT103"
     }
   }
 })
@@ -133,7 +133,7 @@ db.students.find(
     {
         "cursos": {
             $elemMatch: {
-                "codigo": "FRA101",
+                "codigo_curso": "FRA101",
                 "estado": "Aprobado"
             }
         }

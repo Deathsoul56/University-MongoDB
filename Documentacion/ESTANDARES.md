@@ -21,10 +21,12 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 
 ## 2. Nombres de campos
 
-- `snake_case`, minúsculas, **sin tildes ni `ñ`** (`ñ` se escribe `ni`): `anio_ingreso`, `creditos`, `codigo`.
+- `snake_case`, minúsculas, **sin tildes ni `ñ`** (`ñ` se escribe `ni`): `anio_ingreso`, `creditos`, `codigo_curso`.
 - Sin mayúsculas, espacios ni guiones. Las siglas también van en minúscula: `pga`.
 - Las colecciones son `students`, `docentes`, `courses`, `funcionarios`, `departamentos` y `carreras`.
-- Un mismo concepto se llama igual en todas las colecciones: `codigo` (de curso), `anio`, `semestre`, `seccion`.
+- Los códigos indican la entidad para no repetir nombres con significados distintos: `codigo_curso`,
+  `codigo_departamento` y `codigo_carrera`. Lo mismo para `anio`, `semestre` y `seccion`, que se llaman
+  igual en todas las colecciones.
 - Los arrays llevan nombre en plural: `cursos`, `horarios`, `publicaciones`, `deportes`.
 
 ## 3. Valores
@@ -99,13 +101,13 @@ El **esquema de evaluación lo define el docente** para cada oferta (curso + añ
 
 ```js
 // docentes.cursos[]
-{ "codigo": "MAT103", "anio": 2022, "semestre": 1, "secciones": [3], "modalidad": "Presencial",
+{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1, "secciones": [3], "modalidad": "Presencial",
   "evaluacion": [ { "nombre": "Certamen 1", "ponderacion": 0.3 },
                   { "nombre": "Certamen 2", "ponderacion": 0.3 },
                   { "nombre": "Examen", "ponderacion": 0.4 } ] }
 
 // students.cursos[]
-{ "codigo": "MAT103", "anio": 2022, "semestre": 1, "seccion": 3,
+{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1, "seccion": 3,
   "notas": [ { "evaluacion": "Certamen 1", "nota": 5.5 },
              { "evaluacion": "Certamen 2", "nota": 4.8 },
              { "evaluacion": "Examen", "nota": null } ],
@@ -137,18 +139,18 @@ py "script/RecalcularPromedios.py" --aplicar --cargar  # actualiza Alumnos.js y 
 La función `recalcular(alumnos, ofertas)` actualiza `promedio` y `estado` en cada curso y devuelve los
 cambios. Es idempotente: si las notas no cambiaron, no cambia nada.
 
-- Todo `codigo` debe existir en `courses.codigo`.
+- Todo `codigo_curso` debe existir en `courses.codigo_curso`.
 - Un alumno no puede tener el mismo curso dos veces en el mismo `anio` y `semestre`.
 - Un alumno no puede cursar antes de su `anio_ingreso`.
 - `datos_academicos.creditos_aprobados` es **derivado**: suma de `courses.creditos` de sus cursos `Aprobado`.
-- Cada horario de un docente debe corresponder a uno de sus `cursos` (mismo `codigo`, `anio`, `semestre`)
+- Cada horario de un docente debe corresponder a uno de sus `cursos` (mismo `codigo_curso`, `anio`, `semestre`)
   y su `seccion` debe estar en `secciones`.
 
 ## 7. Esquema por colección
 
 ### `courses`
 ```js
-{ "codigo": "MAT103", "nombre": "Cálculo I", "departamento": "MAT", "creditos": 30 }
+{ "codigo_curso": "MAT103", "nombre": "Cálculo I", "departamento": "MAT", "creditos": 30 }
 ```
 Código: prefijo de letras + número `>= 100`, sin saltos dentro de un prefijo. El mismo nombre no puede
 estar en dos facultades ni repetirse en un departamento.
@@ -163,7 +165,7 @@ estar en dos facultades ni repetirse en un departamento.
                         "creditos_aprobados", "becas" },
   "financiamiento": { "porcentaje_beca", "porcentaje_pago_directo", "cuotas_impagas" },
   "datos_extracurriculares": { "deportes": [ { "nombre", "periodos": ["2022-1"] } ], "fraternidad" },
-  "cursos": [ { "codigo", "anio", "semestre", "seccion", "estado",
+  "cursos": [ { "codigo_curso", "anio", "semestre", "seccion", "estado",
                 "notas": [ { "evaluacion", "nota" } ], "promedio" } ]
 }
 ```
@@ -177,9 +179,9 @@ estar en dos facultades ni repetirse en un departamento.
   "datos_personales": { "nombre", "fecha_nacimiento", "correo", "telefono", "direccion" },
   "datos_academicos": { "anio_contratacion", "departamento", "cargo": [], "dedicacion",
                         "grado_academico", "areas_de_especializacion": [], "categoria" },
-  "cursos": [ { "codigo", "anio", "semestre", "secciones": [1, 2], "modalidad",
+  "cursos": [ { "codigo_curso", "anio", "semestre", "secciones": [1, 2], "modalidad",
                 "evaluacion": [ { "nombre", "ponderacion" } ] } ],
-  "horarios": [ { "dia", "bloque_horario": [1, 2], "codigo", "anio", "semestre", "seccion" } ]
+  "horarios": [ { "dia", "bloque_horario": [1, 2], "codigo_curso", "anio", "semestre", "seccion" } ]
 }
 ```
 Las secciones de trayectoria son **opcionales** y solo se agregan cuando el docente las tiene (los
@@ -191,15 +193,17 @@ Las publicaciones usan `tipo_publicacion`.
 ### `departamentos`
 
 30 departamentos. La facultad va embebida (no hay colección `facultades`: solo serían 7 documentos con
-un nombre y ningún atributo propio). El `codigo` coincide con el prefijo de los códigos de sus cursos.
+un nombre y ningún atributo propio). El `codigo_departamento` coincide con el prefijo de los códigos de sus cursos.
 
 ```js
-{ "codigo": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
+{ "codigo_departamento": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
 ```
 
 ### `carreras`
 
-19 carreras, **todas con malla de 10 semestres (5 años)**. La malla se derivó de
+19 carreras, **todas con malla de 10 semestres (5 años)**. No tienen campo `departamento`: es el
+mismo código de la carrera, así que el departamento y la facultad se obtienen por `$lookup` sobre
+`codigo_carrera`. La malla se derivó de
 `Documentacion/Universidad.tex` (16 carreras) y se generó por orden de código para AMU, MEC y PEF;
 después se extendió a 10 semestres con `script/ExtenderMallas.py` (campo `fuente_malla`).
 Los cursos de titulación (Seminario de Titulación I/II, Tesis I, etc.) aún no tienen código en el
@@ -209,9 +213,8 @@ siempre iguales.
 
 ```js
 {
-  "codigo": "INF",
+  "codigo_carrera": "INF",
   "nombre": "Ingeniería Civil Informática",
-  "departamento": "INF",
   "duracion_semestres": 10,
   "creditos_totales": 990,
   "malla": [ { "semestre": 1, "cursos": ["MAT103", "MAT115", "CIC100", "INF100", "CIC101"] } ],

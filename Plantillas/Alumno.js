@@ -27,7 +27,7 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": null,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -54,7 +54,7 @@ db.students.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
@@ -76,7 +76,7 @@ db.students.insertMany([
                 "promedio": 5.2
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
@@ -98,7 +98,7 @@ db.students.insertMany([
                 "promedio": 4.8
             },
             {
-                "codigo": "CIC100",
+                "codigo_curso": "CIC100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 2,
@@ -124,7 +124,7 @@ db.students.insertMany([
                 "promedio": 5.3
             },
             {
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 1,
@@ -150,7 +150,7 @@ db.students.insertMany([
                 "promedio": 4.0
             },
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3,
@@ -172,7 +172,7 @@ db.students.insertMany([
                 "promedio": 4.1
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,
@@ -194,7 +194,7 @@ db.students.insertMany([
                 "promedio": 6.5
             },
             {
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,
@@ -216,7 +216,7 @@ db.students.insertMany([
                 "promedio": 5.0
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 1,
@@ -242,7 +242,7 @@ db.students.insertMany([
                 "promedio": 3.9
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 2,
@@ -268,7 +268,7 @@ db.students.insertMany([
                 "promedio": 6.0
             },
             {
-                "codigo": "ENG101",
+                "codigo_curso": "ENG101",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3,

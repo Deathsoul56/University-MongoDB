@@ -51,11 +51,11 @@ class Generador:
         self.ofertas = defaultdict(list)
         for d in docentes:
             for c in d["cursos"]:
-                self.ofertas[(c["codigo"], c["anio"], c["semestre"])].append(
+                self.ofertas[(c["codigo_curso"], c["anio"], c["semestre"])].append(
                     (c.get("secciones") or [], c.get("evaluacion")))
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-        self.carreras = {c["codigo"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
+        self.carreras = {c["codigo_carrera"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
         self.becas = C.catalogo("becas")
         self.fraternidades = C.catalogo("fraternidades")
         self.deportes = C.catalogo("deportes")
@@ -90,7 +90,7 @@ class Generador:
                 notas = C.generar_notas(esquema, estado, self.rnd) if esquema else None
                 promedio = C.promedio_ponderado(notas, esquema)[0] if esquema else None
                 cursos.append({
-                    "codigo": codigo,
+                    "codigo_curso": codigo,
                     "anio": anio,
                     "semestre": semestre,
                     "seccion": seccion,
@@ -116,8 +116,8 @@ class Generador:
         anio_ingreso = a.anio_ingreso or self.rnd.randint(2020, 2022)
         semestres = a.semestres
         cursos = self.generar_cursos(codigo_carrera, anio_ingreso, semestres)
-        creditos = {c["codigo"]: c["creditos"] for c in self.cursos}
-        aprobados = sum(creditos[c["codigo"]] for c in cursos if c["estado"] == "Aprobado")
+        creditos = {c["codigo_curso"]: c["creditos"] for c in self.cursos}
+        aprobados = sum(creditos[c["codigo_curso"]] for c in cursos if c["estado"] == "Aprobado")
 
         beca = self.rnd.choice(self.becas + [None]) if self.rnd.random() < 0.7 else None
         porcentaje_beca = round(self.rnd.uniform(0.3, 0.9), 1) if beca else 0

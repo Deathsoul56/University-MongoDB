@@ -295,7 +295,7 @@ def calcular_pga(cursos_alumno, creditos):
     for c in cursos_alumno or []:
         if c.get("estado") not in ("Aprobado", "Reprobado") or c.get("promedio") is None:
             continue
-        cred = creditos.get(c["codigo"], 0)
+        cred = creditos.get(c["codigo_curso"], 0)
         suma += c["promedio"] * cred
         total_creditos += cred
     if total_creditos == 0:

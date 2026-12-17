@@ -53,23 +53,23 @@ def main():
 
     carreras, pre, post = C.leer_js(C.DIR_JS / "Carreras.js")
     cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-    departamentos = {d["codigo"]: d for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
-    creditos = {c["codigo"]: c["creditos"] for c in cursos}
-    por_codigo = {c["codigo"]: c for c in cursos}
+    departamentos = {d["codigo_departamento"]: d for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
+    creditos = {c["codigo_curso"]: c["creditos"] for c in cursos}
+    por_codigo = {c["codigo_curso"]: c for c in cursos}
 
     for ca in carreras:
         if ca["duracion_semestres"] >= SEMESTRES_OBJETIVO:
             # Aunque ya esté en 10 semestres, limpia duplicados y recalcula créditos.
             depurar(ca["malla"])
             ca["creditos_totales"] = sum(creditos[c] for s in ca["malla"] for c in s["cursos"])
-            print(f"{ca['codigo']}: ya tiene {ca['duracion_semestres']} semestres, se mantiene.")
+            print(f"{ca['codigo_carrera']}: ya tiene {ca['duracion_semestres']} semestres, se mantiene.")
             continue
         en_malla = {c for s in ca["malla"] for c in s["cursos"]}
-        prefijo = ca["codigo"]
+        prefijo = ca["codigo_carrera"]
         facultad = departamentos[prefijo]["facultad"]
 
         def candidatos(filtro):
-            return [c["codigo"] for c in cursos if c["codigo"] not in en_malla and filtro(c)]
+            return [c["codigo_curso"] for c in cursos if c["codigo_curso"] not in en_malla and filtro(c)]
 
         lista = (candidatos(lambda c: c["departamento"] == prefijo)
                  + candidatos(lambda c: c["departamento"] in COMUNES)
@@ -88,7 +88,7 @@ def main():
         ca["duracion_semestres"] = len(malla)
         ca["creditos_totales"] = sum(creditos[c] for s in malla for c in s["cursos"])
         ca["fuente_malla"] = ca.get("fuente_malla", "") + " + extension a 10 semestres"
-        print(f"{ca['codigo']}: 10 semestres, {sum(len(s['cursos']) for s in malla)} cursos, "
+        print(f"{ca['codigo_carrera']}: 10 semestres, {sum(len(s['cursos']) for s in malla)} cursos, "
               f"{ca['creditos_totales']} créditos.")
 
     if not args.aplicar:

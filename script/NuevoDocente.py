@@ -39,7 +39,7 @@ class Generador:
                             | {f["rut"] for f in funcionarios})
         self.nombres_usados = {d["datos_personales"]["nombre"] for d in self.docentes}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-        self.departamentos = {d["codigo"]: d["nombre"] for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
+        self.departamentos = {d["codigo_departamento"]: d["nombre"] for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
         self.categorias = C.catalogo("categorias_docente")
         self.dedicaciones = C.catalogo("dedicaciones")
         self.modalidades = C.catalogo("modalidades")
@@ -62,7 +62,7 @@ class Generador:
 
         persona = self.nombres_libres.pop(0)
         nombre, prefijo = persona["nombre"], persona["prefijo"]
-        del_area = [c for c in self.cursos if c["codigo"].startswith(prefijo)]
+        del_area = [c for c in self.cursos if c["codigo_curso"].startswith(prefijo)]
         if not del_area:
             sys.exit(f"No hay cursos con prefijo {prefijo} en Cursos.js.")
         departamento = del_area[0]["departamento"]
@@ -78,7 +78,7 @@ class Generador:
             anio = a.anio
             semestre = i + 1
             cursos.append({
-                "codigo": curso["codigo"],
+                "codigo_curso": curso["codigo_curso"],
                 "anio": anio,
                 "semestre": semestre,
                 "secciones": secciones,
@@ -89,7 +89,7 @@ class Generador:
                 horarios.append({
                     "dia": dias[(i * 2 + j) % len(dias)],
                     "bloque_horario": self.rnd.choice(BLOQUES),
-                    "codigo": curso["codigo"],
+                    "codigo_curso": curso["codigo_curso"],
                     "anio": anio,
                     "semestre": semestre,
                     "seccion": seccion,

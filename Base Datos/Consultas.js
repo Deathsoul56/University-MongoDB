@@ -20,7 +20,7 @@ db.students.aggregate([
     $lookup: {
       from: "carreras",
       localField: "_id",
-      foreignField: "codigo",
+      foreignField: "codigo_carrera",
       as: "carrera"
     }
   },
@@ -56,7 +56,7 @@ db.students.aggregate([
     $lookup: {
       from: "courses",
       localField: "_id",
-      foreignField: "codigo",
+      foreignField: "codigo_curso",
       as: "curso"
     }
   },
@@ -84,8 +84,8 @@ db.courses.aggregate([
   {
     $lookup: {
       from: "students",
-      localField: "codigo",
-      foreignField: "cursos.codigo",
+      localField: "codigo_curso",
+      foreignField: "cursos.codigo_curso",
       as: "alumnos"
     }
   },
@@ -101,7 +101,7 @@ db.courses.aggregate([
     $lookup: {
       from: "departamentos",
       localField: "_id",
-      foreignField: "codigo",
+      foreignField: "codigo_departamento",
       as: "departamento"
     }
   },
@@ -158,7 +158,7 @@ db.docentes.aggregate([
     $lookup: {
       from: "courses",
       localField: "cursos.codigo",
-      foreignField: "codigo",
+      foreignField: "codigo_curso",
       as: "curso"
     }
   },
@@ -178,7 +178,7 @@ db.docentes.aggregate([
     $lookup: {
       from: "departamentos",
       localField: "departamento",
-      foreignField: "codigo",
+      foreignField: "codigo_departamento",
       as: "depto"
     }
   },
@@ -229,7 +229,7 @@ db.students.aggregate([
     $lookup: {
       from: "courses",
       localField: "cursos.codigo",
-      foreignField: "codigo",
+      foreignField: "codigo_curso",
       as: "curso"
     }
   },
@@ -303,7 +303,7 @@ db.students.aggregate([
     $lookup: {
       from: "carreras",
       localField: "datos_academicos.codigo_carrera",
-      foreignField: "codigo",
+      foreignField: "codigo_carrera",
       as: "carrera"
     }
   },
@@ -335,7 +335,7 @@ db.students.aggregate([
     $lookup: {
       from: "courses",
       localField: "cursos.codigo",
-      foreignField: "codigo",
+      foreignField: "codigo_curso",
       as: "curso"
     }
   },

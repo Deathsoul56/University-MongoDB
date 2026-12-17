@@ -7,7 +7,7 @@ show collections
 db.departamentos.insertMany([
     // Artes Literarias
     {
-        "codigo": "ALI",
+        "codigo_departamento": "ALI",
         "nombre": "Artes Literarias",
         "facultad": "Bellas Artes"
     },
@@ -15,7 +15,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Musicales
     {
-        "codigo": "AMU",
+        "codigo_departamento": "AMU",
         "nombre": "Artes Musicales",
         "facultad": "Bellas Artes"
     },
@@ -23,7 +23,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Astronomía
     {
-        "codigo": "AST",
+        "codigo_departamento": "AST",
         "nombre": "Astronomía",
         "facultad": "Ciencias Básicas"
     },
@@ -31,7 +31,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Teatrales
     {
-        "codigo": "ATE",
+        "codigo_departamento": "ATE",
         "nombre": "Artes Teatrales",
         "facultad": "Bellas Artes"
     },
@@ -39,7 +39,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Visuales
     {
-        "codigo": "AVI",
+        "codigo_departamento": "AVI",
         "nombre": "Artes Visuales",
         "facultad": "Bellas Artes"
     },
@@ -47,7 +47,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Biología
     {
-        "codigo": "BIO",
+        "codigo_departamento": "BIO",
         "nombre": "Biología",
         "facultad": "Ciencias Básicas"
     },
@@ -55,7 +55,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Común
     {
-        "codigo": "CBC",
+        "codigo_departamento": "CBC",
         "nombre": "Común",
         "facultad": "Ciencias Básicas"
     },
@@ -63,7 +63,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Chino
     {
-        "codigo": "CHI",
+        "codigo_departamento": "CHI",
         "nombre": "Chino",
         "facultad": "Idiomas"
     },
@@ -71,7 +71,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Común
     {
-        "codigo": "CIC",
+        "codigo_departamento": "CIC",
         "nombre": "Común",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -79,7 +79,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingles
     {
-        "codigo": "ENG",
+        "codigo_departamento": "ENG",
         "nombre": "Ingles",
         "facultad": "Idiomas"
     },
@@ -87,7 +87,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Economía
     {
-        "codigo": "FEN",
+        "codigo_departamento": "FEN",
         "nombre": "Economía",
         "facultad": "Economia y Negocios"
     },
@@ -95,7 +95,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Filosofía
     {
-        "codigo": "FIL",
+        "codigo_departamento": "FIL",
         "nombre": "Filosofía",
         "facultad": "Filosofía y Humanidades"
     },
@@ -103,7 +103,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Física
     {
-        "codigo": "FIS",
+        "codigo_departamento": "FIS",
         "nombre": "Física",
         "facultad": "Ciencias Básicas"
     },
@@ -111,7 +111,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Frances
     {
-        "codigo": "FRA",
+        "codigo_departamento": "FRA",
         "nombre": "Frances",
         "facultad": "Idiomas"
     },
@@ -119,7 +119,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Aleman
     {
-        "codigo": "GER",
+        "codigo_departamento": "GER",
         "nombre": "Aleman",
         "facultad": "Idiomas"
     },
@@ -127,7 +127,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Civil
     {
-        "codigo": "ICV",
+        "codigo_departamento": "ICV",
         "nombre": "Civil",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -135,7 +135,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Electrónica
     {
-        "codigo": "IEL",
+        "codigo_departamento": "IEL",
         "nombre": "Electrónica",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -143,7 +143,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Industrial
     {
-        "codigo": "IND",
+        "codigo_departamento": "IND",
         "nombre": "Industrial",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -151,7 +151,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Informática
     {
-        "codigo": "INF",
+        "codigo_departamento": "INF",
         "nombre": "Informática",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -159,7 +159,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Italiano
     {
-        "codigo": "ITA",
+        "codigo_departamento": "ITA",
         "nombre": "Italiano",
         "facultad": "Idiomas"
     },
@@ -167,7 +167,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Japones
     {
-        "codigo": "JAP",
+        "codigo_departamento": "JAP",
         "nombre": "Japones",
         "facultad": "Idiomas"
     },
@@ -175,7 +175,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Matemáticas
     {
-        "codigo": "MAT",
+        "codigo_departamento": "MAT",
         "nombre": "Matemáticas",
         "facultad": "Ciencias Básicas"
     },
@@ -183,7 +183,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Mecanica
     {
-        "codigo": "MEC",
+        "codigo_departamento": "MEC",
         "nombre": "Mecanica",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -191,7 +191,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Común
     {
-        "codigo": "PED",
+        "codigo_departamento": "PED",
         "nombre": "Común",
         "facultad": "Pedagogia"
     },
@@ -199,7 +199,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Educacion Fisica
     {
-        "codigo": "PEF",
+        "codigo_departamento": "PEF",
         "nombre": "Educacion Fisica",
         "facultad": "Pedagogia"
     },
@@ -207,7 +207,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Lenguaje
     {
-        "codigo": "PEL",
+        "codigo_departamento": "PEL",
         "nombre": "Lenguaje",
         "facultad": "Pedagogia"
     },
@@ -215,7 +215,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Matemáticas
     {
-        "codigo": "PEM",
+        "codigo_departamento": "PEM",
         "nombre": "Matemáticas",
         "facultad": "Pedagogia"
     },
@@ -223,7 +223,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingles
     {
-        "codigo": "PIN",
+        "codigo_departamento": "PIN",
         "nombre": "Ingles",
         "facultad": "Pedagogia"
     },
@@ -231,7 +231,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Procesos Industriales
     {
-        "codigo": "PRI",
+        "codigo_departamento": "PRI",
         "nombre": "Procesos Industriales",
         "facultad": "Ciencias de la Ingenieria"
     },
@@ -239,7 +239,7 @@ db.departamentos.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Química
     {
-        "codigo": "QUI",
+        "codigo_departamento": "QUI",
         "nombre": "Química",
         "facultad": "Ciencias Básicas"
     }

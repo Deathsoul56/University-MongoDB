@@ -49,17 +49,17 @@ def clave(s):
 def construir_departamentos(cursos):
     vistos = {}
     for c in cursos:
-        prefijo = re.match(r"[A-Za-z]+", c["codigo"]).group()
+        prefijo = re.match(r"[A-Za-z]+", c["codigo_curso"]).group()
         if prefijo in vistos and vistos[prefijo] != (c["departamento"], c["facultad"]):
             raise ValueError(f"Prefijo {prefijo} con dos departamentos")
         vistos[prefijo] = (c["departamento"], c["facultad"])
-    return [{"codigo": p, "nombre": d, "facultad": f} for p, (d, f) in sorted(vistos.items())]
+    return [{"codigo_departamento": p, "nombre": d, "facultad": f} for p, (d, f) in sorted(vistos.items())]
 
 
 def mallas_desde_tex(cursos, rep):
     por_nombre = defaultdict(list)
     for c in cursos:
-        por_nombre[clave(c["nombre"])].append(c["codigo"])
+        por_nombre[clave(c["nombre"])].append(c["codigo_curso"])
     tex = (C.RAIZ / "Documentacion" / "Universidad.tex").read_text(encoding="utf-8")
     bloque = tex[tex.index(r"\section{Carreras Universitarias}"):tex.index(r"\section{Tablas de la Base de Datos}")]
     partes = re.split(r"\\subsection\{([^}]+)\}", bloque)
@@ -100,7 +100,7 @@ def mallas_desde_tex(cursos, rep):
 
 def malla_generada(codigo_carrera, cursos, semestres=6, por_semestre=6):
     prefijos = (codigo_carrera, "CBC", "CIC", "ENG")
-    disponibles = [c["codigo"] for c in cursos if re.match(r"[A-Za-z]+", c["codigo"]).group() in prefijos]
+    disponibles = [c["codigo_curso"] for c in cursos if re.match(r"[A-Za-z]+", c["codigo_curso"]).group() in prefijos]
     return [{"semestre": i + 1, "cursos": disponibles[i * por_semestre:(i + 1) * por_semestre]}
             for i in range(semestres)]
 
@@ -118,10 +118,10 @@ def main():
 
     departamentos = construir_departamentos(cursos)
     mallas = mallas_desde_tex(cursos, rep)
-    nombres = {f["codigo"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
+    nombres = {f["codigo_curso"]: f["valor"] for f in C.leer_csv(C.DIR_CATALOGOS / "carreras.csv")}
     nombres.update(NOMBRES_EXTRA)
     nombres["PIN"] = "Pedagogía en Inglés"
-    codigos_cursos = {c["codigo"] for c in cursos}
+    codigos_cursos = {c["codigo_curso"] for c in cursos}
 
     carreras = []
     for codigo in sorted(set(nombres) | set(mallas) | set(GENERAR_MALLA)):
@@ -130,13 +130,11 @@ def main():
         else:
             malla, fuente = malla_generada(codigo, cursos), "generada"
             rep.append(f"{codigo}: malla generada por orden de código (no estaba en el .tex)")
-        dept = departamentos_por_codigo = next((d["codigo"] for d in departamentos if d["codigo"] == codigo), codigo)
         carreras.append({
-            "codigo": codigo,
+            "codigo_carrera": codigo,
             "nombre": nombres[codigo],
-            "departamento": dept,
             "duracion_semestres": len(malla),
-            "creditos_totales": sum(next(c["creditos"] for c in cursos if c["codigo"] == cod)
+            "creditos_totales": sum(next(c["creditos"] for c in cursos if c["codigo_curso"] == cod)
                                     for s in malla for cod in s["cursos"] if cod in codigos_cursos),
             "malla": malla,
             "fuente_malla": fuente,
@@ -145,17 +143,17 @@ def main():
         for s in carrera["malla"]:
             for cod in s["cursos"]:
                 if cod not in codigos_cursos:
-                    rep.append(f"ERROR {carrera['codigo']} S{s['semestre']}: curso inexistente {cod}")
+                    rep.append(f"ERROR {carrera['codigo_curso']} S{s['semestre']}: curso inexistente {cod}")
 
-    cursos_nuevos = [{"codigo": c["codigo"], "nombre": c["nombre"],
-                      "departamento": re.match(r"[A-Za-z]+", c["codigo"]).group(),
+    cursos_nuevos = [{"codigo_curso": c["codigo_curso"], "nombre": c["nombre"],
+                      "departamento": re.match(r"[A-Za-z]+", c["codigo_curso"]).group(),
                       "creditos": c["creditos"]} for c in cursos]
 
     for a in alumnos:
         a["datos_academicos"].pop("carrera", None)
 
     for d in docentes:
-        primer_curso = d["cursos"][0]["codigo"] if d["cursos"] else None
+        primer_curso = d["cursos"][0]["codigo_curso"] if d["cursos"] else None
         nuevo = re.match(r"[A-Za-z]+", primer_curso).group() if primer_curso else d["datos_academicos"]["departamento"]
         rep.append(f"docente {d['datos_personales']['nombre']}: departamento "
                    f"'{d['datos_academicos']['departamento']}' -> '{nuevo}'")
@@ -163,7 +161,7 @@ def main():
 
     print(f"Departamentos: {len(departamentos)} | Carreras: {len(carreras)}")
     for c in carreras:
-        print(f"  {c['codigo']:4s} {c['nombre']:35s} {c['duracion_semestres']} sem, "
+        print(f"  {c['codigo_curso']:4s} {c['nombre']:35s} {c['duracion_semestres']} sem, "
               f"{sum(len(s['cursos']) for s in c['malla'])} cursos, {c['creditos_totales']} cred ({c['fuente_malla']})")
     print("\n".join(rep))
     errores = [r for r in rep if r.startswith("ERROR")]

@@ -35,7 +35,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -56,7 +56,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -77,7 +77,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -98,7 +98,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -119,7 +119,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -140,7 +140,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -161,7 +161,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT105",
+                "codigo_curso": "MAT105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -186,7 +186,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT109",
+                "codigo_curso": "MAT109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -207,7 +207,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -232,7 +232,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT117",
+                "codigo_curso": "MAT117",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -257,7 +257,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT124",
+                "codigo_curso": "MAT124",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -278,7 +278,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -303,7 +303,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -332,7 +332,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3
@@ -340,7 +340,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [4, 5],
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 1
@@ -348,7 +348,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 2
@@ -356,7 +356,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3
@@ -364,7 +364,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 2

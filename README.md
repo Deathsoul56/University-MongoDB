@@ -7,12 +7,12 @@ con datos ficticios temáticos (Bob Esponja, Marvel, DC, científicos famosos, e
 
 - **`students`** (200): datos personales, académicos, financiamiento, extracurriculares y cursos cursados.
 - **`docentes`** (21): datos personales y académicos, cursos dictados, horarios y trayectoria.
-- **`courses`** (618): catálogo de asignaturas con código, departamento y créditos.
+- **`courses`** (618): catálogo de asignaturas con `codigo_curso`, departamento y créditos.
 - **`funcionarios`** (4): personal administrativo (esquema propuesto).
 - **`departamentos`** (30): departamentos con su facultad embebida.
 - **`carreras`** (19): carreras con su malla curricular por semestre.
 
-Las referencias son por código: los cursos embebidos en alumnos y docentes solo guardan el `codigo`
+Las referencias son por código: los cursos embebidos en alumnos y docentes solo guardan el `codigo_curso`
 y los datos de la inscripción; el nombre, los créditos, la facultad, el departamento, la carrera y la
 malla se obtienen con `$lookup` desde `courses`, `departamentos` y `carreras`.
 

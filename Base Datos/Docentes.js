@@ -26,7 +26,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -47,7 +47,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -68,7 +68,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -89,7 +89,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -110,7 +110,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -131,7 +131,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -152,7 +152,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT105",
+                "codigo_curso": "MAT105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -177,7 +177,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT109",
+                "codigo_curso": "MAT109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -198,7 +198,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -223,7 +223,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT117",
+                "codigo_curso": "MAT117",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -248,7 +248,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT124",
+                "codigo_curso": "MAT124",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -269,7 +269,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -294,7 +294,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -323,7 +323,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 3
@@ -331,7 +331,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [4, 5],
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 1
@@ -339,7 +339,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2022,
                 "semestre": 1,
                 "seccion": 2
@@ -347,7 +347,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 3
@@ -355,7 +355,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 2
@@ -397,7 +397,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "FIS122",
+                "codigo_curso": "FIS122",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -422,7 +422,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI117",
+                "codigo_curso": "QUI117",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -443,7 +443,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS100",
+                "codigo_curso": "FIS100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -464,7 +464,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -485,7 +485,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -510,7 +510,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -531,7 +531,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS102",
+                "codigo_curso": "FIS102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -556,7 +556,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -577,7 +577,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [2],
@@ -602,7 +602,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS104",
+                "codigo_curso": "FIS104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -623,7 +623,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS105",
+                "codigo_curso": "FIS105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -644,7 +644,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS105",
+                "codigo_curso": "FIS105",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -669,7 +669,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -690,7 +690,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [2],
@@ -715,7 +715,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS107",
+                "codigo_curso": "FIS107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -740,7 +740,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS108",
+                "codigo_curso": "FIS108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -761,7 +761,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS108",
+                "codigo_curso": "FIS108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [2],
@@ -782,7 +782,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS109",
+                "codigo_curso": "FIS109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -803,7 +803,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS110",
+                "codigo_curso": "FIS110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -824,7 +824,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS111",
+                "codigo_curso": "FIS111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -845,7 +845,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS113",
+                "codigo_curso": "FIS113",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -866,7 +866,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS114",
+                "codigo_curso": "FIS114",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -887,7 +887,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS115",
+                "codigo_curso": "FIS115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -908,7 +908,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS117",
+                "codigo_curso": "FIS117",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -929,7 +929,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS118",
+                "codigo_curso": "FIS118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -950,7 +950,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS120",
+                "codigo_curso": "FIS120",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -971,7 +971,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS123",
+                "codigo_curso": "FIS123",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -1000,7 +1000,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [3, 4, 5],
-                "codigo": "FIS122",
+                "codigo_curso": "FIS122",
                 "anio": 2022,
                 "semestre": 2,
                 "seccion": 1
@@ -1008,7 +1008,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [1, 2],
-                "codigo": "QUI117",
+                "codigo_curso": "QUI117",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -1016,7 +1016,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [1, 2],
-                "codigo": "QUI117",
+                "codigo_curso": "QUI117",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -1058,7 +1058,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "PIN111",
+                "codigo_curso": "PIN111",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -1079,7 +1079,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI123",
+                "codigo_curso": "ALI123",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -1100,7 +1100,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN100",
+                "codigo_curso": "PIN100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -1121,7 +1121,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN100",
+                "codigo_curso": "PIN100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -1142,7 +1142,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN101",
+                "codigo_curso": "PIN101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -1163,7 +1163,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN101",
+                "codigo_curso": "PIN101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -1184,7 +1184,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN101",
+                "codigo_curso": "PIN101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -1205,7 +1205,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN102",
+                "codigo_curso": "PIN102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -1226,7 +1226,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN102",
+                "codigo_curso": "PIN102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -1247,7 +1247,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN103",
+                "codigo_curso": "PIN103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -1268,7 +1268,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN103",
+                "codigo_curso": "PIN103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -1293,7 +1293,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN103",
+                "codigo_curso": "PIN103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -1314,7 +1314,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN104",
+                "codigo_curso": "PIN104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -1335,7 +1335,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN104",
+                "codigo_curso": "PIN104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -1360,7 +1360,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN104",
+                "codigo_curso": "PIN104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -1381,7 +1381,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN105",
+                "codigo_curso": "PIN105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -1402,7 +1402,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN105",
+                "codigo_curso": "PIN105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -1427,7 +1427,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN106",
+                "codigo_curso": "PIN106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -1448,7 +1448,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN106",
+                "codigo_curso": "PIN106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -1469,7 +1469,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN107",
+                "codigo_curso": "PIN107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -1490,7 +1490,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN108",
+                "codigo_curso": "PIN108",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -1511,7 +1511,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN109",
+                "codigo_curso": "PIN109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -1536,7 +1536,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN110",
+                "codigo_curso": "PIN110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -1557,7 +1557,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN111",
+                "codigo_curso": "PIN111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -1578,7 +1578,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN112",
+                "codigo_curso": "PIN112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -1599,7 +1599,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN113",
+                "codigo_curso": "PIN113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -1624,7 +1624,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN116",
+                "codigo_curso": "PIN116",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -1649,7 +1649,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN116",
+                "codigo_curso": "PIN116",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -1670,7 +1670,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN117",
+                "codigo_curso": "PIN117",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -1691,7 +1691,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN117",
+                "codigo_curso": "PIN117",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -1712,7 +1712,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN118",
+                "codigo_curso": "PIN118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -1733,7 +1733,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN119",
+                "codigo_curso": "PIN119",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -1754,7 +1754,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PIN120",
+                "codigo_curso": "PIN120",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -1783,7 +1783,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [3, 4, 5],
-                "codigo": "PIN111",
+                "codigo_curso": "PIN111",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -1791,7 +1791,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [1, 2],
-                "codigo": "PIN111",
+                "codigo_curso": "PIN111",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -1799,7 +1799,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [3, 4],
-                "codigo": "ALI123",
+                "codigo_curso": "ALI123",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -1841,7 +1841,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "AVI128",
+                "codigo_curso": "AVI128",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -1866,7 +1866,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -1891,7 +1891,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI100",
+                "codigo_curso": "AVI100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -1916,7 +1916,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI100",
+                "codigo_curso": "AVI100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -1937,7 +1937,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI101",
+                "codigo_curso": "AVI101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -1958,7 +1958,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI101",
+                "codigo_curso": "AVI101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -1983,7 +1983,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI102",
+                "codigo_curso": "AVI102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -2004,7 +2004,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI103",
+                "codigo_curso": "AVI103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -2025,7 +2025,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI104",
+                "codigo_curso": "AVI104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -2046,7 +2046,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI105",
+                "codigo_curso": "AVI105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -2067,7 +2067,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI106",
+                "codigo_curso": "AVI106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -2088,7 +2088,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI107",
+                "codigo_curso": "AVI107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -2113,7 +2113,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -2134,7 +2134,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -2155,7 +2155,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI109",
+                "codigo_curso": "AVI109",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -2180,7 +2180,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI110",
+                "codigo_curso": "AVI110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -2201,7 +2201,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI111",
+                "codigo_curso": "AVI111",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -2222,7 +2222,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI112",
+                "codigo_curso": "AVI112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -2243,7 +2243,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI113",
+                "codigo_curso": "AVI113",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -2268,7 +2268,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI113",
+                "codigo_curso": "AVI113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -2289,7 +2289,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI115",
+                "codigo_curso": "AVI115",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -2310,7 +2310,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI116",
+                "codigo_curso": "AVI116",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -2335,7 +2335,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI116",
+                "codigo_curso": "AVI116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -2356,7 +2356,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI117",
+                "codigo_curso": "AVI117",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -2381,7 +2381,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI118",
+                "codigo_curso": "AVI118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -2402,7 +2402,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI120",
+                "codigo_curso": "AVI120",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -2423,7 +2423,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI122",
+                "codigo_curso": "AVI122",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -2448,7 +2448,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI123",
+                "codigo_curso": "AVI123",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -2473,7 +2473,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI125",
+                "codigo_curso": "AVI125",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -2494,7 +2494,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI126",
+                "codigo_curso": "AVI126",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -2519,7 +2519,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI128",
+                "codigo_curso": "AVI128",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -2540,7 +2540,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI131",
+                "codigo_curso": "AVI131",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -2561,7 +2561,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI132",
+                "codigo_curso": "AVI132",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -2586,7 +2586,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI134",
+                "codigo_curso": "AVI134",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -2607,7 +2607,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI136",
+                "codigo_curso": "AVI136",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -2632,7 +2632,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI138",
+                "codigo_curso": "AVI138",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -2657,7 +2657,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI142",
+                "codigo_curso": "AVI142",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -2682,7 +2682,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [3, 4, 5],
-                "codigo": "AVI128",
+                "codigo_curso": "AVI128",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -2690,7 +2690,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [1, 2, 3, 4, 5],
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -2698,7 +2698,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [1, 2, 3, 4, 5],
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 2
@@ -2740,7 +2740,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "FIS123",
+                "codigo_curso": "FIS123",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -2765,7 +2765,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS116",
+                "codigo_curso": "FIS116",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -2786,7 +2786,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS100",
+                "codigo_curso": "FIS100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -2807,7 +2807,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -2832,7 +2832,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -2853,7 +2853,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS102",
+                "codigo_curso": "FIS102",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -2874,7 +2874,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS102",
+                "codigo_curso": "FIS102",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [2],
@@ -2895,7 +2895,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -2916,7 +2916,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS104",
+                "codigo_curso": "FIS104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -2941,7 +2941,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS104",
+                "codigo_curso": "FIS104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -2962,7 +2962,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS105",
+                "codigo_curso": "FIS105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -2987,7 +2987,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -3008,7 +3008,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -3029,7 +3029,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS107",
+                "codigo_curso": "FIS107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -3054,7 +3054,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS107",
+                "codigo_curso": "FIS107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -3075,7 +3075,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS108",
+                "codigo_curso": "FIS108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -3100,7 +3100,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS109",
+                "codigo_curso": "FIS109",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -3125,7 +3125,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS109",
+                "codigo_curso": "FIS109",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -3146,7 +3146,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS110",
+                "codigo_curso": "FIS110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -3167,7 +3167,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS112",
+                "codigo_curso": "FIS112",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -3192,7 +3192,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS113",
+                "codigo_curso": "FIS113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -3213,7 +3213,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS114",
+                "codigo_curso": "FIS114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -3234,7 +3234,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS116",
+                "codigo_curso": "FIS116",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -3255,7 +3255,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS117",
+                "codigo_curso": "FIS117",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -3280,7 +3280,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS119",
+                "codigo_curso": "FIS119",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -3305,7 +3305,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS121",
+                "codigo_curso": "FIS121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -3326,7 +3326,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS124",
+                "codigo_curso": "FIS124",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -3347,7 +3347,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "publicaciones": [
             {
                 "titulo": "Sobre la electrodinámica de los cuerpos en movimiento",
@@ -3384,7 +3384,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -3405,7 +3405,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO120",
+                "codigo_curso": "BIO120",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -3426,7 +3426,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -3451,7 +3451,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -3472,7 +3472,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -3493,7 +3493,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO102",
+                "codigo_curso": "BIO102",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -3514,7 +3514,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [3],
@@ -3535,7 +3535,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO104",
+                "codigo_curso": "BIO104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -3556,7 +3556,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO105",
+                "codigo_curso": "BIO105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -3581,7 +3581,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO106",
+                "codigo_curso": "BIO106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -3602,7 +3602,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO107",
+                "codigo_curso": "BIO107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -3623,7 +3623,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO108",
+                "codigo_curso": "BIO108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -3644,7 +3644,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO109",
+                "codigo_curso": "BIO109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -3665,7 +3665,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO111",
+                "codigo_curso": "BIO111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -3690,7 +3690,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO112",
+                "codigo_curso": "BIO112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -3715,7 +3715,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -3736,7 +3736,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO116",
+                "codigo_curso": "BIO116",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -3761,7 +3761,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO117",
+                "codigo_curso": "BIO117",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -3782,7 +3782,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO119",
+                "codigo_curso": "BIO119",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -3803,7 +3803,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO122",
+                "codigo_curso": "BIO122",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -3824,7 +3824,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO126",
+                "codigo_curso": "BIO126",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -3845,7 +3845,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO132",
+                "codigo_curso": "BIO132",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -3874,7 +3874,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [2, 3],
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -3882,7 +3882,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [4, 5],
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -3890,7 +3890,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [1, 2, 3],
-                "codigo": "BIO120",
+                "codigo_curso": "BIO120",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -3934,7 +3934,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "AST112",
+                "codigo_curso": "AST112",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -3955,7 +3955,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST107",
+                "codigo_curso": "AST107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -3976,7 +3976,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST100",
+                "codigo_curso": "AST100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -3997,7 +3997,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST101",
+                "codigo_curso": "AST101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -4018,7 +4018,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST101",
+                "codigo_curso": "AST101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -4039,7 +4039,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST101",
+                "codigo_curso": "AST101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -4064,7 +4064,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST102",
+                "codigo_curso": "AST102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -4085,7 +4085,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST103",
+                "codigo_curso": "AST103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -4110,7 +4110,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST103",
+                "codigo_curso": "AST103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -4131,7 +4131,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST104",
+                "codigo_curso": "AST104",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -4152,7 +4152,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST104",
+                "codigo_curso": "AST104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -4177,7 +4177,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST105",
+                "codigo_curso": "AST105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -4202,7 +4202,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST105",
+                "codigo_curso": "AST105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -4227,7 +4227,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST106",
+                "codigo_curso": "AST106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -4252,7 +4252,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST107",
+                "codigo_curso": "AST107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -4273,7 +4273,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST107",
+                "codigo_curso": "AST107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -4294,7 +4294,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST108",
+                "codigo_curso": "AST108",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -4315,7 +4315,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST108",
+                "codigo_curso": "AST108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -4336,7 +4336,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST109",
+                "codigo_curso": "AST109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -4361,7 +4361,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST110",
+                "codigo_curso": "AST110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -4382,7 +4382,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST111",
+                "codigo_curso": "AST111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -4407,7 +4407,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST112",
+                "codigo_curso": "AST112",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -4432,7 +4432,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "publicaciones": [
             {
                 "titulo": "Una breve historia del tiempo",
@@ -4475,7 +4475,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "BIO109",
+                "codigo_curso": "BIO109",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -4496,7 +4496,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIL100",
+                "codigo_curso": "FIL100",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -4517,7 +4517,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -4538,7 +4538,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -4563,7 +4563,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO102",
+                "codigo_curso": "BIO102",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -4588,7 +4588,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -4613,7 +4613,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO104",
+                "codigo_curso": "BIO104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -4638,7 +4638,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO104",
+                "codigo_curso": "BIO104",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -4659,7 +4659,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO105",
+                "codigo_curso": "BIO105",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -4680,7 +4680,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO106",
+                "codigo_curso": "BIO106",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -4701,7 +4701,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO107",
+                "codigo_curso": "BIO107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -4726,7 +4726,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO108",
+                "codigo_curso": "BIO108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -4747,7 +4747,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO109",
+                "codigo_curso": "BIO109",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -4772,7 +4772,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO111",
+                "codigo_curso": "BIO111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -4793,7 +4793,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO113",
+                "codigo_curso": "BIO113",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -4818,7 +4818,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -4839,7 +4839,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO116",
+                "codigo_curso": "BIO116",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -4864,7 +4864,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO118",
+                "codigo_curso": "BIO118",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -4889,7 +4889,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO119",
+                "codigo_curso": "BIO119",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -4910,7 +4910,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO123",
+                "codigo_curso": "BIO123",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -4935,7 +4935,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO127",
+                "codigo_curso": "BIO127",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -4956,7 +4956,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "publicaciones": [
             {
                 "titulo": "In the Shadow of Man",
@@ -4999,7 +4999,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "BIO117",
+                "codigo_curso": "BIO117",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -5020,7 +5020,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO116",
+                "codigo_curso": "BIO116",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -5045,7 +5045,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5066,7 +5066,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -5087,7 +5087,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO102",
+                "codigo_curso": "BIO102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5112,7 +5112,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5133,7 +5133,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO104",
+                "codigo_curso": "BIO104",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -5158,7 +5158,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO105",
+                "codigo_curso": "BIO105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -5179,7 +5179,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO106",
+                "codigo_curso": "BIO106",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -5204,7 +5204,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO107",
+                "codigo_curso": "BIO107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -5225,7 +5225,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO108",
+                "codigo_curso": "BIO108",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -5246,7 +5246,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO109",
+                "codigo_curso": "BIO109",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -5271,7 +5271,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO110",
+                "codigo_curso": "BIO110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -5292,7 +5292,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO112",
+                "codigo_curso": "BIO112",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -5313,7 +5313,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO113",
+                "codigo_curso": "BIO113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5334,7 +5334,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO115",
+                "codigo_curso": "BIO115",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -5355,7 +5355,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO116",
+                "codigo_curso": "BIO116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -5380,7 +5380,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO118",
+                "codigo_curso": "BIO118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -5405,7 +5405,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO120",
+                "codigo_curso": "BIO120",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -5430,7 +5430,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO124",
+                "codigo_curso": "BIO124",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -5455,7 +5455,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO128",
+                "codigo_curso": "BIO128",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -5476,7 +5476,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "publicaciones": [
             {
                 "titulo": "The Sequence of the Human Genome",
@@ -5520,7 +5520,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "IND118",
+                "codigo_curso": "IND118",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -5541,7 +5541,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -5566,7 +5566,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -5587,7 +5587,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND101",
+                "codigo_curso": "IND101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -5608,7 +5608,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND103",
+                "codigo_curso": "IND103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -5629,7 +5629,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND104",
+                "codigo_curso": "IND104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -5654,7 +5654,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND105",
+                "codigo_curso": "IND105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -5679,7 +5679,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND106",
+                "codigo_curso": "IND106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -5704,7 +5704,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND108",
+                "codigo_curso": "IND108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5725,7 +5725,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND110",
+                "codigo_curso": "IND110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -5746,7 +5746,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND112",
+                "codigo_curso": "IND112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -5767,7 +5767,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND114",
+                "codigo_curso": "IND114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -5788,7 +5788,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND116",
+                "codigo_curso": "IND116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -5809,7 +5809,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "publicaciones": [
             {
                 "titulo": "Implementación de tecnologías de Industria 4.0 en procesos de manufactura: un estudio de caso en Chile",
@@ -5853,7 +5853,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "AMU104",
+                "codigo_curso": "AMU104",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -5874,7 +5874,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE150",
+                "codigo_curso": "ATE150",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -5895,7 +5895,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU100",
+                "codigo_curso": "AMU100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -5916,7 +5916,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU100",
+                "codigo_curso": "AMU100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -5941,7 +5941,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU100",
+                "codigo_curso": "AMU100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -5962,7 +5962,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU100",
+                "codigo_curso": "AMU100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -5987,7 +5987,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU100",
+                "codigo_curso": "AMU100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -6012,7 +6012,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU101",
+                "codigo_curso": "AMU101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -6037,7 +6037,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU101",
+                "codigo_curso": "AMU101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -6062,7 +6062,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU101",
+                "codigo_curso": "AMU101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -6087,7 +6087,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU101",
+                "codigo_curso": "AMU101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -6108,7 +6108,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU102",
+                "codigo_curso": "AMU102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -6133,7 +6133,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU102",
+                "codigo_curso": "AMU102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -6154,7 +6154,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU103",
+                "codigo_curso": "AMU103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -6175,7 +6175,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU104",
+                "codigo_curso": "AMU104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -6196,7 +6196,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU104",
+                "codigo_curso": "AMU104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -6221,7 +6221,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU105",
+                "codigo_curso": "AMU105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -6242,7 +6242,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU105",
+                "codigo_curso": "AMU105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -6263,7 +6263,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU106",
+                "codigo_curso": "AMU106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -6284,7 +6284,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU106",
+                "codigo_curso": "AMU106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -6305,7 +6305,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU107",
+                "codigo_curso": "AMU107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -6330,7 +6330,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU108",
+                "codigo_curso": "AMU108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -6355,7 +6355,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU109",
+                "codigo_curso": "AMU109",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -6380,7 +6380,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU109",
+                "codigo_curso": "AMU109",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -6405,7 +6405,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU109",
+                "codigo_curso": "AMU109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -6426,7 +6426,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU110",
+                "codigo_curso": "AMU110",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -6447,7 +6447,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU110",
+                "codigo_curso": "AMU110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -6468,7 +6468,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU110",
+                "codigo_curso": "AMU110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -6489,7 +6489,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU111",
+                "codigo_curso": "AMU111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -6514,7 +6514,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU112",
+                "codigo_curso": "AMU112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -6535,7 +6535,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU113",
+                "codigo_curso": "AMU113",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -6556,7 +6556,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU113",
+                "codigo_curso": "AMU113",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -6581,7 +6581,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU114",
+                "codigo_curso": "AMU114",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -6602,7 +6602,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU114",
+                "codigo_curso": "AMU114",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -6623,7 +6623,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU115",
+                "codigo_curso": "AMU115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -6644,7 +6644,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU117",
+                "codigo_curso": "AMU117",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -6669,7 +6669,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU120",
+                "codigo_curso": "AMU120",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -6690,7 +6690,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU121",
+                "codigo_curso": "AMU121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -6711,7 +6711,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AMU122",
+                "codigo_curso": "AMU122",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -6740,7 +6740,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [3, 4, 5],
-                "codigo": "AMU104",
+                "codigo_curso": "AMU104",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -6748,7 +6748,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [1, 2, 3, 4, 5],
-                "codigo": "ATE150",
+                "codigo_curso": "ATE150",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -6797,7 +6797,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MAT102",
+                "codigo_curso": "MAT102",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -6818,7 +6818,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT117",
+                "codigo_curso": "MAT117",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -6843,7 +6843,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT101",
+                "codigo_curso": "MAT101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -6864,7 +6864,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -6885,7 +6885,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -6910,7 +6910,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT105",
+                "codigo_curso": "MAT105",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -6931,7 +6931,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT107",
+                "codigo_curso": "MAT107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -6952,7 +6952,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -6973,7 +6973,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -6994,7 +6994,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT117",
+                "codigo_curso": "MAT117",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -7019,7 +7019,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT125",
+                "codigo_curso": "MAT125",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -7044,7 +7044,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -7065,7 +7065,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT136",
+                "codigo_curso": "MAT136",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -7090,7 +7090,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "proyectos_investigacion": [
             {
                 "titulo": "Estudio de las curvas elípticas sobre cuerpos finitos y sus aplicaciones en criptografía",
@@ -7140,7 +7140,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "PEL136",
+                "codigo_curso": "PEL136",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -7161,7 +7161,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL100",
+                "codigo_curso": "PEL100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -7182,7 +7182,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL105",
+                "codigo_curso": "PEL105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -7203,7 +7203,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL106",
+                "codigo_curso": "PEL106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -7228,7 +7228,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL107",
+                "codigo_curso": "PEL107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -7253,7 +7253,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL112",
+                "codigo_curso": "PEL112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -7274,7 +7274,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL113",
+                "codigo_curso": "PEL113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -7295,7 +7295,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL115",
+                "codigo_curso": "PEL115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -7316,7 +7316,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEL120",
+                "codigo_curso": "PEL120",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -7341,7 +7341,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [3, 4, 5],
-                "codigo": "PEL136",
+                "codigo_curso": "PEL136",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -7389,7 +7389,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "PED106",
+                "codigo_curso": "PED106",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -7410,7 +7410,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED111",
+                "codigo_curso": "PED111",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -7431,7 +7431,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED100",
+                "codigo_curso": "PED100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -7452,7 +7452,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED101",
+                "codigo_curso": "PED101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -7477,7 +7477,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED101",
+                "codigo_curso": "PED101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -7502,7 +7502,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED101",
+                "codigo_curso": "PED101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -7527,7 +7527,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED101",
+                "codigo_curso": "PED101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -7548,7 +7548,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED102",
+                "codigo_curso": "PED102",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -7573,7 +7573,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED102",
+                "codigo_curso": "PED102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -7598,7 +7598,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED102",
+                "codigo_curso": "PED102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -7623,7 +7623,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED103",
+                "codigo_curso": "PED103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -7644,7 +7644,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED103",
+                "codigo_curso": "PED103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -7669,7 +7669,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED104",
+                "codigo_curso": "PED104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -7690,7 +7690,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED105",
+                "codigo_curso": "PED105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -7715,7 +7715,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED105",
+                "codigo_curso": "PED105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -7736,7 +7736,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED106",
+                "codigo_curso": "PED106",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -7757,7 +7757,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED106",
+                "codigo_curso": "PED106",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -7778,7 +7778,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED106",
+                "codigo_curso": "PED106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -7799,7 +7799,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED107",
+                "codigo_curso": "PED107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -7820,7 +7820,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED107",
+                "codigo_curso": "PED107",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -7845,7 +7845,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED107",
+                "codigo_curso": "PED107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -7866,7 +7866,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED108",
+                "codigo_curso": "PED108",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -7887,7 +7887,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED108",
+                "codigo_curso": "PED108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -7912,7 +7912,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED109",
+                "codigo_curso": "PED109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -7933,7 +7933,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED109",
+                "codigo_curso": "PED109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -7958,7 +7958,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED110",
+                "codigo_curso": "PED110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -7983,7 +7983,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED110",
+                "codigo_curso": "PED110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -8004,7 +8004,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PED111",
+                "codigo_curso": "PED111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -8029,7 +8029,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 3],
-                "codigo": "PED106",
+                "codigo_curso": "PED106",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -8037,7 +8037,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [3, 4],
-                "codigo": "PED111",
+                "codigo_curso": "PED111",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -8098,7 +8098,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "AVI132",
+                "codigo_curso": "AVI132",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -8119,7 +8119,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI133",
+                "codigo_curso": "AVI133",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": null,
@@ -8140,7 +8140,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI100",
+                "codigo_curso": "AVI100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -8161,7 +8161,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI100",
+                "codigo_curso": "AVI100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -8182,7 +8182,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI101",
+                "codigo_curso": "AVI101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -8203,7 +8203,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI102",
+                "codigo_curso": "AVI102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -8228,7 +8228,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI102",
+                "codigo_curso": "AVI102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -8249,7 +8249,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI103",
+                "codigo_curso": "AVI103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -8270,7 +8270,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI105",
+                "codigo_curso": "AVI105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -8291,7 +8291,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI106",
+                "codigo_curso": "AVI106",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -8316,7 +8316,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI107",
+                "codigo_curso": "AVI107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -8337,7 +8337,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI107",
+                "codigo_curso": "AVI107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -8362,7 +8362,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -8387,7 +8387,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI108",
+                "codigo_curso": "AVI108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -8408,7 +8408,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI109",
+                "codigo_curso": "AVI109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -8433,7 +8433,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI110",
+                "codigo_curso": "AVI110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -8454,7 +8454,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI111",
+                "codigo_curso": "AVI111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -8475,7 +8475,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI112",
+                "codigo_curso": "AVI112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -8496,7 +8496,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI113",
+                "codigo_curso": "AVI113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -8517,7 +8517,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI114",
+                "codigo_curso": "AVI114",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -8538,7 +8538,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI115",
+                "codigo_curso": "AVI115",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -8559,7 +8559,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI116",
+                "codigo_curso": "AVI116",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -8580,7 +8580,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI117",
+                "codigo_curso": "AVI117",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -8601,7 +8601,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI118",
+                "codigo_curso": "AVI118",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -8626,7 +8626,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI119",
+                "codigo_curso": "AVI119",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -8647,7 +8647,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI121",
+                "codigo_curso": "AVI121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -8668,7 +8668,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI123",
+                "codigo_curso": "AVI123",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -8693,7 +8693,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI124",
+                "codigo_curso": "AVI124",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -8714,7 +8714,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI125",
+                "codigo_curso": "AVI125",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -8739,7 +8739,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI127",
+                "codigo_curso": "AVI127",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -8760,7 +8760,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI129",
+                "codigo_curso": "AVI129",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -8781,7 +8781,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI132",
+                "codigo_curso": "AVI132",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -8802,7 +8802,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI133",
+                "codigo_curso": "AVI133",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -8823,7 +8823,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI135",
+                "codigo_curso": "AVI135",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -8844,7 +8844,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI137",
+                "codigo_curso": "AVI137",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -8865,7 +8865,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI141",
+                "codigo_curso": "AVI141",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -8886,7 +8886,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AVI143",
+                "codigo_curso": "AVI143",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -8915,7 +8915,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [],
-                "codigo": "AVI132",
+                "codigo_curso": "AVI132",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -8923,7 +8923,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [],
-                "codigo": "AVI133",
+                "codigo_curso": "AVI133",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -8990,7 +8990,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "AST106",
+                "codigo_curso": "AST106",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -9011,7 +9011,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST100",
+                "codigo_curso": "AST100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -9032,7 +9032,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST100",
+                "codigo_curso": "AST100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -9057,7 +9057,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST101",
+                "codigo_curso": "AST101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -9082,7 +9082,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST101",
+                "codigo_curso": "AST101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -9103,7 +9103,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST102",
+                "codigo_curso": "AST102",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -9124,7 +9124,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST102",
+                "codigo_curso": "AST102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -9145,7 +9145,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST103",
+                "codigo_curso": "AST103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -9170,7 +9170,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST104",
+                "codigo_curso": "AST104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -9191,7 +9191,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST104",
+                "codigo_curso": "AST104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -9212,7 +9212,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST105",
+                "codigo_curso": "AST105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -9233,7 +9233,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST105",
+                "codigo_curso": "AST105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -9254,7 +9254,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST106",
+                "codigo_curso": "AST106",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -9275,7 +9275,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST106",
+                "codigo_curso": "AST106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -9296,7 +9296,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST107",
+                "codigo_curso": "AST107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -9321,7 +9321,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST107",
+                "codigo_curso": "AST107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -9346,7 +9346,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST108",
+                "codigo_curso": "AST108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -9367,7 +9367,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST109",
+                "codigo_curso": "AST109",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -9392,7 +9392,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST109",
+                "codigo_curso": "AST109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -9413,7 +9413,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST110",
+                "codigo_curso": "AST110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -9434,7 +9434,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST111",
+                "codigo_curso": "AST111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -9459,7 +9459,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "AST112",
+                "codigo_curso": "AST112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -9480,7 +9480,7 @@ db.docentes.insertMany([
                 ]
             }
         ],
-        "horarios": null,
+        "horarios": [],
         "proyectos_investigacion": [
             {
                 "titulo": "Formación y evolución de los agujeros negros supermasivos",
@@ -9529,7 +9529,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -9550,7 +9550,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND103",
+                "codigo_curso": "IND103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -9571,7 +9571,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -9596,7 +9596,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND102",
+                "codigo_curso": "IND102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -9617,7 +9617,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND104",
+                "codigo_curso": "IND104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -9642,7 +9642,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND105",
+                "codigo_curso": "IND105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -9663,7 +9663,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND106",
+                "codigo_curso": "IND106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -9688,7 +9688,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND107",
+                "codigo_curso": "IND107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -9709,7 +9709,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND109",
+                "codigo_curso": "IND109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -9734,7 +9734,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND111",
+                "codigo_curso": "IND111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -9755,7 +9755,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND113",
+                "codigo_curso": "IND113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -9776,7 +9776,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IND115",
+                "codigo_curso": "IND115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -9801,7 +9801,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [7, 8],
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -9809,7 +9809,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [7, 8],
-                "codigo": "IND100",
+                "codigo_curso": "IND100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -9817,7 +9817,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [3, 4],
-                "codigo": "IND103",
+                "codigo_curso": "IND103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -9855,7 +9855,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MAT100",
+                "codigo_curso": "MAT100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -9876,7 +9876,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -9897,7 +9897,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -9918,7 +9918,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -9939,7 +9939,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT104",
+                "codigo_curso": "MAT104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -9960,7 +9960,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT105",
+                "codigo_curso": "MAT105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -9985,7 +9985,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT108",
+                "codigo_curso": "MAT108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -10006,7 +10006,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT115",
+                "codigo_curso": "MAT115",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10031,7 +10031,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT116",
+                "codigo_curso": "MAT116",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -10056,7 +10056,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT118",
+                "codigo_curso": "MAT118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -10081,7 +10081,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT132",
+                "codigo_curso": "MAT132",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -10102,7 +10102,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MAT135",
+                "codigo_curso": "MAT135",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -10131,7 +10131,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [5, 6],
-                "codigo": "MAT100",
+                "codigo_curso": "MAT100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -10139,7 +10139,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [5, 6],
-                "codigo": "MAT100",
+                "codigo_curso": "MAT100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -10147,7 +10147,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [3, 4],
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -10155,7 +10155,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [1, 2],
-                "codigo": "MAT103",
+                "codigo_curso": "MAT103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 2
@@ -10193,7 +10193,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10218,7 +10218,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -10239,7 +10239,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -10264,7 +10264,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO101",
+                "codigo_curso": "BIO101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -10285,7 +10285,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO102",
+                "codigo_curso": "BIO102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10306,7 +10306,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10331,7 +10331,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO104",
+                "codigo_curso": "BIO104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10356,7 +10356,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO105",
+                "codigo_curso": "BIO105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -10381,7 +10381,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO106",
+                "codigo_curso": "BIO106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -10402,7 +10402,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO107",
+                "codigo_curso": "BIO107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -10427,7 +10427,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO108",
+                "codigo_curso": "BIO108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -10448,7 +10448,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO109",
+                "codigo_curso": "BIO109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -10469,7 +10469,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO110",
+                "codigo_curso": "BIO110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -10494,7 +10494,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO112",
+                "codigo_curso": "BIO112",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -10515,7 +10515,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO114",
+                "codigo_curso": "BIO114",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -10540,7 +10540,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO115",
+                "codigo_curso": "BIO115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -10561,7 +10561,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO117",
+                "codigo_curso": "BIO117",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -10582,7 +10582,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO119",
+                "codigo_curso": "BIO119",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -10607,7 +10607,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO121",
+                "codigo_curso": "BIO121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -10628,7 +10628,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO125",
+                "codigo_curso": "BIO125",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -10653,7 +10653,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "BIO129",
+                "codigo_curso": "BIO129",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -10678,7 +10678,7 @@ db.docentes.insertMany([
             {
                 "dia": "Martes",
                 "bloque_horario": [1, 2],
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -10686,7 +10686,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [5, 6],
-                "codigo": "BIO100",
+                "codigo_curso": "BIO100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -10694,7 +10694,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [3, 4],
-                "codigo": "BIO103",
+                "codigo_curso": "BIO103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -10732,7 +10732,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "FIS100",
+                "codigo_curso": "FIS100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -10753,7 +10753,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -10778,7 +10778,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS100",
+                "codigo_curso": "FIS100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -10799,7 +10799,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -10824,7 +10824,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS101",
+                "codigo_curso": "FIS101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -10849,7 +10849,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS102",
+                "codigo_curso": "FIS102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -10870,7 +10870,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -10891,7 +10891,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -10912,7 +10912,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS104",
+                "codigo_curso": "FIS104",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -10933,7 +10933,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS104",
+                "codigo_curso": "FIS104",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -10954,7 +10954,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS105",
+                "codigo_curso": "FIS105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -10975,7 +10975,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -10996,7 +10996,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS106",
+                "codigo_curso": "FIS106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -11021,7 +11021,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS107",
+                "codigo_curso": "FIS107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -11042,7 +11042,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS108",
+                "codigo_curso": "FIS108",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -11063,7 +11063,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS108",
+                "codigo_curso": "FIS108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -11084,7 +11084,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS109",
+                "codigo_curso": "FIS109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -11109,7 +11109,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS110",
+                "codigo_curso": "FIS110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -11130,7 +11130,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS111",
+                "codigo_curso": "FIS111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -11151,7 +11151,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS112",
+                "codigo_curso": "FIS112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -11172,7 +11172,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS114",
+                "codigo_curso": "FIS114",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -11193,7 +11193,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS115",
+                "codigo_curso": "FIS115",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -11218,7 +11218,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS116",
+                "codigo_curso": "FIS116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -11243,7 +11243,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS118",
+                "codigo_curso": "FIS118",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -11264,7 +11264,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS119",
+                "codigo_curso": "FIS119",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -11285,7 +11285,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FIS122",
+                "codigo_curso": "FIS122",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -11310,7 +11310,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [3, 4],
-                "codigo": "FIS100",
+                "codigo_curso": "FIS100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -11318,7 +11318,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [3, 4],
-                "codigo": "FIS103",
+                "codigo_curso": "FIS103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -11356,7 +11356,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -11377,7 +11377,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF103",
+                "codigo_curso": "INF103",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -11398,7 +11398,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -11423,7 +11423,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -11448,7 +11448,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -11469,7 +11469,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -11494,7 +11494,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -11515,7 +11515,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -11536,7 +11536,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -11561,7 +11561,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF101",
+                "codigo_curso": "INF101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -11586,7 +11586,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF102",
+                "codigo_curso": "INF102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -11607,7 +11607,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF102",
+                "codigo_curso": "INF102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -11628,7 +11628,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF102",
+                "codigo_curso": "INF102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -11649,7 +11649,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "INF106",
+                "codigo_curso": "INF106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -11678,7 +11678,7 @@ db.docentes.insertMany([
             {
                 "dia": "Viernes",
                 "bloque_horario": [7, 8],
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 1
@@ -11686,7 +11686,7 @@ db.docentes.insertMany([
             {
                 "dia": "Jueves",
                 "bloque_horario": [7, 8],
-                "codigo": "INF100",
+                "codigo_curso": "INF100",
                 "anio": 2023,
                 "semestre": 1,
                 "seccion": 2
@@ -11694,7 +11694,7 @@ db.docentes.insertMany([
             {
                 "dia": "Lunes",
                 "bloque_horario": [5, 6],
-                "codigo": "INF103",
+                "codigo_curso": "INF103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 1
@@ -11702,7 +11702,7 @@ db.docentes.insertMany([
             {
                 "dia": "Miércoles",
                 "bloque_horario": [3, 4],
-                "codigo": "INF103",
+                "codigo_curso": "INF103",
                 "anio": 2023,
                 "semestre": 2,
                 "seccion": 2
@@ -11740,7 +11740,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "ALI100",
+                "codigo_curso": "ALI100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -11761,7 +11761,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI100",
+                "codigo_curso": "ALI100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -11782,7 +11782,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI100",
+                "codigo_curso": "ALI100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -11803,7 +11803,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI100",
+                "codigo_curso": "ALI100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -11824,7 +11824,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI101",
+                "codigo_curso": "ALI101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -11845,7 +11845,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI101",
+                "codigo_curso": "ALI101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -11866,7 +11866,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI101",
+                "codigo_curso": "ALI101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -11887,7 +11887,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI101",
+                "codigo_curso": "ALI101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -11908,7 +11908,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI102",
+                "codigo_curso": "ALI102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -11933,7 +11933,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI102",
+                "codigo_curso": "ALI102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -11954,7 +11954,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI102",
+                "codigo_curso": "ALI102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -11975,7 +11975,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI103",
+                "codigo_curso": "ALI103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -12000,7 +12000,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI103",
+                "codigo_curso": "ALI103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -12021,7 +12021,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI104",
+                "codigo_curso": "ALI104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -12042,7 +12042,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI104",
+                "codigo_curso": "ALI104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -12063,7 +12063,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI104",
+                "codigo_curso": "ALI104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -12084,7 +12084,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI105",
+                "codigo_curso": "ALI105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -12109,7 +12109,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI106",
+                "codigo_curso": "ALI106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -12130,7 +12130,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI106",
+                "codigo_curso": "ALI106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -12151,7 +12151,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI107",
+                "codigo_curso": "ALI107",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -12176,7 +12176,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI107",
+                "codigo_curso": "ALI107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -12201,7 +12201,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI108",
+                "codigo_curso": "ALI108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -12222,7 +12222,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI108",
+                "codigo_curso": "ALI108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -12243,7 +12243,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI108",
+                "codigo_curso": "ALI108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -12264,7 +12264,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI109",
+                "codigo_curso": "ALI109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -12285,7 +12285,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI109",
+                "codigo_curso": "ALI109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -12306,7 +12306,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI110",
+                "codigo_curso": "ALI110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -12327,7 +12327,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI111",
+                "codigo_curso": "ALI111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -12348,7 +12348,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI111",
+                "codigo_curso": "ALI111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -12369,7 +12369,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI111",
+                "codigo_curso": "ALI111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -12390,7 +12390,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI112",
+                "codigo_curso": "ALI112",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -12411,7 +12411,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI112",
+                "codigo_curso": "ALI112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -12436,7 +12436,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI113",
+                "codigo_curso": "ALI113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -12457,7 +12457,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI114",
+                "codigo_curso": "ALI114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -12482,7 +12482,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI115",
+                "codigo_curso": "ALI115",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -12503,7 +12503,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI115",
+                "codigo_curso": "ALI115",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -12528,7 +12528,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI116",
+                "codigo_curso": "ALI116",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -12549,7 +12549,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI116",
+                "codigo_curso": "ALI116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -12570,7 +12570,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI117",
+                "codigo_curso": "ALI117",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -12595,7 +12595,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ALI118",
+                "codigo_curso": "ALI118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -12641,7 +12641,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "ATE100",
+                "codigo_curso": "ATE100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -12666,7 +12666,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE100",
+                "codigo_curso": "ATE100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -12691,7 +12691,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE100",
+                "codigo_curso": "ATE100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -12712,7 +12712,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE101",
+                "codigo_curso": "ATE101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -12733,7 +12733,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE101",
+                "codigo_curso": "ATE101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -12758,7 +12758,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE101",
+                "codigo_curso": "ATE101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -12783,7 +12783,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE102",
+                "codigo_curso": "ATE102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -12804,7 +12804,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE102",
+                "codigo_curso": "ATE102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -12829,7 +12829,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE103",
+                "codigo_curso": "ATE103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -12854,7 +12854,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE104",
+                "codigo_curso": "ATE104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -12875,7 +12875,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE105",
+                "codigo_curso": "ATE105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -12900,7 +12900,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE106",
+                "codigo_curso": "ATE106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -12921,7 +12921,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE107",
+                "codigo_curso": "ATE107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -12942,7 +12942,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE108",
+                "codigo_curso": "ATE108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -12963,7 +12963,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE108",
+                "codigo_curso": "ATE108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -12984,7 +12984,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE109",
+                "codigo_curso": "ATE109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -13009,7 +13009,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE110",
+                "codigo_curso": "ATE110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -13034,7 +13034,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE111",
+                "codigo_curso": "ATE111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -13055,7 +13055,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE112",
+                "codigo_curso": "ATE112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -13080,7 +13080,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE113",
+                "codigo_curso": "ATE113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -13101,7 +13101,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE114",
+                "codigo_curso": "ATE114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -13126,7 +13126,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE121",
+                "codigo_curso": "ATE121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -13147,7 +13147,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE122",
+                "codigo_curso": "ATE122",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -13172,7 +13172,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE139",
+                "codigo_curso": "ATE139",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -13197,7 +13197,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE139",
+                "codigo_curso": "ATE139",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -13218,7 +13218,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE143",
+                "codigo_curso": "ATE143",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -13239,7 +13239,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ATE144",
+                "codigo_curso": "ATE144",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -13285,7 +13285,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "CBC100",
+                "codigo_curso": "CBC100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13310,7 +13310,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC100",
+                "codigo_curso": "CBC100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13335,7 +13335,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC100",
+                "codigo_curso": "CBC100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13360,7 +13360,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC100",
+                "codigo_curso": "CBC100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -13381,7 +13381,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC100",
+                "codigo_curso": "CBC100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13406,7 +13406,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC101",
+                "codigo_curso": "CBC101",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13427,7 +13427,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC101",
+                "codigo_curso": "CBC101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13448,7 +13448,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC101",
+                "codigo_curso": "CBC101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13469,7 +13469,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC101",
+                "codigo_curso": "CBC101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -13490,7 +13490,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC101",
+                "codigo_curso": "CBC101",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13511,7 +13511,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13532,7 +13532,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13553,7 +13553,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -13574,7 +13574,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13595,7 +13595,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -13620,7 +13620,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC102",
+                "codigo_curso": "CBC102",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13641,7 +13641,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13662,7 +13662,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13683,7 +13683,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -13704,7 +13704,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13725,7 +13725,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -13750,7 +13750,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC103",
+                "codigo_curso": "CBC103",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13771,7 +13771,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13792,7 +13792,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13813,7 +13813,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -13834,7 +13834,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13855,7 +13855,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -13876,7 +13876,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC104",
+                "codigo_curso": "CBC104",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -13897,7 +13897,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC105",
+                "codigo_curso": "CBC105",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -13918,7 +13918,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC105",
+                "codigo_curso": "CBC105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -13939,7 +13939,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC105",
+                "codigo_curso": "CBC105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -13960,7 +13960,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC105",
+                "codigo_curso": "CBC105",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -13985,7 +13985,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC106",
+                "codigo_curso": "CBC106",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14010,7 +14010,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC106",
+                "codigo_curso": "CBC106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14031,7 +14031,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC106",
+                "codigo_curso": "CBC106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14052,7 +14052,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC106",
+                "codigo_curso": "CBC106",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14073,7 +14073,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC107",
+                "codigo_curso": "CBC107",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14094,7 +14094,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC107",
+                "codigo_curso": "CBC107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14115,7 +14115,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC107",
+                "codigo_curso": "CBC107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -14140,7 +14140,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC107",
+                "codigo_curso": "CBC107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14161,7 +14161,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC107",
+                "codigo_curso": "CBC107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14186,7 +14186,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC108",
+                "codigo_curso": "CBC108",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14207,7 +14207,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC108",
+                "codigo_curso": "CBC108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14232,7 +14232,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC108",
+                "codigo_curso": "CBC108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -14253,7 +14253,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC108",
+                "codigo_curso": "CBC108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14278,7 +14278,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC108",
+                "codigo_curso": "CBC108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14303,7 +14303,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC109",
+                "codigo_curso": "CBC109",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14324,7 +14324,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC109",
+                "codigo_curso": "CBC109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14349,7 +14349,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC109",
+                "codigo_curso": "CBC109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -14370,7 +14370,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC109",
+                "codigo_curso": "CBC109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14395,7 +14395,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC109",
+                "codigo_curso": "CBC109",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14416,7 +14416,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC110",
+                "codigo_curso": "CBC110",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14437,7 +14437,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC110",
+                "codigo_curso": "CBC110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14462,7 +14462,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC111",
+                "codigo_curso": "CBC111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14483,7 +14483,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC111",
+                "codigo_curso": "CBC111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14504,7 +14504,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC112",
+                "codigo_curso": "CBC112",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14525,7 +14525,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC112",
+                "codigo_curso": "CBC112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14550,7 +14550,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CBC112",
+                "codigo_curso": "CBC112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -14600,7 +14600,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "CHI100",
+                "codigo_curso": "CHI100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -14621,7 +14621,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CHI101",
+                "codigo_curso": "CHI101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -14642,7 +14642,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CHI102",
+                "codigo_curso": "CHI102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -14663,7 +14663,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CHI103",
+                "codigo_curso": "CHI103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -14713,7 +14713,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "CIC100",
+                "codigo_curso": "CIC100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -14734,7 +14734,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC100",
+                "codigo_curso": "CIC100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14755,7 +14755,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC100",
+                "codigo_curso": "CIC100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14780,7 +14780,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC100",
+                "codigo_curso": "CIC100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14801,7 +14801,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC101",
+                "codigo_curso": "CIC101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14826,7 +14826,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC101",
+                "codigo_curso": "CIC101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -14851,7 +14851,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC101",
+                "codigo_curso": "CIC101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -14872,7 +14872,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC102",
+                "codigo_curso": "CIC102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14897,7 +14897,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC102",
+                "codigo_curso": "CIC102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14918,7 +14918,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC103",
+                "codigo_curso": "CIC103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14939,7 +14939,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "CIC103",
+                "codigo_curso": "CIC103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -14985,7 +14985,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -15006,7 +15006,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -15031,7 +15031,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15056,7 +15056,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -15077,7 +15077,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG100",
+                "codigo_curso": "ENG100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15098,7 +15098,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG101",
+                "codigo_curso": "ENG101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15119,7 +15119,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG101",
+                "codigo_curso": "ENG101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15140,7 +15140,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG101",
+                "codigo_curso": "ENG101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -15161,7 +15161,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG101",
+                "codigo_curso": "ENG101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15186,7 +15186,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG102",
+                "codigo_curso": "ENG102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -15207,7 +15207,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG102",
+                "codigo_curso": "ENG102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15228,7 +15228,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG102",
+                "codigo_curso": "ENG102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -15253,7 +15253,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG102",
+                "codigo_curso": "ENG102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -15274,7 +15274,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG103",
+                "codigo_curso": "ENG103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -15299,7 +15299,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG103",
+                "codigo_curso": "ENG103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -15324,7 +15324,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG103",
+                "codigo_curso": "ENG103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -15349,7 +15349,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG104",
+                "codigo_curso": "ENG104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -15374,7 +15374,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG105",
+                "codigo_curso": "ENG105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -15395,7 +15395,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ENG105",
+                "codigo_curso": "ENG105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -15441,7 +15441,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "FEN100",
+                "codigo_curso": "FEN100",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -15466,7 +15466,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN100",
+                "codigo_curso": "FEN100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -15491,7 +15491,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN101",
+                "codigo_curso": "FEN101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -15512,7 +15512,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN101",
+                "codigo_curso": "FEN101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -15537,7 +15537,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN101",
+                "codigo_curso": "FEN101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -15558,7 +15558,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN102",
+                "codigo_curso": "FEN102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -15579,7 +15579,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN102",
+                "codigo_curso": "FEN102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -15600,7 +15600,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN103",
+                "codigo_curso": "FEN103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -15621,7 +15621,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN104",
+                "codigo_curso": "FEN104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -15642,7 +15642,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN105",
+                "codigo_curso": "FEN105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -15667,7 +15667,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN106",
+                "codigo_curso": "FEN106",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -15688,7 +15688,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN107",
+                "codigo_curso": "FEN107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -15713,7 +15713,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN108",
+                "codigo_curso": "FEN108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -15738,7 +15738,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN109",
+                "codigo_curso": "FEN109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -15759,7 +15759,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN110",
+                "codigo_curso": "FEN110",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -15780,7 +15780,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN111",
+                "codigo_curso": "FEN111",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -15801,7 +15801,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN112",
+                "codigo_curso": "FEN112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -15826,7 +15826,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FEN119",
+                "codigo_curso": "FEN119",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -15872,7 +15872,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "FRA100",
+                "codigo_curso": "FRA100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -15893,7 +15893,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FRA100",
+                "codigo_curso": "FRA100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -15914,7 +15914,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FRA101",
+                "codigo_curso": "FRA101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -15935,7 +15935,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FRA101",
+                "codigo_curso": "FRA101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -15956,7 +15956,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FRA102",
+                "codigo_curso": "FRA102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -15977,7 +15977,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "FRA103",
+                "codigo_curso": "FRA103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -16027,7 +16027,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "GER100",
+                "codigo_curso": "GER100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -16048,7 +16048,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "GER101",
+                "codigo_curso": "GER101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -16094,7 +16094,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "ICV100",
+                "codigo_curso": "ICV100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16119,7 +16119,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV100",
+                "codigo_curso": "ICV100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -16144,7 +16144,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV101",
+                "codigo_curso": "ICV101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16165,7 +16165,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV101",
+                "codigo_curso": "ICV101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -16190,7 +16190,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV102",
+                "codigo_curso": "ICV102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16211,7 +16211,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV102",
+                "codigo_curso": "ICV102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -16232,7 +16232,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV103",
+                "codigo_curso": "ICV103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -16257,7 +16257,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV103",
+                "codigo_curso": "ICV103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -16278,7 +16278,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV104",
+                "codigo_curso": "ICV104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16299,7 +16299,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV104",
+                "codigo_curso": "ICV104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -16320,7 +16320,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV105",
+                "codigo_curso": "ICV105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -16341,7 +16341,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV105",
+                "codigo_curso": "ICV105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -16362,7 +16362,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV106",
+                "codigo_curso": "ICV106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16383,7 +16383,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV106",
+                "codigo_curso": "ICV106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -16404,7 +16404,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV107",
+                "codigo_curso": "ICV107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16425,7 +16425,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV108",
+                "codigo_curso": "ICV108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16450,7 +16450,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV109",
+                "codigo_curso": "ICV109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16475,7 +16475,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV110",
+                "codigo_curso": "ICV110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16496,7 +16496,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV111",
+                "codigo_curso": "ICV111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -16517,7 +16517,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV112",
+                "codigo_curso": "ICV112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -16542,7 +16542,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV113",
+                "codigo_curso": "ICV113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16563,7 +16563,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV114",
+                "codigo_curso": "ICV114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16584,7 +16584,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV115",
+                "codigo_curso": "ICV115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16609,7 +16609,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV116",
+                "codigo_curso": "ICV116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16630,7 +16630,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "ICV117",
+                "codigo_curso": "ICV117",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -16680,7 +16680,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "IEL100",
+                "codigo_curso": "IEL100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -16701,7 +16701,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL100",
+                "codigo_curso": "IEL100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -16722,7 +16722,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL100",
+                "codigo_curso": "IEL100",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -16743,7 +16743,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL101",
+                "codigo_curso": "IEL101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -16768,7 +16768,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL101",
+                "codigo_curso": "IEL101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -16789,7 +16789,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL102",
+                "codigo_curso": "IEL102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -16814,7 +16814,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL102",
+                "codigo_curso": "IEL102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16835,7 +16835,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL103",
+                "codigo_curso": "IEL103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -16856,7 +16856,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL103",
+                "codigo_curso": "IEL103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16877,7 +16877,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL104",
+                "codigo_curso": "IEL104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -16898,7 +16898,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL104",
+                "codigo_curso": "IEL104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16919,7 +16919,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL105",
+                "codigo_curso": "IEL105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -16940,7 +16940,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL105",
+                "codigo_curso": "IEL105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16965,7 +16965,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL106",
+                "codigo_curso": "IEL106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -16986,7 +16986,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL106",
+                "codigo_curso": "IEL106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -17007,7 +17007,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL107",
+                "codigo_curso": "IEL107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -17028,7 +17028,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL108",
+                "codigo_curso": "IEL108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -17049,7 +17049,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL109",
+                "codigo_curso": "IEL109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -17070,7 +17070,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL110",
+                "codigo_curso": "IEL110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -17095,7 +17095,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL111",
+                "codigo_curso": "IEL111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -17120,7 +17120,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL112",
+                "codigo_curso": "IEL112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17145,7 +17145,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "IEL113",
+                "codigo_curso": "IEL113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17191,7 +17191,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "MEC100",
+                "codigo_curso": "MEC100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -17212,7 +17212,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC100",
+                "codigo_curso": "MEC100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -17233,7 +17233,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC101",
+                "codigo_curso": "MEC101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -17254,7 +17254,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC101",
+                "codigo_curso": "MEC101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -17279,7 +17279,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC102",
+                "codigo_curso": "MEC102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17300,7 +17300,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC102",
+                "codigo_curso": "MEC102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17321,7 +17321,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC103",
+                "codigo_curso": "MEC103",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -17342,7 +17342,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC103",
+                "codigo_curso": "MEC103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -17367,7 +17367,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC104",
+                "codigo_curso": "MEC104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -17388,7 +17388,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC104",
+                "codigo_curso": "MEC104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17409,7 +17409,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC105",
+                "codigo_curso": "MEC105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17430,7 +17430,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC105",
+                "codigo_curso": "MEC105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17455,7 +17455,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC106",
+                "codigo_curso": "MEC106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -17476,7 +17476,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC106",
+                "codigo_curso": "MEC106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17497,7 +17497,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC107",
+                "codigo_curso": "MEC107",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -17518,7 +17518,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC108",
+                "codigo_curso": "MEC108",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -17539,7 +17539,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC109",
+                "codigo_curso": "MEC109",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -17560,7 +17560,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC110",
+                "codigo_curso": "MEC110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -17581,7 +17581,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC111",
+                "codigo_curso": "MEC111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -17602,7 +17602,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC112",
+                "codigo_curso": "MEC112",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -17627,7 +17627,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC113",
+                "codigo_curso": "MEC113",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17648,7 +17648,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC114",
+                "codigo_curso": "MEC114",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17669,7 +17669,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC115",
+                "codigo_curso": "MEC115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17690,7 +17690,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "MEC116",
+                "codigo_curso": "MEC116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -17736,7 +17736,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "PEF100",
+                "codigo_curso": "PEF100",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -17757,7 +17757,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF100",
+                "codigo_curso": "PEF100",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [3],
@@ -17778,7 +17778,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF100",
+                "codigo_curso": "PEF100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -17799,7 +17799,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF101",
+                "codigo_curso": "PEF101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -17820,7 +17820,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF101",
+                "codigo_curso": "PEF101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -17841,7 +17841,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF101",
+                "codigo_curso": "PEF101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -17862,7 +17862,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF102",
+                "codigo_curso": "PEF102",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [3],
@@ -17883,7 +17883,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF102",
+                "codigo_curso": "PEF102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17908,7 +17908,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF103",
+                "codigo_curso": "PEF103",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [1],
@@ -17929,7 +17929,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF103",
+                "codigo_curso": "PEF103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17950,7 +17950,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF104",
+                "codigo_curso": "PEF104",
                 "anio": 2020,
                 "semestre": 1,
                 "secciones": [2],
@@ -17971,7 +17971,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF104",
+                "codigo_curso": "PEF104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -17992,7 +17992,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF105",
+                "codigo_curso": "PEF105",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1],
@@ -18013,7 +18013,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF105",
+                "codigo_curso": "PEF105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -18034,7 +18034,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF106",
+                "codigo_curso": "PEF106",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1],
@@ -18055,7 +18055,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF106",
+                "codigo_curso": "PEF106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -18080,7 +18080,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF108",
+                "codigo_curso": "PEF108",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -18101,7 +18101,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF109",
+                "codigo_curso": "PEF109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [3],
@@ -18122,7 +18122,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF110",
+                "codigo_curso": "PEF110",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [2],
@@ -18143,7 +18143,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF111",
+                "codigo_curso": "PEF111",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [3],
@@ -18168,7 +18168,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF112",
+                "codigo_curso": "PEF112",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -18189,7 +18189,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF113",
+                "codigo_curso": "PEF113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1],
@@ -18214,7 +18214,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF119",
+                "codigo_curso": "PEF119",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -18235,7 +18235,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF119",
+                "codigo_curso": "PEF119",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -18256,7 +18256,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF120",
+                "codigo_curso": "PEF120",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -18277,7 +18277,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF121",
+                "codigo_curso": "PEF121",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -18302,7 +18302,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF122",
+                "codigo_curso": "PEF122",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -18323,7 +18323,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF123",
+                "codigo_curso": "PEF123",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -18344,7 +18344,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF124",
+                "codigo_curso": "PEF124",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -18365,7 +18365,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF125",
+                "codigo_curso": "PEF125",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -18390,7 +18390,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEF126",
+                "codigo_curso": "PEF126",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -18440,7 +18440,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "PEM100",
+                "codigo_curso": "PEM100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2],
@@ -18461,7 +18461,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM100",
+                "codigo_curso": "PEM100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -18486,7 +18486,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM101",
+                "codigo_curso": "PEM101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1],
@@ -18507,7 +18507,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM101",
+                "codigo_curso": "PEM101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -18528,7 +18528,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM102",
+                "codigo_curso": "PEM102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -18549,7 +18549,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM102",
+                "codigo_curso": "PEM102",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -18574,7 +18574,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM103",
+                "codigo_curso": "PEM103",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -18595,7 +18595,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM104",
+                "codigo_curso": "PEM104",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -18616,7 +18616,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM104",
+                "codigo_curso": "PEM104",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -18637,7 +18637,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM105",
+                "codigo_curso": "PEM105",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -18662,7 +18662,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM105",
+                "codigo_curso": "PEM105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -18683,7 +18683,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM106",
+                "codigo_curso": "PEM106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -18704,7 +18704,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "PEM107",
+                "codigo_curso": "PEM107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1],
@@ -18750,7 +18750,7 @@ db.docentes.insertMany([
         },
         "cursos": [
             {
-                "codigo": "QUI100",
+                "codigo_curso": "QUI100",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -18771,7 +18771,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI100",
+                "codigo_curso": "QUI100",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -18796,7 +18796,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI100",
+                "codigo_curso": "QUI100",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -18817,7 +18817,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2020,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -18838,7 +18838,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -18863,7 +18863,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -18884,7 +18884,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2, 3],
@@ -18905,7 +18905,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -18930,7 +18930,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI101",
+                "codigo_curso": "QUI101",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -18951,7 +18951,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI102",
+                "codigo_curso": "QUI102",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -18972,7 +18972,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI102",
+                "codigo_curso": "QUI102",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -18993,7 +18993,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI102",
+                "codigo_curso": "QUI102",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -19018,7 +19018,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI102",
+                "codigo_curso": "QUI102",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -19039,7 +19039,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI103",
+                "codigo_curso": "QUI103",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -19060,7 +19060,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI103",
+                "codigo_curso": "QUI103",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2, 3],
@@ -19085,7 +19085,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI103",
+                "codigo_curso": "QUI103",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [2],
@@ -19110,7 +19110,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI104",
+                "codigo_curso": "QUI104",
                 "anio": 2021,
                 "semestre": 1,
                 "secciones": [1, 3],
@@ -19131,7 +19131,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI104",
+                "codigo_curso": "QUI104",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -19152,7 +19152,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI104",
+                "codigo_curso": "QUI104",
                 "anio": 2023,
                 "semestre": 1,
                 "secciones": [1],
@@ -19173,7 +19173,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI105",
+                "codigo_curso": "QUI105",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2],
@@ -19194,7 +19194,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI105",
+                "codigo_curso": "QUI105",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -19215,7 +19215,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI105",
+                "codigo_curso": "QUI105",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -19236,7 +19236,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI106",
+                "codigo_curso": "QUI106",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -19261,7 +19261,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI106",
+                "codigo_curso": "QUI106",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -19282,7 +19282,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI106",
+                "codigo_curso": "QUI106",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -19303,7 +19303,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI107",
+                "codigo_curso": "QUI107",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -19324,7 +19324,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI107",
+                "codigo_curso": "QUI107",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -19345,7 +19345,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI107",
+                "codigo_curso": "QUI107",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [3],
@@ -19366,7 +19366,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI108",
+                "codigo_curso": "QUI108",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -19391,7 +19391,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI108",
+                "codigo_curso": "QUI108",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -19412,7 +19412,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI108",
+                "codigo_curso": "QUI108",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -19437,7 +19437,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI109",
+                "codigo_curso": "QUI109",
                 "anio": 2021,
                 "semestre": 2,
                 "secciones": [2, 3],
@@ -19462,7 +19462,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI109",
+                "codigo_curso": "QUI109",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2, 3],
@@ -19483,7 +19483,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI109",
+                "codigo_curso": "QUI109",
                 "anio": 2023,
                 "semestre": 2,
                 "secciones": [1],
@@ -19504,7 +19504,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI110",
+                "codigo_curso": "QUI110",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -19529,7 +19529,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI111",
+                "codigo_curso": "QUI111",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -19550,7 +19550,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI112",
+                "codigo_curso": "QUI112",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [2],
@@ -19571,7 +19571,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI113",
+                "codigo_curso": "QUI113",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [3],
@@ -19592,7 +19592,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI114",
+                "codigo_curso": "QUI114",
                 "anio": 2022,
                 "semestre": 1,
                 "secciones": [1, 2],
@@ -19613,7 +19613,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI115",
+                "codigo_curso": "QUI115",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 2],
@@ -19638,7 +19638,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI116",
+                "codigo_curso": "QUI116",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],
@@ -19663,7 +19663,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI117",
+                "codigo_curso": "QUI117",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [2],
@@ -19684,7 +19684,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI118",
+                "codigo_curso": "QUI118",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [3],
@@ -19705,7 +19705,7 @@ db.docentes.insertMany([
                 ]
             },
             {
-                "codigo": "QUI119",
+                "codigo_curso": "QUI119",
                 "anio": 2022,
                 "semestre": 2,
                 "secciones": [1, 3],

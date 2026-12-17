@@ -27,13 +27,13 @@ def construir_ofertas(docentes):
     ofertas = defaultdict(list)
     for d in docentes:
         for c in d["cursos"]:
-            ofertas[(c["codigo"], c["anio"], c["semestre"])].append(
+            ofertas[(c["codigo_curso"], c["anio"], c["semestre"])].append(
                 (c.get("secciones") or [], c.get("evaluacion")))
     return ofertas
 
 
 def esquema_de(ofertas, curso):
-    clave = (curso["codigo"], curso["anio"], curso["semestre"])
+    clave = (curso["codigo_curso"], curso["anio"], curso["semestre"])
     return next((es for secciones, es in ofertas.get(clave, [])
                  if curso["seccion"] in secciones), None)
 
@@ -57,7 +57,7 @@ def recalcular(alumnos, ofertas, creditos=None):
                 cambios.append({
                     "alumno": nombre,
                     "rut": a["rut"],
-                    "codigo": c["codigo"],
+                    "codigo_curso": c["codigo_curso"],
                     "promedio_antes": c.get("promedio"),
                     "promedio_despues": promedio,
                     "estado_antes": c.get("estado"),
@@ -68,7 +68,7 @@ def recalcular(alumnos, ofertas, creditos=None):
             pga = C.calcular_pga(a["cursos"], creditos)
             if pga != a["datos_academicos"].get("pga"):
                 cambios.append({
-                    "alumno": nombre, "rut": a["rut"], "codigo": "PGA",
+                    "alumno": nombre, "rut": a["rut"], "codigo_curso": "PGA",
                     "promedio_antes": a["datos_academicos"].get("pga"),
                     "promedio_despues": pga,
                     "estado_antes": "-", "estado_despues": "-",
@@ -88,14 +88,14 @@ def main():
 
     alumnos, pre, post = C.leer_js(C.DIR_JS / "Alumnos.js")
     docentes = C.leer_js(C.DIR_JS / "Docentes.js")[0]
-    creditos = {c["codigo"]: c["creditos"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
+    creditos = {c["codigo_curso"]: c["creditos"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
     ofertas = construir_ofertas(docentes)
     cambios = recalcular(alumnos, ofertas, creditos)
 
     cursos = sum(len(a["cursos"]) for a in alumnos)
     print(f"{len(alumnos)} alumnos, {cursos} cursos revisados, {len(cambios)} cambios.")
     for c in cambios[:20 if not args.detalle else len(cambios)]:
-        print(f"  {c['alumno']} {c['codigo']}: promedio {c['promedio_antes']} -> {c['promedio_despues']}, "
+        print(f"  {c['alumno']} {c['codigo_curso']}: promedio {c['promedio_antes']} -> {c['promedio_despues']}, "
               f"estado {c['estado_antes']} -> {c['estado_despues']}")
     if len(cambios) > 20 and not args.detalle:
         print(f"  ... y {len(cambios) - 20} más (usa --detalle).")

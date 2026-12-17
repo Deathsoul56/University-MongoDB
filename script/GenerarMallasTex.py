@@ -41,7 +41,7 @@ def semestrebox(semestre, nombres):
 
 
 def generar_seccion(carreras, nombres_cursos):
-    por_codigo = {c["codigo"]: c for c in carreras}
+    por_codigo = {c["codigo_carrera"]: c for c in carreras}
     partes = ["%============================================",
               "\\section{Carreras Universitarias}",
               "%============================================\n"]
@@ -74,7 +74,7 @@ def main():
     args = ap.parse_args()
 
     carreras = C.leer_js(C.DIR_JS / "Carreras.js")[0]
-    nombres = {c["codigo"]: c["nombre"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
+    nombres = {c["codigo_curso"]: c["nombre"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
     ruta = C.RAIZ / "Documentacion" / "Universidad.tex"
     tex = ruta.read_text(encoding="utf-8")
 

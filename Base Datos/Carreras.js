@@ -7,9 +7,8 @@ show collections
 db.carreras.insertMany([
     // Artes Literarias
     {
-        "codigo": "ALI",
+        "codigo_carrera": "ALI",
         "nombre": "Artes Literarias",
-        "departamento": "ALI",
         "duracion_semestres": 10,
         "creditos_totales": 1950,
         "malla": [
@@ -60,9 +59,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Musicales
     {
-        "codigo": "AMU",
+        "codigo_carrera": "AMU",
         "nombre": "Artes Musicales",
-        "departamento": "AMU",
         "duracion_semestres": 10,
         "creditos_totales": 1800,
         "malla": [
@@ -113,9 +111,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Licenciatura en Astronomía
     {
-        "codigo": "AST",
+        "codigo_carrera": "AST",
         "nombre": "Licenciatura en Astronomía",
-        "departamento": "AST",
         "duracion_semestres": 10,
         "creditos_totales": 1560,
         "malla": [
@@ -166,9 +163,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Teatrales
     {
-        "codigo": "ATE",
+        "codigo_carrera": "ATE",
         "nombre": "Artes Teatrales",
-        "departamento": "ATE",
         "duracion_semestres": 10,
         "creditos_totales": 1980,
         "malla": [
@@ -219,9 +215,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Artes Visuales
     {
-        "codigo": "AVI",
+        "codigo_carrera": "AVI",
         "nombre": "Artes Visuales",
-        "departamento": "AVI",
         "duracion_semestres": 10,
         "creditos_totales": 1890,
         "malla": [
@@ -272,9 +267,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Licenciatura en Biología
     {
-        "codigo": "BIO",
+        "codigo_carrera": "BIO",
         "nombre": "Licenciatura en Biología",
-        "departamento": "BIO",
         "duracion_semestres": 10,
         "creditos_totales": 1860,
         "malla": [
@@ -325,9 +319,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Comercial
     {
-        "codigo": "FEN",
+        "codigo_carrera": "FEN",
         "nombre": "Ingeniería Comercial",
-        "departamento": "FEN",
         "duracion_semestres": 10,
         "creditos_totales": 1710,
         "malla": [
@@ -378,9 +371,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Licenciatura en Física
     {
-        "codigo": "FIS",
+        "codigo_carrera": "FIS",
         "nombre": "Licenciatura en Física",
-        "departamento": "FIS",
         "duracion_semestres": 10,
         "creditos_totales": 1860,
         "malla": [
@@ -431,9 +423,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Civil
     {
-        "codigo": "ICV",
+        "codigo_carrera": "ICV",
         "nombre": "Ingeniería Civil",
-        "departamento": "ICV",
         "duracion_semestres": 10,
         "creditos_totales": 1710,
         "malla": [
@@ -484,9 +475,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Civil Electrónica
     {
-        "codigo": "IEL",
+        "codigo_carrera": "IEL",
         "nombre": "Ingeniería Civil Electrónica",
-        "departamento": "IEL",
         "duracion_semestres": 10,
         "creditos_totales": 1710,
         "malla": [
@@ -537,9 +527,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Civil Industrial
     {
-        "codigo": "IND",
+        "codigo_carrera": "IND",
         "nombre": "Ingeniería Civil Industrial",
-        "departamento": "IND",
         "duracion_semestres": 10,
         "creditos_totales": 1740,
         "malla": [
@@ -590,9 +579,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Civil Informática
     {
-        "codigo": "INF",
+        "codigo_carrera": "INF",
         "nombre": "Ingeniería Civil Informática",
-        "departamento": "INF",
         "duracion_semestres": 10,
         "creditos_totales": 1680,
         "malla": [
@@ -643,9 +631,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Licenciatura en Matemáticas
     {
-        "codigo": "MAT",
+        "codigo_carrera": "MAT",
         "nombre": "Licenciatura en Matemáticas",
-        "departamento": "MAT",
         "duracion_semestres": 10,
         "creditos_totales": 1710,
         "malla": [
@@ -696,9 +683,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Ingeniería Civil Mecánica
     {
-        "codigo": "MEC",
+        "codigo_carrera": "MEC",
         "nombre": "Ingeniería Civil Mecánica",
-        "departamento": "MEC",
         "duracion_semestres": 10,
         "creditos_totales": 1800,
         "malla": [
@@ -749,9 +735,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Pedagogía en Educación Física
     {
-        "codigo": "PEF",
+        "codigo_carrera": "PEF",
         "nombre": "Pedagogía en Educación Física",
-        "departamento": "PEF",
         "duracion_semestres": 10,
         "creditos_totales": 1800,
         "malla": [
@@ -802,9 +787,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Pedagogía en Lenguaje
     {
-        "codigo": "PEL",
+        "codigo_carrera": "PEL",
         "nombre": "Pedagogía en Lenguaje",
-        "departamento": "PEL",
         "duracion_semestres": 10,
         "creditos_totales": 1770,
         "malla": [
@@ -855,9 +839,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Pedagogía en Matemáticas
     {
-        "codigo": "PEM",
+        "codigo_carrera": "PEM",
         "nombre": "Pedagogía en Matemáticas",
-        "departamento": "PEM",
         "duracion_semestres": 10,
         "creditos_totales": 1770,
         "malla": [
@@ -908,9 +891,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Pedagogía en Inglés
     {
-        "codigo": "PIN",
+        "codigo_carrera": "PIN",
         "nombre": "Pedagogía en Inglés",
-        "departamento": "PIN",
         "duracion_semestres": 10,
         "creditos_totales": 1770,
         "malla": [
@@ -961,9 +943,8 @@ db.carreras.insertMany([
     /*--------------------------------------------------------------------------------------------------*/
     // Licenciatura en Química
     {
-        "codigo": "QUI",
+        "codigo_carrera": "QUI",
         "nombre": "Licenciatura en Química",
-        "departamento": "QUI",
         "duracion_semestres": 10,
         "creditos_totales": 1860,
         "malla": [

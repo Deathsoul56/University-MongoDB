@@ -60,14 +60,14 @@ def main():
     alumnos, pre_a, post_a = C.leer_js(C.DIR_JS / "Alumnos.js")
     docentes, pre_d, post_d = C.leer_js(C.DIR_JS / "Docentes.js")
     funcionarios = C.leer_js(C.DIR_JS / "Funcionarios.js")[0]
-    departamentos = {d["codigo"]: d for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
-    creditos = {c["codigo"]: c["creditos"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
+    departamentos = {d["codigo_departamento"]: d for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
+    creditos = {c["codigo_curso"]: c["creditos"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
 
     # 1. Ofertas que los alumnos efectivamente cursaron, con sus secciones.
     ofertas = defaultdict(set)
     for a in alumnos:
         for c in a["cursos"]:
-            ofertas[(c["codigo"], c["anio"], c["semestre"])].add(c["seccion"])
+            ofertas[(c["codigo_curso"], c["anio"], c["semestre"])].add(c["seccion"])
 
     # 2. Docentes por departamento y ofertas ya asignadas.
     por_departamento = defaultdict(list)
@@ -77,7 +77,7 @@ def main():
     cubiertas = {}
     for d in docentes:
         for c in d["cursos"]:
-            cubiertas.setdefault((c["codigo"], c["anio"], c["semestre"]), []).append((d, c))
+            cubiertas.setdefault((c["codigo_curso"], c["anio"], c["semestre"]), []).append((d, c))
             asignadas[d["rut"]] += 1
 
     ruts_usados = ({a["rut"] for a in alumnos} | {d["rut"] for d in docentes}
@@ -113,7 +113,7 @@ def main():
             nuevos_docentes += 1
             candidatos = por_departamento[prefijo]
         d = min(candidatos, key=lambda x: asignadas[x["rut"]])
-        curso = {"codigo": codigo, "anio": anio, "semestre": semestre,
+        curso = {"codigo_curso": codigo, "anio": anio, "semestre": semestre,
                  "secciones": sorted(secciones), "modalidad": rnd.choice(C.catalogo("modalidades"))}
         d["cursos"].append(curso)
         cubiertas.setdefault((codigo, anio, semestre), []).append((d, curso))
@@ -133,7 +133,7 @@ def main():
     sin_esquema = 0
     for a in alumnos:
         for c in a["cursos"]:
-            clave = (c["codigo"], c["anio"], c["semestre"])
+            clave = (c["codigo_curso"], c["anio"], c["semestre"])
             opciones = esquema_por_oferta.get(clave, [])
             esquema = next((es for secciones, es in opciones if c["seccion"] in secciones), None)
             if esquema is None:
@@ -144,12 +144,12 @@ def main():
             c["promedio"] = promedio
             nuevo_estado = C.estado_desde_notas(promedio, completo)
             if nuevo_estado != c["estado"]:
-                print(f"AVISO {a['datos_personales']['nombre']} {c['codigo']}: "
+                print(f"AVISO {a['datos_personales']['nombre']} {c['codigo_curso']}: "
                       f"estado {c['estado']} -> {nuevo_estado}")
                 c["estado"] = nuevo_estado
         # creditos_aprobados sigue siendo derivado
         a["datos_academicos"]["creditos_aprobados"] = sum(
-            creditos[c["codigo"]] for c in a["cursos"] if c["estado"] == "Aprobado")
+            creditos[c["codigo_curso"]] for c in a["cursos"] if c["estado"] == "Aprobado")
 
     print(f"Ofertas cubiertas: {len(cubiertas)} | Docentes nuevos creados: {nuevos_docentes} "
           f"(total {len(docentes)})")
