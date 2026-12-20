@@ -1,0 +1,960 @@
+{
+  "uid": "universidad-resumen",
+  "title": "Universidad - Resumen general",
+  "tags": [
+    "universidad",
+    "mongodb"
+  ],
+  "timezone": "browser",
+  "editable": true,
+  "graphTooltip": 0,
+  "refresh": "5m",
+  "schemaVersion": 39,
+  "version": 1,
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "timepicker": {
+    "hidden": true
+  },
+  "templating": {
+    "list": []
+  },
+  "annotations": {
+    "list": []
+  },
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Alumnos",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 1,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Docentes",
+      "gridPos": {
+        "x": 3,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "purple"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 2,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Cursos",
+      "gridPos": {
+        "x": 6,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "courses",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "green"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 3,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Ofertas",
+      "gridPos": {
+        "x": 9,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "orange"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 4,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Inscripciones",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "inscripciones",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "red"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 5,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "PGA promedio",
+      "gridPos": {
+        "x": 15,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"valor\": {\n        \"$avg\": \"$datos_academicos.pga\"\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$round\": [\n          \"$valor\",\n          2\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "teal"
+          },
+          "decimals": 2,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 6,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Aprobación",
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "inscripciones",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"total\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$divide\": [\n          \"$aprobados\",\n          \"$total\"\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "dark-green"
+          },
+          "decimals": 1,
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 7,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Reprobación",
+      "gridPos": {
+        "x": 21,
+        "y": 0,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "inscripciones",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"total\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$divide\": [\n          {\n            \"$subtract\": [\n              \"$total\",\n              \"$aprobados\"\n            ]\n          },\n          \"$total\"\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "dark-red"
+          },
+          "decimals": 1,
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center"
+      },
+      "id": 8,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "Alumnos por carrera",
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 12,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          },
+          "custom": {
+            "fillOpacity": 80,
+            "lineWidth": 0
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "xField": "carrera",
+        "orientation": "horizontal",
+        "showValue": "auto",
+        "legend": {
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        },
+        "barWidth": 0.8,
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 0
+      },
+      "id": 9,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "PGA promedio por carrera",
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 12,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"pga\": {\n        \"$avg\": \"$datos_academicos.pga\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"pga\": {\n        \"$round\": [\n          \"$pga\",\n          2\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"pga\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "teal"
+          },
+          "custom": {
+            "fillOpacity": 80,
+            "lineWidth": 0
+          },
+          "min": 0,
+          "max": 7
+        },
+        "overrides": []
+      },
+      "options": {
+        "xField": "carrera",
+        "orientation": "horizontal",
+        "showValue": "auto",
+        "legend": {
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        },
+        "barWidth": 0.8,
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 0
+      },
+      "id": 10,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "piechart",
+      "title": "Estado de los alumnos",
+      "gridPos": {
+        "x": 0,
+        "y": 14,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.estado\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"estado\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {
+        "pieType": "donut",
+        "reduceOptions": {
+          "calcs": [],
+          "fields": "",
+          "values": true
+        },
+        "legend": {
+          "displayMode": "table",
+          "placement": "right",
+          "showLegend": true,
+          "values": [
+            "value",
+            "percent"
+          ]
+        },
+        "displayLabels": [],
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "id": 11,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "piechart",
+      "title": "Becas",
+      "gridPos": {
+        "x": 8,
+        "y": 14,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": {\n        \"$ifNull\": [\n          \"$datos_academicos.becas\",\n          \"Sin beca\"\n        ]\n      },\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"beca\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {
+        "pieType": "donut",
+        "reduceOptions": {
+          "calcs": [],
+          "fields": "",
+          "values": true
+        },
+        "legend": {
+          "displayMode": "table",
+          "placement": "right",
+          "showLegend": true,
+          "values": [
+            "value",
+            "percent"
+          ]
+        },
+        "displayLabels": [],
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "id": 12,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "piechart",
+      "title": "Estado de las inscripciones",
+      "gridPos": {
+        "x": 16,
+        "y": 14,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "inscripciones",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$estado\",\n      \"inscripciones\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"estado\": \"$_id\",\n      \"inscripciones\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"inscripciones\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {
+        "pieType": "donut",
+        "reduceOptions": {
+          "calcs": [],
+          "fields": "",
+          "values": true
+        },
+        "legend": {
+          "displayMode": "table",
+          "placement": "right",
+          "showLegend": true,
+          "values": [
+            "value",
+            "percent"
+          ]
+        },
+        "displayLabels": [],
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "id": 13,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "Alumnos por año de ingreso",
+      "gridPos": {
+        "x": 0,
+        "y": 22,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "students",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": {\n        \"$toString\": \"$datos_academicos.anio_ingreso\"\n      },\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"anio_ingreso\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"anio_ingreso\": 1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "purple"
+          },
+          "custom": {
+            "fillOpacity": 80,
+            "lineWidth": 0
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "xField": "anio_ingreso",
+        "orientation": "vertical",
+        "showValue": "auto",
+        "legend": {
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        },
+        "barWidth": 0.8,
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 0
+      },
+      "id": 14,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "Ofertas por periodo (año-semestre)",
+      "gridPos": {
+        "x": 12,
+        "y": 22,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": {\n        \"anio\": \"$anio\",\n        \"semestre\": \"$semestre\"\n      },\n      \"ofertas\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"_id.anio\": 1,\n      \"_id.semestre\": 1\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"periodo\": {\n        \"$concat\": [\n          {\n            \"$toString\": \"$_id.anio\"\n          },\n          \"-\",\n          {\n            \"$toString\": \"$_id.semestre\"\n          }\n        ]\n      },\n      \"ofertas\": 1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "orange"
+          },
+          "custom": {
+            "fillOpacity": 80,
+            "lineWidth": 0
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "xField": "periodo",
+        "orientation": "vertical",
+        "showValue": "auto",
+        "legend": {
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        },
+        "barWidth": 0.8,
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 0
+      },
+      "id": 15,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Top 10 cursos con mayor reprobación (mín. 10 notas finales)",
+      "gridPos": {
+        "x": 0,
+        "y": 30,
+        "w": 14,
+        "h": 12
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "inscripciones",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"ofertas\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"o\"\n    }\n  },\n  {\n    \"$unwind\": \"$o\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$o.codigo_curso\",\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"reprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Reprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      }\n    }\n  },\n  {\n    \"$match\": {\n      \"reprobados\": {\n        \"$gt\": 0\n      },\n      \"$expr\": {\n        \"$gte\": [\n          {\n            \"$add\": [\n              \"$aprobados\",\n              \"$reprobados\"\n            ]\n          },\n          10\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"courses\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_curso\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"codigo_curso\": \"$_id\",\n      \"curso\": \"$c.nombre\",\n      \"aprobados\": 1,\n      \"reprobados\": 1,\n      \"tasa_reprobacion\": {\n        \"$round\": [\n          {\n            \"$divide\": [\n              \"$reprobados\",\n              {\n                \"$add\": [\n                  \"$aprobados\",\n                  \"$reprobados\"\n                ]\n              }\n            ]\n          },\n          3\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"tasa_reprobacion\": -1,\n      \"reprobados\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "tasa_reprobacion"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "percentunit"
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "gauge",
+                  "mode": "basic"
+                }
+              },
+              {
+                "id": "min",
+                "value": 0
+              },
+              {
+                "id": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "codigo_curso": 0,
+              "curso": 1,
+              "aprobados": 2,
+              "reprobados": 3,
+              "tasa_reprobacion": 4
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "id": 16,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Top 10 docentes por carga (ofertas)",
+      "gridPos": {
+        "x": 14,
+        "y": 30,
+        "w": 10,
+        "h": 12
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$unwind\": \"$rut_docentes\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$rut_docentes\",\n      \"ofertas\": {\n        \"$sum\": 1\n      },\n      \"cursos\": {\n        \"$addToSet\": \"$codigo_curso\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"docentes\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"rut\",\n      \"as\": \"d\"\n    }\n  },\n  {\n    \"$unwind\": \"$d\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"docente\": \"$d.datos_personales.nombre\",\n      \"departamento\": \"$d.datos_academicos.departamento\",\n      \"ofertas\": 1,\n      \"cursos_distintos\": {\n        \"$size\": \"$cursos\"\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"ofertas\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto"
+          }
+        },
+        "overrides": []
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "docente": 0,
+              "departamento": 1,
+              "ofertas": 2,
+              "cursos_distintos": 3
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "id": 17,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "dashboards",
+      "title": "Dashboards",
+      "tags": [
+        "universidad"
+      ],
+      "asDropdown": false,
+      "includeVars": false,
+      "keepTime": false,
+      "icon": "external link",
+      "targetBlank": false,
+      "tooltip": "",
+      "url": ""
+    }
+  ]
+}

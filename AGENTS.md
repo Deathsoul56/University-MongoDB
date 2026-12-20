@@ -50,6 +50,13 @@ A MongoDB academic exercise (non-relational DB for a fictional university). Ther
 - Run `py "script/SincronizarDataGrip.py" --yes` to copy changed files.
 - Add `--backup` to keep a timestamped backup of the DataGrip files before overwriting.
 
+## Dashboard (Grafana)
+
+- `DashBoard/` contains a standalone Grafana OSS setup (no Docker) with the community MongoDB plugin, anonymous read-only access (no login) and file provisioning. See `DashBoard/README.md`.
+- Setup/run: `DashBoard\Instalar.ps1` once, then `DashBoard\Iniciar.ps1` (port 3000). `DashBoard/.bin/` and `.admin-password` are git-ignored.
+- Dashboards are JSON files in `DashBoard/grafana/dashboards/`; Grafana reloads them in ~10 s. Each panel runs an aggregation pipeline (`targets[0].collection` + `queryText`, JSON) against `university`. Test the pipeline with pymongo before putting it in a panel.
+- Selector dashboards (`alumno.json`, `docente.json`) use a query variable (`templating.list`, plugin returns `value`/`text`) and reference it as `"${alumno}"` / `"${docente}"` inside `queryText`. Don't use `?kiosk` on them (it hides variables).
+
 ## OpenCode skills
 
 - `.opencode/skills/curriculum-grid/SKILL.md` contains guidance for editing or extending curriculum grids (`mallas curriculares`) in `Documentacion/Universidad.tex`, including changing from 6 to 10 semesters.

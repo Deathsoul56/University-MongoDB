@@ -14,3 +14,7 @@ bun.lock
 
 rut.csv
 Docentes.csv
+
+# Dashboard (Grafana): binarios descargados, datos locales y clave de admin
+DashBoard/.bin/
+DashBoard/.admin-password

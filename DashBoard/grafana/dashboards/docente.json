@@ -1,0 +1,893 @@
+{
+  "uid": "universidad-docente",
+  "title": "Universidad - Ficha de docente",
+  "tags": [
+    "universidad",
+    "mongodb"
+  ],
+  "timezone": "browser",
+  "editable": true,
+  "graphTooltip": 0,
+  "refresh": "5m",
+  "schemaVersion": 39,
+  "version": 1,
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "timepicker": {
+    "hidden": true
+  },
+  "annotations": {
+    "list": []
+  },
+  "links": [
+    {
+      "type": "dashboards",
+      "title": "Dashboards",
+      "tags": [
+        "universidad"
+      ],
+      "asDropdown": false,
+      "includeVars": false,
+      "keepTime": false,
+      "icon": "external link",
+      "targetBlank": false,
+      "tooltip": "",
+      "url": ""
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "docente",
+        "label": "Docente",
+        "type": "query",
+        "datasource": {
+          "type": "haohanyang-mongodb-datasource",
+          "uid": "mongodb-university"
+        },
+        "query": {
+          "refId": "docente",
+          "collection": "docentes",
+          "queryText": "[\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"value\": \"$rut\",\n      \"text\": {\n        \"$concat\": [\n          \"$datos_personales.nombre\",\n          \" (\",\n          \"$rut\",\n          \")\"\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"text\": 1\n    }\n  }\n]"
+        },
+        "refresh": 1,
+        "sort": 0,
+        "includeAll": false,
+        "multi": false,
+        "hide": 0,
+        "current": {},
+        "options": []
+      }
+    ]
+  },
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Docente",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut\": \"${docente}\"\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": \"$datos_personales.nombre\"\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 26
+        }
+      },
+      "id": 1,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Departamento",
+      "gridPos": {
+        "x": 4,
+        "y": 0,
+        "w": 5,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"departamentos\",\n      \"localField\": \"datos_academicos.departamento\",\n      \"foreignField\": \"codigo_departamento\",\n      \"as\": \"dep\"\n    }\n  },\n  {\n    \"$unwind\": {\n      \"path\": \"$dep\",\n      \"preserveNullAndEmptyArrays\": true\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$ifNull\": [\n          \"$dep.nombre\",\n          \"$datos_academicos.departamento\"\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "purple"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 26
+        }
+      },
+      "id": 2,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Secciones",
+      "gridPos": {
+        "x": 9,
+        "y": 0,
+        "w": 3,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "orange"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 48
+        }
+      },
+      "id": 3,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Cursos",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 3,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$codigo_curso\"\n    }\n  },\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "green"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 48
+        }
+      },
+      "id": 4,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Inscritos",
+      "gridPos": {
+        "x": 15,
+        "y": 0,
+        "w": 3,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$unwind\": \"$i\"\n  },\n  {\n    \"$count\": \"valor\"\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "dark-blue"
+          },
+          "decimals": 0,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 48
+        }
+      },
+      "id": 5,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Aprobación",
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "w": 3,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$unwind\": \"$i\"\n  },\n  {\n    \"$match\": {\n      \"i.estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"a\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$i.estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"n\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$round\": [\n          {\n            \"$divide\": [\n              \"$a\",\n              \"$n\"\n            ]\n          },\n          3\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "dark-green"
+          },
+          "decimals": 1,
+          "unit": "percentunit"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 48
+        }
+      },
+      "id": 6,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Promedio",
+      "gridPos": {
+        "x": 21,
+        "y": 0,
+        "w": 3,
+        "h": 5
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$unwind\": \"$i\"\n  },\n  {\n    \"$match\": {\n      \"i.estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"valor\": {\n        \"$avg\": \"$i.promedio\"\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$round\": [\n          \"$valor\",\n          2\n        ]\n      }\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "teal"
+          },
+          "decimals": 2,
+          "unit": "none"
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/^valor$/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "text": {
+          "valueSize": 48
+        }
+      },
+      "id": 7,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Datos personales",
+      "gridPos": {
+        "x": 0,
+        "y": 5,
+        "w": 8,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut\": \"${docente}\"\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"doc\": {\n        \"Nombre\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_personales.nombre\",\n              \"—\"\n            ]\n          }\n        },\n        \"RUT\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$rut\",\n              \"—\"\n            ]\n          }\n        },\n        \"Fecha de nacimiento\": {\n          \"$ifNull\": [\n            {\n              \"$dateToString\": {\n                \"format\": \"%d-%m-%Y\",\n                \"date\": \"$datos_personales.fecha_nacimiento\"\n              }\n            },\n            \"—\"\n          ]\n        },\n        \"Correo\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_personales.correo\",\n              \"—\"\n            ]\n          }\n        },\n        \"Teléfono\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_personales.telefono\",\n              \"—\"\n            ]\n          }\n        },\n        \"Dirección\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_personales.direccion\",\n              \"—\"\n            ]\n          }\n        }\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"kv\": {\n        \"$objectToArray\": \"$doc\"\n      }\n    }\n  },\n  {\n    \"$unwind\": \"$kv\"\n  },\n  {\n    \"$project\": {\n      \"campo\": \"$kv.k\",\n      \"valor\": \"$kv.v\"\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto",
+              "wrapText": true
+            }
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "campo"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 170
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "text"
+                }
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "campo": 0,
+              "valor": 1
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": false,
+        "cellHeight": "sm"
+      },
+      "id": 8,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Datos académicos",
+      "gridPos": {
+        "x": 8,
+        "y": 5,
+        "w": 9,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"departamentos\",\n      \"localField\": \"datos_academicos.departamento\",\n      \"foreignField\": \"codigo_departamento\",\n      \"as\": \"dep\"\n    }\n  },\n  {\n    \"$unwind\": {\n      \"path\": \"$dep\",\n      \"preserveNullAndEmptyArrays\": true\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"doc\": {\n        \"Departamento\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$dep.nombre\",\n              \"—\"\n            ]\n          }\n        },\n        \"Facultad\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$dep.facultad\",\n              \"—\"\n            ]\n          }\n        },\n        \"Categoría\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_academicos.categoria\",\n              \"—\"\n            ]\n          }\n        },\n        \"Dedicación\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_academicos.dedicacion\",\n              \"—\"\n            ]\n          }\n        },\n        \"Grado académico\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_academicos.grado_academico\",\n              \"—\"\n            ]\n          }\n        },\n        \"Año de contratación\": {\n          \"$toString\": {\n            \"$ifNull\": [\n              \"$datos_academicos.anio_contratacion\",\n              \"—\"\n            ]\n          }\n        },\n        \"Cargos\": {\n          \"$cond\": [\n            {\n              \"$gt\": [\n                {\n                  \"$size\": {\n                    \"$ifNull\": [\n                      \"$datos_academicos.cargo\",\n                      []\n                    ]\n                  }\n                },\n                0\n              ]\n            },\n            {\n              \"$reduce\": {\n                \"input\": {\n                  \"$ifNull\": [\n                    \"$datos_academicos.cargo\",\n                    []\n                  ]\n                },\n                \"initialValue\": \"\",\n                \"in\": {\n                  \"$cond\": [\n                    {\n                      \"$eq\": [\n                        \"$$value\",\n                        \"\"\n                      ]\n                    },\n                    \"$$this\",\n                    {\n                      \"$concat\": [\n                        \"$$value\",\n                        \", \",\n                        \"$$this\"\n                      ]\n                    }\n                  ]\n                }\n              }\n            },\n            \"—\"\n          ]\n        },\n        \"Áreas de especialización\": {\n          \"$cond\": [\n            {\n              \"$gt\": [\n                {\n                  \"$size\": {\n                    \"$ifNull\": [\n                      \"$datos_academicos.areas_de_especializacion\",\n                      []\n                    ]\n                  }\n                },\n                0\n              ]\n            },\n            {\n              \"$reduce\": {\n                \"input\": {\n                  \"$ifNull\": [\n                    \"$datos_academicos.areas_de_especializacion\",\n                    []\n                  ]\n                },\n                \"initialValue\": \"\",\n                \"in\": {\n                  \"$cond\": [\n                    {\n                      \"$eq\": [\n                        \"$$value\",\n                        \"\"\n                      ]\n                    },\n                    \"$$this\",\n                    {\n                      \"$concat\": [\n                        \"$$value\",\n                        \", \",\n                        \"$$this\"\n                      ]\n                    }\n                  ]\n                }\n              }\n            },\n            \"—\"\n          ]\n        }\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"kv\": {\n        \"$objectToArray\": \"$doc\"\n      }\n    }\n  },\n  {\n    \"$unwind\": \"$kv\"\n  },\n  {\n    \"$project\": {\n      \"campo\": \"$kv.k\",\n      \"valor\": \"$kv.v\"\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto",
+              "wrapText": true
+            }
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "campo"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 170
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "text"
+                }
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "campo": 0,
+              "valor": 1
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": false,
+        "cellHeight": "sm"
+      },
+      "id": 9,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "piechart",
+      "title": "Resultado de sus alumnos",
+      "gridPos": {
+        "x": 17,
+        "y": 5,
+        "w": 7,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$unwind\": \"$i\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$i.estado\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"estado\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {
+        "pieType": "donut",
+        "reduceOptions": {
+          "calcs": [],
+          "fields": "",
+          "values": true
+        },
+        "legend": {
+          "displayMode": "table",
+          "placement": "right",
+          "showLegend": true,
+          "values": [
+            "value",
+            "percent"
+          ]
+        },
+        "displayLabels": [],
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "id": 10,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Publicaciones, obras, premios y trayectoria",
+      "gridPos": {
+        "x": 0,
+        "y": 15,
+        "w": 14,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "docentes",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut\": \"${docente}\"\n    }\n  },\n  {\n    \"$project\": {\n      \"items\": {\n        \"$concatArrays\": [\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$publicaciones\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Publicación\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.tipo_publicacion\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$proyectos_investigacion\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Proyecto de investigación\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.estado\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$obras\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Obra\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.tipo_obra\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$direcciones_tesis\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Dirección de tesis\",\n                \"titulo\": \"$$x.titulo_tesis\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$concat\": [\n                    \"Estudiante: \",\n                    {\n                      \"$ifNull\": [\n                        \"$$x.nombre_estudiante\",\n                        \"—\"\n                      ]\n                    }\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$premios\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Premio\",\n                \"titulo\": \"$$x.nombre\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": \"—\"\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$exposiciones\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Exposición\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.lugar\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$exposiciones_individuales\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Exposición individual\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.lugar\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$participaciones_colectivas\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Participación colectiva\",\n                \"titulo\": \"$$x.titulo\",\n                \"anio\": \"$$x.anio\",\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.lugar\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          },\n          {\n            \"$map\": {\n              \"input\": {\n                \"$ifNull\": [\n                  \"$observatorios\",\n                  []\n                ]\n              },\n              \"as\": \"x\",\n              \"in\": {\n                \"categoria\": \"Observatorio\",\n                \"titulo\": \"$$x.nombre\",\n                \"anio\": null,\n                \"detalle\": {\n                  \"$ifNull\": [\n                    \"$$x.telescopio\",\n                    \"—\"\n                  ]\n                }\n              }\n            }\n          }\n        ]\n      }\n    }\n  },\n  {\n    \"$unwind\": \"$items\"\n  },\n  {\n    \"$replaceRoot\": {\n      \"newRoot\": \"$items\"\n    }\n  },\n  {\n    \"$sort\": {\n      \"categoria\": 1,\n      \"anio\": -1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto",
+              "wrapText": true
+            }
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "anio"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 70
+              },
+              {
+                "id": "custom.align",
+                "value": "right"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "categoria"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 170
+              }
+            ]
+          }
+        ]
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "categoria": 0,
+              "titulo": 1,
+              "anio": 2,
+              "detalle": 3
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "id": 11,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "Carga por periodo (inscripciones atendidas)",
+      "gridPos": {
+        "x": 14,
+        "y": 15,
+        "w": 10,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": {\n        \"anio\": \"$anio\",\n        \"semestre\": \"$semestre\"\n      },\n      \"secciones\": {\n        \"$sum\": 1\n      },\n      \"inscripciones\": {\n        \"$sum\": {\n          \"$size\": \"$i\"\n        }\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"_id.anio\": 1,\n      \"_id.semestre\": 1\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"periodo\": {\n        \"$concat\": [\n          {\n            \"$toString\": \"$_id.anio\"\n          },\n          \"-\",\n          {\n            \"$toString\": \"$_id.semestre\"\n          }\n        ]\n      },\n      \"secciones\": 1,\n      \"inscripciones\": 1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "fillOpacity": 80,
+            "lineWidth": 0
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "xField": "periodo",
+        "orientation": "vertical",
+        "showValue": "auto",
+        "legend": {
+          "showLegend": true,
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "single"
+        },
+        "barWidth": 0.8,
+        "xTickLabelRotation": 0,
+        "xTickLabelSpacing": 0
+      },
+      "id": 12,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    },
+    {
+      "type": "table",
+      "title": "Cursos dictados",
+      "gridPos": {
+        "x": 0,
+        "y": 25,
+        "w": 24,
+        "h": 30
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "haohanyang-mongodb-datasource",
+            "uid": "mongodb-university"
+          },
+          "collection": "ofertas",
+          "queryLanguage": "json",
+          "queryText": "[\n  {\n    \"$match\": {\n      \"rut_docentes\": \"${docente}\"\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"inscripciones\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"i\"\n    }\n  },\n  {\n    \"$unwind\": {\n      \"path\": \"$i\",\n      \"preserveNullAndEmptyArrays\": true\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$codigo_curso\",\n      \"secciones\": {\n        \"$addToSet\": \"$id_oferta\"\n      },\n      \"inscritos\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$ifNull\": [\n                \"$i\",\n                false\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$i.estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"reprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$i.estado\",\n                \"Reprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"promedio\": {\n        \"$avg\": {\n          \"$cond\": [\n            {\n              \"$in\": [\n                \"$i.estado\",\n                [\n                  \"Aprobado\",\n                  \"Reprobado\"\n                ]\n              ]\n            },\n            \"$i.promedio\",\n            null\n          ]\n        }\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"courses\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_curso\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": {\n      \"path\": \"$c\",\n      \"preserveNullAndEmptyArrays\": true\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"codigo_curso\": \"$_id\",\n      \"curso\": {\n        \"$ifNull\": [\n          \"$c.nombre\",\n          \"—\"\n        ]\n      },\n      \"secciones\": {\n        \"$size\": \"$secciones\"\n      },\n      \"inscritos\": 1,\n      \"aprobados\": 1,\n      \"reprobados\": 1,\n      \"promedio\": {\n        \"$round\": [\n          \"$promedio\",\n          2\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"inscritos\": -1,\n      \"codigo_curso\": 1\n    }\n  }\n]"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "promedio"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 1
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "thresholds"
+                }
+              },
+              {
+                "id": "thresholds",
+                "value": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "red",
+                      "value": null
+                    },
+                    {
+                      "color": "green",
+                      "value": 4
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "codigo_curso": 0,
+              "curso": 1,
+              "secciones": 2,
+              "inscritos": 3,
+              "aprobados": 4,
+              "reprobados": 5,
+              "promedio": 6
+            }
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "id": 13,
+      "datasource": {
+        "type": "haohanyang-mongodb-datasource",
+        "uid": "mongodb-university"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+apiVersion: 1
+
+datasources:
+  - name: MongoDB University
+    uid: mongodb-university
+    type: haohanyang-mongodb-datasource
+    access: proxy
+    isDefault: true
+    editable: false
+    jsonData:
+      connectionStringScheme: mongodb
+      host: 127.0.0.1:27017
+      database: university
+      authType: ""
+      tlsOption: ""
