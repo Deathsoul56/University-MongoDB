@@ -12,6 +12,8 @@ Si algo de aquí cambia, cámbialo aquí primero.
 | Departamentos | `Base Datos/Departamentos.js` (derivado del Excel) | `departamentos` en Mongo |
 | Carreras y mallas | `Base Datos/Carreras.js` (mallas derivadas de `Universidad.tex`) | `carreras` en Mongo |
 | Alumnos y docentes | `Base Datos/Alumnos.js` y `Docentes.js` | `students` y `docentes` en Mongo |
+| Ofertas (curso + sección) | `Base Datos/Ofertas.js` | `ofertas` en Mongo |
+| Inscripciones (alumno + oferta) | `Base Datos/Inscripciones.js` | `inscripciones` en Mongo |
 | Funcionarios | `Base Datos/Funcionarios.js` | `funcionarios` en Mongo |
 | Valores permitidos (deportes, becas, ...) | `Catalogos/*.csv` | |
 | RUTs disponibles | `rut.csv` (no se versiona, está en `.gitignore`) | |
@@ -23,7 +25,8 @@ DataGrip o mongosh, súbelo al `.js` o se perderá al recargar.
 
 - `snake_case`, minúsculas, **sin tildes ni `ñ`** (`ñ` se escribe `ni`): `anio_ingreso`, `creditos`, `codigo_curso`.
 - Sin mayúsculas, espacios ni guiones. Las siglas también van en minúscula: `pga`.
-- Las colecciones son `students`, `docentes`, `courses`, `funcionarios`, `departamentos` y `carreras`.
+- Las colecciones son `students`, `docentes`, `courses`, `funcionarios`, `departamentos`, `carreras`,
+  `ofertas` e `inscripciones`.
 - Los códigos indican la entidad para no repetir nombres con significados distintos: `codigo_curso`,
   `codigo_departamento` y `codigo_carrera`. Lo mismo para `anio`, `semestre` y `seccion`, que se llaman
   igual en todas las colecciones.
@@ -81,9 +84,16 @@ Las carreras ya no son un CSV: viven en la colección `carreras` (`Base Datos/Ca
 
 ## 6. Referencias entre colecciones (sin duplicar datos)
 
-`students.cursos[]` y `docentes.cursos[]` **solo guardan el código del curso** y los datos propios de esa
-inscripción o dictado. El nombre, los créditos, la facultad y el departamento se obtienen de `courses`
-(con `$lookup`). Prohibido copiar `nombre` o `creditos` dentro de alumnos o docentes.
+**Alumnos y docentes no llevan cursos embebidos**: se modelan con dos colecciones:
+
+- **`ofertas`**: una por sección de cada curso dictado. Su `id_oferta` es
+  `codigo_curso + "-" + anio + "-" + semestre + "-" + seccion` (ej. `MAT103-2022-1-3`).
+  Lleva el/los docentes (`rut_docentes`), la modalidad, el esquema de evaluación y los horarios.
+- **`inscripciones`**: una por alumno y oferta: `{rut_alumno, id_oferta, notas, promedio, estado}`.
+  El join alumno ↔ oferta ↔ docente es directo por `id_oferta`.
+
+El nombre y los créditos del curso salen de `courses`; el nombre y la facultad del departamento, de
+`departamentos`; el nombre de la carrera y su malla, de `carreras`. Nada de eso se duplica.
 
 Lo mismo para las demás entidades:
 
@@ -100,14 +110,16 @@ El **esquema de evaluación lo define el docente** para cada oferta (curso + añ
 **transversal** a todos los alumnos de esa oferta. Los alumnos solo tienen notas, nunca ponderaciones.
 
 ```js
-// docentes.cursos[]
-{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1, "secciones": [3], "modalidad": "Presencial",
+// ofertas: el esquema lo define el docente, transversal a sus alumnos
+{ "id_oferta": "MAT103-2022-1-3", "codigo_curso": "MAT103", "anio": 2022, "semestre": 1,
+  "seccion": 3, "rut_docentes": ["9157739-9"], "modalidad": "Presencial",
   "evaluacion": [ { "nombre": "Certamen 1", "ponderacion": 0.3 },
                   { "nombre": "Certamen 2", "ponderacion": 0.3 },
-                  { "nombre": "Examen", "ponderacion": 0.4 } ] }
+                  { "nombre": "Examen", "ponderacion": 0.4 } ],
+  "horarios": [ { "dia": "Lunes", "bloque_horario": [1, 2] } ] }
 
-// students.cursos[]
-{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1, "seccion": 3,
+// inscripciones: el alumno solo tiene notas, promedio y estado
+{ "rut_alumno": "16483921-4", "id_oferta": "MAT103-2022-1-3",
   "notas": [ { "evaluacion": "Certamen 1", "nota": 5.5 },
              { "evaluacion": "Certamen 2", "nota": 4.8 },
              { "evaluacion": "Examen", "nota": null } ],
@@ -164,10 +176,10 @@ estar en dos facultades ni repetirse en un departamento.
                         "cambios_carrera", "cambios_universidad", "asignaturas_convalidadas",
                         "creditos_aprobados", "becas" },
   "financiamiento": { "porcentaje_beca", "porcentaje_pago_directo", "cuotas_impagas" },
-  "datos_extracurriculares": { "deportes": [ { "nombre", "periodos": ["2022-1"] } ], "fraternidad" },
-  "cursos": [ { "codigo_curso", "anio", "semestre", "seccion", "estado",
-                "notas": [ { "evaluacion", "nota" } ], "promedio" } ]
+  "datos_extracurriculares": { "deportes": [ { "nombre", "periodos": ["2022-1"] } ], "fraternidad" }
 }
+```
+Los cursos del alumno están en `inscripciones`, no embebidos.
 ```
 `cambios_carrera` (si existe): `{ carrera_anterior, carrera_nueva, anio_cambio, semestre_cambio }`.
 `cambios_universidad` (si existe): `{ antigua_universidad, semestre_ingreso }`.
@@ -178,11 +190,24 @@ estar en dos facultades ni repetirse en un departamento.
   "rut": "9157739-9",
   "datos_personales": { "nombre", "fecha_nacimiento", "correo", "telefono", "direccion" },
   "datos_academicos": { "anio_contratacion", "departamento", "cargo": [], "dedicacion",
-                        "grado_academico", "areas_de_especializacion": [], "categoria" },
-  "cursos": [ { "codigo_curso", "anio", "semestre", "secciones": [1, 2], "modalidad",
-                "evaluacion": [ { "nombre", "ponderacion" } ] } ],
-  "horarios": [ { "dia", "bloque_horario": [1, 2], "codigo_curso", "anio", "semestre", "seccion" } ]
+                        "grado_academico", "areas_de_especializacion": [], "categoria" }
 }
+```
+Los cursos que dicta están en `ofertas` (con sus horarios), no embebidos.
+
+### `ofertas`
+```js
+{ "id_oferta": "MAT103-2022-1-3", "codigo_curso": "MAT103", "anio": 2022, "semestre": 1,
+  "seccion": 3, "rut_docentes": ["9157739-9"], "modalidad": "Presencial",
+  "evaluacion": [ { "nombre": "Certamen 1", "ponderacion": 0.3 } ],
+  "horarios": [ { "dia": "Lunes", "bloque_horario": [1, 2] } ] }
+```
+
+### `inscripciones`
+```js
+{ "rut_alumno": "16483921-4", "id_oferta": "MAT103-2022-1-3",
+  "notas": [ { "evaluacion": "Certamen 1", "nota": 5.5 } ],
+  "promedio": 5.5, "estado": "Cursando" }
 ```
 Las secciones de trayectoria son **opcionales** y solo se agregan cuando el docente las tiene (los
 documentos de una colección pueden variar en esto): `publicaciones`, `proyectos_investigacion`,
@@ -353,6 +378,15 @@ sin cursos repetidos y con `CIC102 Práctica Profesional` en el semestre 9.
 `script/GenerarMallasTex.py` regenera la sección "Carreras Universitarias" del `.tex` desde la
 colección `carreras` (formato `mallasection` + `semestrebox`), así el documento y la base no se
 desincronizan. El catálogo de idiomas ya tiene 10 niveles.
+
+## 13. Ofertas e inscripciones (aplicado)
+
+`script/CrearOfertasInscripciones.py` separó los cursos embebidos de alumnos y docentes en dos
+colecciones: `ofertas` (1.385, una por sección, con su ID `codigo_curso-anio-semestre-seccion`) e
+`inscripciones` (3.569). Alumnos y docentes quedaron solo con su perfil.
+`script/EsquemasMongo.py` aplica `$jsonSchema` e índices a todas las colecciones (RUT e IDs únicos,
+índices multikey y compuestos para las consultas habituales). El recálculo es incremental por alumno
+con `RecalcularPromedios.py --rut RUT`.
 
 ## 12. Sistema de calificaciones (aplicado)
 

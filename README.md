@@ -5,16 +5,20 @@ con datos ficticios temáticos (Bob Esponja, Marvel, DC, científicos famosos, e
 
 ## Colecciones
 
-- **`students`** (200): datos personales, académicos, financiamiento, extracurriculares y cursos cursados.
-- **`docentes`** (21): datos personales y académicos, cursos dictados, horarios y trayectoria.
+- **`students`** (200): perfil del alumno (datos personales, académicos, financiamiento, extracurriculares).
+- **`docentes`** (36): perfil del docente y su trayectoria.
 - **`courses`** (618): catálogo de asignaturas con `codigo_curso`, departamento y créditos.
 - **`funcionarios`** (4): personal administrativo (esquema propuesto).
 - **`departamentos`** (30): departamentos con su facultad embebida.
-- **`carreras`** (19): carreras con su malla curricular por semestre.
+- **`carreras`** (19): carreras con su malla curricular de 10 semestres.
+- **`ofertas`** (1.385): una por sección de cada curso dictado, con docente, modalidad,
+  esquema de evaluación y horarios. Su `id_oferta` es `codigo_curso-anio-semestre-seccion`.
+- **`inscripciones`** (3.569): una por alumno y oferta, con notas, promedio y estado.
 
-Las referencias son por código: los cursos embebidos en alumnos y docentes solo guardan el `codigo_curso`
-y los datos de la inscripción; el nombre, los créditos, la facultad, el departamento, la carrera y la
-malla se obtienen con `$lookup` desde `courses`, `departamentos` y `carreras`.
+Alumnos y docentes no tienen cursos embebidos: el join es directo por `id_oferta`. Los nombres,
+créditos, facultad, carrera y malla se obtienen con `$lookup` desde `courses`, `departamentos` y
+`carreras`. Las ponderaciones de cada oferta suman 1, y el promedio y el PGA se calculan a partir
+de las notas (ponderado por créditos).
 
 ## Estructura
 
@@ -37,6 +41,7 @@ py "script/Validaciones.py" --db university_test
 
 # Cargar en la base real (reemplaza los datos) y validar
 py "script/CargarDatos.py" --db university --yes
+py "script/EsquemasMongo.py" --db university --yes
 py "script/Validaciones.py"
 
 # Agregar alumnos y docentes generados desde los catalogos

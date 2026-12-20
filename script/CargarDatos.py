@@ -28,6 +28,8 @@ COLECCIONES = {
     "funcionarios": "Funcionarios",
     "departamentos": "Departamentos",
     "carreras": "Carreras",
+    "ofertas": "Ofertas",
+    "inscripciones": "Inscripciones",
 }
 
 

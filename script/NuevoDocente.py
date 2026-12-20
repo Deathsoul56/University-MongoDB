@@ -33,6 +33,8 @@ class Generador:
         self.rnd = random.Random(args.seed)
         self.args = args
         self.docentes, self.pre, self.post = C.leer_js(C.DIR_JS / "Docentes.js")
+        self.ofertas_existentes, self.pre_o, self.post_o = C.leer_js(C.DIR_JS / "Ofertas.js")
+        self.ofertas_por_docente = {}
         alumnos, _, _ = C.leer_js(C.DIR_JS / "Alumnos.js")
         funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
         self.ruts_usados = ({d["rut"] for d in self.docentes} | {a["rut"] for a in alumnos}
@@ -121,10 +123,26 @@ class Generador:
                 "areas_de_especializacion": [nombre_departamento],
                 "categoria": self.rnd.choice(self.categorias),
             },
-            "cursos": cursos,
-            "horarios": horarios,
             "publicaciones": publicaciones,
         }
+        # Los cursos del docente se materializan como ofertas, una por sección.
+        ofertas = []
+        for c in cursos:
+            for seccion in c["secciones"]:
+                hs = [{"dia": h["dia"], "bloque_horario": h["bloque_horario"]} for h in horarios
+                      if h["codigo_curso"] == c["codigo_curso"] and h["seccion"] == seccion]
+                ofertas.append({
+                    "id_oferta": f"{c['codigo_curso']}-{c['anio']}-{c['semestre']}-{seccion}",
+                    "codigo_curso": c["codigo_curso"],
+                    "anio": c["anio"],
+                    "semestre": c["semestre"],
+                    "seccion": seccion,
+                    "rut_docentes": [rut],
+                    "modalidad": c["modalidad"],
+                    "evaluacion": c["evaluacion"],
+                    "horarios": hs,
+                })
+        self.ofertas_por_docente[rut] = ofertas
         assert C.rut_valido(rut) and rut not in self.ruts_usados
         return docente
 
@@ -147,24 +165,31 @@ def main():
     nuevos = [gen.generar() for _ in range(args.n)]
     for d in nuevos:
         da = d["datos_academicos"]
+        ofertas = gen.ofertas_por_docente[d["rut"]]
         print(f"\n{d['datos_personales']['nombre']} ({d['rut']}) - {gen.departamentos[da['departamento']]}, "
-              f"{len(d['cursos'])} cursos, {len(d['horarios'])} horarios")
+              f"{len(ofertas)} ofertas")
         print(C.serializar(d, 1))
 
     if not args.aplicar:
         print("\n[SIMULACIÓN] No se escribió nada. Usa --aplicar para guardar en Docentes.js.")
         return
 
+    ofertas_nuevas = [o for d in nuevos for o in gen.ofertas_por_docente[d["rut"]]]
     C.escribir_js(C.DIR_JS / "Docentes.js", gen.docentes + nuevos, gen.pre, gen.post,
                   lambda d: d["datos_personales"]["nombre"])
+    C.escribir_js(C.DIR_JS / "Ofertas.js", gen.ofertas_existentes + ofertas_nuevas,
+                  gen.pre_o, gen.post_o, lambda o: o["id_oferta"])
     print(f"\nDocentes.js actualizado: {len(gen.docentes) + len(nuevos)} docentes.")
+    print(f"Ofertas.js actualizado: {len(gen.ofertas_existentes) + len(ofertas_nuevas)} ofertas.")
 
     if args.cargar:
         from CargarDatos import a_bson
         from pymongo import MongoClient
         db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
         db.docentes.insert_many([a_bson(d) for d in nuevos])
+        db.ofertas.insert_many([a_bson(o) for o in ofertas_nuevas])
         print(f"{args.db}.docentes: {len(nuevos)} docentes insertados.")
+        print(f"{args.db}.ofertas: {len(ofertas_nuevas)} ofertas insertadas.")
 
 
 if __name__ == "__main__":

@@ -77,14 +77,19 @@ propuesta. `CargarDatos.py` y `Validaciones.py` ya la cubren; no hay generador a
 (por carrera, tasa de reprobación, cursos sin demanda, fraternidades, carga docente, join
 alumno-docente, `$facet` y funcionarios). Son de solo lectura.
 
-## 6. Calificaciones
+## 6. Calificaciones, ofertas e inscripciones
 
-El esquema de evaluación va en `docentes.cursos[].evaluacion` (por curso+año+semestre) y las notas en
-`students.cursos[].notas`, con `promedio` y `estado` derivados. Si agregas una oferta nueva a un
-docente, dale un esquema cuyas ponderaciones sumen 1 (`Comun.ESQUEMAS` tiene tres listos, o
-`Comun.normalizar_esquema()` normaliza pesos crudos). Si agregas un curso a un alumno, sus notas deben
-referenciar las evaluaciones de ese esquema; `Comun.generar_notas()` las crea coherentes con el estado.
-Nunca escribas `promedio` a mano: se calcula con `Comun.promedio_ponderado()`.
+El esquema de evaluación va en `ofertas.evaluacion` y las notas en `inscripciones.notas`, con
+`promedio` y `estado` derivados. La `id_oferta` es `codigo_curso-anio-semestre-seccion`, así el join
+alumno ↔ oferta ↔ docente es directo. Alumnos y docentes NO tienen cursos embebidos.
+
+Si agregas una oferta nueva, dale un esquema cuyas ponderaciones sumen 1 (`Comun.ESQUEMAS` tiene tres
+listos, o `Comun.normalizar_esquema()` normaliza pesos crudos). Si agregas una inscripción, sus notas
+deben referenciar las evaluaciones de ese esquema; `Comun.generar_notas()` las crea coherentes con el
+estado. Nunca escribas `promedio` ni `pga` a mano: se recalculan con
+`py "script/RecalcularPromedios.py" --rut RUT --aplicar --cargar` (incremental por alumno).
+
+Después de cargar datos, aplica validación e índices en la base con `script/EsquemasMongo.py`.
 
 ## 7. Checklist antes de terminar
 

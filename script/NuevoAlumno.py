@@ -48,11 +48,16 @@ class Generador:
         funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
         self.ruts_usados = ({a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
                             | {f["rut"] for f in funcionarios})
-        self.ofertas = defaultdict(list)
+        self.ofertas = {o["id_oferta"]: o for o in C.leer_js(C.DIR_JS / "Ofertas.js")[0]}
+        self.ofertas_nuevas = []
+        self.carga_docentes = defaultdict(int)
+        for o in self.ofertas.values():
+            for r in o["rut_docentes"]:
+                self.carga_docentes[r] += 1
+        self.docentes_por_departamento = defaultdict(list)
         for d in docentes:
-            for c in d["cursos"]:
-                self.ofertas[(c["codigo_curso"], c["anio"], c["semestre"])].append(
-                    (c.get("secciones") or [], c.get("evaluacion")))
+            self.docentes_por_departamento[d["datos_academicos"]["departamento"]].append(d["rut"])
+        self.inscripciones, self.pre_i, self.post_i = C.leer_js(C.DIR_JS / "Inscripciones.js")
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
         self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
         self.carreras = {c["codigo_carrera"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
@@ -71,6 +76,34 @@ class Generador:
         self.nombres_libres = [n for n in nombres if n["nombre"] not in self.nombres_usados]
         self.rnd.shuffle(self.nombres_libres)
 
+    def asegurar_oferta(self, codigo, anio, semestre):
+        """Devuelve una oferta existente para el curso y período, o crea una nueva con docente."""
+        existentes = [o for o in self.ofertas.values()
+                      if o["codigo_curso"] == codigo and o["anio"] == anio and o["semestre"] == semestre]
+        if existentes:
+            return self.rnd.choice(existentes)
+        # Crea la oferta asignando al docente del departamento con menos carga.
+        prefijo = codigo[:3]
+        candidatos = self.docentes_por_departamento.get(prefijo, [])
+        rut_docente = min(candidatos, key=lambda r: self.carga_docentes[r]) if candidatos else None
+        seccion = self.rnd.randint(1, 3)
+        oferta = {
+            "id_oferta": f"{codigo}-{anio}-{semestre}-{seccion}",
+            "codigo_curso": codigo,
+            "anio": anio,
+            "semestre": semestre,
+            "seccion": seccion,
+            "rut_docentes": [rut_docente] if rut_docente else [],
+            "modalidad": self.rnd.choice(C.catalogo("modalidades")),
+            "evaluacion": self.rnd.choice(C.ESQUEMAS),
+            "horarios": [],
+        }
+        self.ofertas[oferta["id_oferta"]] = oferta
+        self.ofertas_nuevas.append(oferta)
+        if rut_docente:
+            self.carga_docentes[rut_docente] += 1
+        return oferta
+
     def generar_cursos(self, codigo_carrera, anio_ingreso, semestres):
         """Cursos según la malla de la carrera (colección carreras), semestre a semestre."""
         malla = self.carreras[codigo_carrera]["malla"]
@@ -84,11 +117,11 @@ class Generador:
                     estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
                 anio = anio_ingreso + (n - 1) // 2
                 semestre = (n - 1) % 2 + 1
-                seccion = self.rnd.randint(1, 3)
-                esquema = next((es for secs, es in self.ofertas.get((codigo, anio, semestre), [])
-                                if seccion in secs), None)
-                notas = C.generar_notas(esquema, estado, self.rnd) if esquema else None
-                promedio = C.promedio_ponderado(notas, esquema)[0] if esquema else None
+                oferta = self.asegurar_oferta(codigo, anio, semestre)
+                seccion = oferta["seccion"]
+                esquema = oferta["evaluacion"]
+                notas = C.generar_notas(esquema, estado, self.rnd)
+                promedio = C.promedio_ponderado(notas, esquema)[0]
                 cursos.append({
                     "codigo_curso": codigo,
                     "anio": anio,
@@ -157,7 +190,7 @@ class Generador:
                 "deportes": deportes or None,
                 "fraternidad": self.rnd.choice(self.fraternidades) if self.rnd.random() < 0.6 else None,
             },
-            "cursos": cursos,
+            "cursos": cursos,  # se convierte en inscripciones en main(), no queda embebido
         }
         assert C.rut_valido(rut) and rut not in self.ruts_usados
         return alumno
@@ -179,10 +212,21 @@ def main():
 
     gen = Generador(args)
     nuevos = [gen.generar() for _ in range(args.n)]
+    inscripciones_nuevas = []
+    for a in nuevos:
+        for c in a.pop("cursos"):
+            inscripciones_nuevas.append({
+                "rut_alumno": a["rut"],
+                "id_oferta": f"{c['codigo_curso']}-{c['anio']}-{c['semestre']}-{c['seccion']}",
+                "notas": c["notas"],
+                "promedio": c["promedio"],
+                "estado": c["estado"],
+            })
     for a in nuevos:
         p, da = a["datos_personales"], a["datos_academicos"]
+        n_cursos = sum(1 for i in inscripciones_nuevas if i["rut_alumno"] == a["rut"])
         print(f"\n{p['nombre']} ({a['rut']}) - {gen.carreras[da['codigo_carrera']]['nombre']} {da['anio_ingreso']}, "
-              f"{len(a['cursos'])} cursos, {da['creditos_aprobados']} créditos aprobados")
+              f"{n_cursos} inscripciones, {da['creditos_aprobados']} créditos aprobados")
         print(C.serializar(a, 1))
 
     if not args.aplicar:
@@ -191,14 +235,25 @@ def main():
 
     C.escribir_js(C.DIR_JS / "Alumnos.js", gen.alumnos + nuevos, gen.pre, gen.post,
                   lambda d: d["datos_personales"]["nombre"])
+    C.escribir_js(C.DIR_JS / "Inscripciones.js", gen.inscripciones + inscripciones_nuevas,
+                  gen.pre_i, gen.post_i, lambda i: f"{i['rut_alumno']} - {i['id_oferta']}")
+    if gen.ofertas_nuevas:
+        pre_o, post_o = "show dbs\n\nuse university\n\nshow collections\n\ndb.ofertas.insertMany(", ")\n"
+        C.escribir_js(C.DIR_JS / "Ofertas.js", list(gen.ofertas.values()), pre_o, post_o,
+                      lambda o: o["id_oferta"])
     print(f"\nAlumnos.js actualizado: {len(gen.alumnos) + len(nuevos)} alumnos.")
+    print(f"Inscripciones.js actualizado: {len(gen.inscripciones) + len(inscripciones_nuevas)} inscripciones.")
 
     if args.cargar:
         from CargarDatos import a_bson
         from pymongo import MongoClient
         db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
         db.students.insert_many([a_bson(a) for a in nuevos])
+        db.inscripciones.insert_many([a_bson(i) for i in inscripciones_nuevas])
+        if gen.ofertas_nuevas:
+            db.ofertas.insert_many([a_bson(o) for o in gen.ofertas_nuevas])
         print(f"{args.db}.students: {len(nuevos)} alumnos insertados.")
+        print(f"{args.db}.inscripciones: {len(inscripciones_nuevas)} inscripciones insertadas.")
 
 
 if __name__ == "__main__":

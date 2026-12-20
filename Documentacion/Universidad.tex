@@ -13,6 +13,8 @@
 \usepackage{titlesec}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
+\usepackage{colortbl}
+\usepackage[colorlinks=true, linkcolor=primary, urlcolor=secondary, citecolor=primary]{hyperref}
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning, shadows, fit, matrix}
 
 %----------------------------------
@@ -95,7 +97,28 @@
 
 \begin{document}
 	
-	\maketitle
+	%----------------------------------
+	% Portada
+	%----------------------------------
+	\begin{titlepage}
+		\centering
+		\vspace*{1.2cm}
+		{\color{primary}\rule{\linewidth}{2.5pt}}\\[0.7cm]
+		{\Huge\bfseries\color{primary} Universidad\\[0.5cm]}
+		{\LARGE\bfseries Base de Datos en MongoDB\\[0.9cm]}
+		{\large\color{secondary} Modelo académico: estudiantes, docentes, ofertas e inscripciones\\[1.1cm]}
+		{\color{primary}\rule{\linewidth}{2.5pt}}\\[1.4cm]
+		\renewcommand{\arraystretch}{1.5}
+		\begin{tabular}{@{}ll@{}}
+			\textbf{Proyecto:} & Sistema de Gestión Universitaria\\
+			\textbf{Base de datos:} & MongoDB (NoSQL)\\
+			\textbf{Documento:} & Documentación técnica y mallas curriculares\\
+			\textbf{Fecha:} & \today
+		\end{tabular}
+		\vfill
+		{\small\color{secondary} Datos ficticios con fines académicos.\par}
+	\end{titlepage}
+	
 	\tableofcontents
 	\newpage
 	
@@ -119,15 +142,15 @@
 	\begin{itemize}
 		\item \textbf{Base de Datos:} MongoDB (NoSQL)
 		\item \textbf{Lenguaje de Programación:} Python
-		\item \textbf{Framework Web:} React
-		\item \textbf{ODM:} PyMongo
+		\item \textbf{Driver:} PyMongo
 		\item \textbf{Documentación:} LaTeX
 	\end{itemize}
 	
 	\subsection{Alcance del Proyecto}
 	El sistema abarca la gestión completa de:
 	\begin{itemize}
-		\item 15 carreras universitarias distribuidas en 3 facultades
+		\item 19 carreras universitarias distribuidas en 7 facultades y 30 departamentos
+		\item 8 colecciones: students, docentes, courses, ofertas, inscripciones, carreras, departamentos y funcionarios
 		\item Más de 300 cursos diferentes
 		\item 6 idiomas disponibles como opción de segundo idioma
 		\item Seguimiento de estudiantes desde ingreso hasta egreso
@@ -142,126 +165,87 @@
 	
 	\subsection{Organización Académica}
 	
-	La universidad está organizada en 7 facultades principales, cada una con sus respectivos departamentos:
-	
-	\vspace{1cm}
+	La universidad está organizada en 7 facultades y 30 departamentos:
 	
 	\begin{center}
-		\begin{tikzpicture}[scale=0.85, transform shape,
-			node distance=0.8cm,
-			universidad/.style={rectangle, rounded corners, draw=blue!60, fill=blue!5, very thick, minimum height=1cm, minimum width=5cm, drop shadow, font=\bfseries\large},
-			facultad/.style={rectangle, rounded corners, draw=green!60, fill=green!5, very thick, minimum height=0.7cm, minimum width=4.2cm, drop shadow, font=\bfseries\small},
-			departamento/.style={rectangle, draw=orange!60, fill=orange!5, thick, minimum height=0.5cm, minimum width=4cm, align=center, font=\scriptsize}
+		\begin{tikzpicture}[
+			universidad/.style={rectangle, rounded corners, draw=blue!60, fill=blue!5, very thick, minimum height=0.9cm, minimum width=4cm, drop shadow, font=\bfseries\large},
+			facultad/.style={rectangle, rounded corners, draw=green!60, fill=green!5, very thick, drop shadow, font=\small, align=center, text width=2.85cm, left=2pt, right=2pt}
 			]
-			
-			% Universidad
 			\node[universidad] (uni) at (0,0) {Universidad};
-			
-			% Columna 1: Ciencias Básicas, Ingeniería y Economía
-			\node[facultad, below=1.5cm of uni, xshift=-6cm] (fac1) {Fac. Ciencias Básicas};
-			\node[departamento, below=0.4cm of fac1] (c1) {Matemáticas};
-			\node[departamento, below=0.15cm of c1] (c2) {Física};
-			\node[departamento, below=0.15cm of c2] (c3) {Química};
-			\node[departamento, below=0.15cm of c3] (c4) {Biología};
-			\node[departamento, below=0.15cm of c4] (c5) {Astronomía};
-			
-			\node[facultad, below=0.8cm of c5] (fac2) {Fac. Cs. de la Ingeniería};
-			\node[departamento, below=0.4cm of fac2] (i1) {Informática};
-			\node[departamento, below=0.15cm of i1] (i2) {Industrial};
-			\node[departamento, below=0.15cm of i2] (i3) {Civil};
-			\node[departamento, below=0.15cm of i3] (i4) {Electrónica};
-			\node[departamento, below=0.15cm of i4] (i5) {Procesos Industriales};
-			\node[departamento, below=0.15cm of i5] (i6) {Mecanica};
-			
-			\node[facultad, below=0.8cm of i6] (fac3) {Fac. Economía y Negocios};
-			\node[departamento, below=0.4cm of fac3] (e1) {Economía};
-			
-			% Columna 2: Bellas Artes, Idiomas, Pedagogía y Filosofía
-			\node[facultad, below=1.5cm of uni, xshift=6cm] (fac5) {Fac. Bellas Artes};
-			\node[departamento, below=0.4cm of fac5] (a1) {Artes Visuales};
-			\node[departamento, below=0.15cm of a1] (a2) {Artes Musicales};
-			\node[departamento, below=0.15cm of a2] (a3) {Artes Literarias};
-			\node[departamento, below=0.15cm of a3] (a4) {Artes Teatrales};
-			
-			\node[facultad, below=0.8cm of a4] (fac4) {Fac. Idiomas};
-			\node[departamento, below=0.4cm of fac4] (id1) {Inglés};
-			\node[departamento, below=0.15cm of id1] (id2) {Francés};
-			\node[departamento, below=0.15cm of id2] (id3) {Italiano};
-			\node[departamento, below=0.15cm of id3] (id4) {Chino};
-			\node[departamento, below=0.15cm of id4] (id5) {Japones};
-			\node[departamento, below=0.15cm of id5] (id6) {Aleman};
-			
-			\node[facultad, below=0.8cm of id6] (fac6) {Fac. Pedagogía};
-			\node[departamento, below=0.4cm of fac6] (p1) {Pedagogía en Matemáticas};
-			\node[departamento, below=0.15cm of p1] (p2) {Pedagogía en Lenguaje};
-			\node[departamento, below=0.15cm of p2] (p3) {Pedagogía en Educacion Fisica};
-			\node[departamento, below=0.15cm of p3] (p4) {Pedagogía en Ingles};
-			
-			\node[facultad, below=0.8cm of p4] (fac7) {Fac. Filosofía y Humanidades};
-			\node[departamento, below=0.4cm of fac7] (f1) {Filosofía};
-			\node[departamento, below=0.15cm of f1] (f2) {Historia};
-			\node[departamento, below=0.15cm of f2] (f3) {Literatura};
-			
-			% Flechas Universidad -> Facultades
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac1);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac2);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac3);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac4);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac5);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac6);
-			\draw[-{Stealth[scale=1.2]}, thick, blue!60] (uni) -- (fac7);
-			
-			% Flechas Facultad -> Primer Departamento
-			\draw[-{Stealth}, thick, green!60] (fac1) -- (c1);
-			\draw[-{Stealth}, thick, green!60] (fac2) -- (i1);
-			\draw[-{Stealth}, thick, green!60] (fac3) -- (e1);
-			\draw[-{Stealth}, thick, green!60] (fac4) -- (id1);
-			\draw[-{Stealth}, thick, green!60] (fac5) -- (a1);
-			\draw[-{Stealth}, thick, green!60] (fac6) -- (p1);
-			\draw[-{Stealth}, thick, green!60] (fac7) -- (f1);		\end{tikzpicture}
+		\node[facultad] (fac1) at (-6.6,-2.4) {\textbf{Fac.\ Ciencias Básicas}\\[2pt] {\scriptsize Astronomía \textperiodcentered\ Biología \textperiodcentered\ Común \textperiodcentered\ Física \textperiodcentered\ Matemáticas \textperiodcentered\ Química}};
+		\node[facultad] (fac2) at (-2.2,-2.4) {\textbf{Fac.\ Cs. de la Ingeniería}\\[2pt] {\scriptsize Común \textperiodcentered\ Civil \textperiodcentered\ Electrónica \textperiodcentered\ Industrial \textperiodcentered\ Informática \textperiodcentered\ Mecanica \textperiodcentered\ Procesos Industriales}};
+		\node[facultad] (fac3) at (2.2,-2.4) {\textbf{Fac.\ Economía y Negocios}\\[2pt] {\scriptsize Economía}};
+		\node[facultad] (fac4) at (6.6,-2.4) {\textbf{Fac.\ Bellas Artes}\\[2pt] {\scriptsize Artes Literarias \textperiodcentered\ Artes Musicales \textperiodcentered\ Artes Teatrales \textperiodcentered\ Artes Visuales}};
+		\node[facultad] (fac5) at (-4.6,-7.0) {\textbf{Fac.\ Idiomas}\\[2pt] {\scriptsize Chino \textperiodcentered\ Ingles \textperiodcentered\ Frances \textperiodcentered\ Aleman \textperiodcentered\ Italiano \textperiodcentered\ Japones}};
+		\node[facultad] (fac6) at (0.0,-7.0) {\textbf{Fac.\ Pedagogía}\\[2pt] {\scriptsize Común \textperiodcentered\ Educacion Fisica \textperiodcentered\ Lenguaje \textperiodcentered\ Matemáticas \textperiodcentered\ Ingles}};
+		\node[facultad] (fac7) at (4.6,-7.0) {\textbf{Fac.\ Filosofía y Humanidades}\\[2pt] {\scriptsize Filosofía}};
+		\draw[thick, blue!60] (uni.south) -- (0,-1.2);
+		\draw[thick, blue!60] (-6.6,-1.2) -- (6.6,-1.2);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (-6.9,-1.2) -- (fac1.north);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (-2.3,-1.2) -- (fac2.north);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (2.3,-1.2) -- (fac3.north);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (6.9,-1.2) -- (fac4.north);
+		\draw[thick, blue!60] (0,-1.2) -- (0,-4.8);
+		\draw[thick, blue!60] (-4.6,-4.8) -- (4.6,-4.8);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (-4.6,-4.8) -- (fac5.north);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (0.0,-4.8) -- (fac6.north);
+		\draw[-{Stealth[scale=1.1]}, thick, blue!60] (4.6,-4.8) -- (fac7.north);
+		\end{tikzpicture}
 	\end{center}
 	
 	\vspace{1cm}
 	
-	\subsubsection{Facultad de Ciencias Básicas}
-	\begin{itemize}
-		\item Astronomía
-		\item Matemáticas
-		\item Biología
-		\item Química
-		\item Física
-	\end{itemize}
-	
-	\subsubsection{Facultad de Ciencias de la Ingeniería}
-	\begin{itemize}
-		\item Ingeniería Civil Informática
-		\item Ingeniería Civil Industrial
-		\item Ingeniería Civil
-		\item Ingeniería Civil Electrónica
-	\end{itemize}
-	
-	\subsubsection{Facultad de Economía y Negocios}
-	\begin{itemize}
-		\item Ingeniería Comercial
-	\end{itemize}
-	
-	\subsubsection{Facultad de Bellas Artes}
-	\begin{itemize}
-		\item Teatro
-		\item Artes Visuales
-		\item Artes Literarias
-	\end{itemize}
-	
-	\subsubsection{Facultad de Pedagogía}
-	\begin{itemize}
-		\item Pedagogía en Inglés
-		\item Pedagogía en Matemáticas
-	\end{itemize}
+	\subsubsection{Facultades y Departamentos}
+	\begin{longtable}{@{}p{4.5cm}p{5.5cm}p{2cm}@{}}
+		\toprule
+		\rowcolor{primary!15}
+		\textbf{Facultad} & \textbf{Departamento} & \textbf{Cursos} \\
+		\midrule
+		\endfirsthead
+		\toprule
+		\rowcolor{primary!15}
+		\textbf{Facultad} & \textbf{Departamento} & \textbf{Cursos} \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endfoot
+		\textbf{Ciencias Básicas} & Astronomía & 13 \\
+		 & Biología & 47 \\
+		 & Común & 13 \\
+		 & Física & 25 \\
+		 & Matemáticas & 53 \\
+		 & Química & 24 \\
+		\textbf{Ciencias de la Ingenieria} & Común & 4 \\
+		 & Civil & 19 \\
+		 & Electrónica & 14 \\
+		 & Industrial & 21 \\
+		 & Informática & 24 \\
+		 & Mecanica & 17 \\
+		 & Procesos Industriales & 6 \\
+		\textbf{Economia y Negocios} & Economía & 22 \\
+		\textbf{Bellas Artes} & Artes Literarias & 29 \\
+		 & Artes Musicales & 32 \\
+		 & Artes Teatrales & 56 \\
+		 & Artes Visuales & 44 \\
+		\textbf{Idiomas} & Chino & 6 \\
+		 & Ingles & 6 \\
+		 & Frances & 6 \\
+		 & Aleman & 6 \\
+		 & Italiano & 6 \\
+		 & Japones & 6 \\
+		\textbf{Pedagogia} & Común & 12 \\
+		 & Educacion Fisica & 36 \\
+		 & Lenguaje & 40 \\
+		 & Matemáticas & 8 \\
+		 & Ingles & 22 \\
+		\textbf{Filosofía y Humanidades} & Filosofía & 1 \\
+	\end{longtable}
 	
 	\subsection{Sistema de Créditos}
 	\begin{itemize}
 		\item Cada carrera tiene una duración mínima de 10 semestres (5 años)
-		\item Los cursos están valorados entre 4 y 8 créditos según su complejidad
+		\item Todos los cursos del catálogo están valorados en 30 créditos
 		\item Se requiere un promedio mínimo de 4.0 para aprobar cada curso
 		\item Cada estudiante debe cursar un idioma como segundo lenguaje durante los 10 semestres
 	\end{itemize}
@@ -1095,6 +1079,31 @@
 	
 	%============================================
 	\section{Tablas de la Base de Datos}
+
+	\subsection{Resumen del Modelo}
+	El modelo usa ocho colecciones. Alumnos y docentes guardan solo su perfil; las ofertas
+	(curso + año + semestre + sección) llevan el docente y el esquema de evaluación, y las
+	inscripciones unen a cada alumno con su oferta mediante \texttt{id\_oferta}.
+
+	\begin{center}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabular}{@{}llp{8.5cm}@{}}
+		\toprule
+		\rowcolor{primary!15}
+		\textbf{Colección} & \textbf{Documentos} & \textbf{Contenido} \\
+		\midrule
+		students & 200 & Perfil del alumno; pga y créditos derivados \\
+		docentes & 36 & Perfil del docente y su trayectoria \\
+		courses & 618 & Catálogo de asignaturas \\
+		ofertas & 1.385 & Sección de un curso, con docente, esquema y horarios \\
+		inscripciones & 3.569 & Alumno + oferta, con notas, promedio y estado \\
+		carreras & 19 & Malla curricular de 10 semestres \\
+		departamentos & 30 & Departamentos con su facultad embebida \\
+		funcionarios & 4 & Personal administrativo \\
+		\bottomrule
+	\end{tabular}
+	\end{center}
+
 	%============================================
 	
 	%--------------------------------------------
@@ -1106,30 +1115,32 @@
 	
 	\subsubsection{Estructura de la Tabla}
 	
-	\begin{longtable}{|p{3cm}|p{3cm}|p{8cm}|}
-		\hline
+	\begin{longtable}{@{}p{3.5cm}p{2.5cm}p{8.5cm}@{}}
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endfirsthead
 		
-		\hline
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endhead
 		
-		\hline
+		\bottomrule
 		\endfoot
 		
 		codigo\_curso & String & Código único del curso (ej: MAT103, INF100) \\
-		\hline
+		\midrule
 		nombre & String & Nombre completo del curso \\
-		\hline
+		\midrule
 		facultad & String & Facultad a la que pertenece el curso \\
-		\hline
+		\midrule
 		departamento & String & Departamento al que pertenece el curso \\
-		\hline
+		\midrule
 		creditos & Number & Cantidad de créditos del curso \\
-		\hline
+		\midrule
 	\end{longtable}
 	
 	\subsubsection{Ejemplo de Documento MongoDB}
@@ -1150,36 +1161,37 @@
 	%--------------------------------------------
 	
 	\subsubsection{Descripción}
-	Almacena información completa de los estudiantes, incluyendo datos personales, académicos y cursos cursados.
+	Almacena el perfil de los estudiantes: datos personales, académicos, financiamiento y actividades
+	extracurriculares. Los cursos que cursa no van embebidos: están en la colección \texttt{inscripciones}.
 	
 	\subsubsection{Estructura de la Tabla}
 	
-	\begin{longtable}{|p{3cm}|p{3cm}|p{8cm}|}
-		\hline
+	\begin{longtable}{@{}p{3.5cm}p{2.5cm}p{8.5cm}@{}}
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endfirsthead
 		
-		\hline
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endhead
 		
-		\hline
+		\bottomrule
 		\endfoot
 		
 		RUT & String & Identificador único del estudiante (rut) \\
-		\hline
+		\midrule
 		Datos Personales & Object & Información personal del estudiante (datos\_personales) \\
-		\hline
+		\midrule
 		Datos Académicos & Object & Información académica del estudiante (datos\_academicos) \\
-		\hline
+		\midrule
 		Financiamiento & Object & Beca y pago directo (financiamiento) \\
-		\hline
+		\midrule
 		Datos Extracurriculares & Object & Deportes y fraternidad (datos\_extracurriculares) \\
-		\hline
-		Cursos & Array & Cursos cursados; solo el código y los datos de la inscripción \\
-		\hline
+		\midrule
 	\end{longtable}
 	
 	Los nombres de campo siguen el estándar del proyecto (\texttt{Documentacion/ESTANDARES.md}):
@@ -1204,7 +1216,7 @@
 				"codigo_carrera": "INF",
 				"anio_ingreso": 2022,
 				"estado": "Alumno Activo",
-				"pga": null,
+				"pga": 4.7,
 				"creditos_aprobados": 150,
 				"becas": "Beca Estatal"
 			},
@@ -1218,16 +1230,7 @@
 					{ "nombre": "surf", "periodos": ["2022-1", "2022-2"] }
 				],
 				"fraternidad": "Los Cascarudos"
-			},
-			"cursos": [
-				{
-					"codigo_curso": "MAT103",
-					"anio": 2022,
-					"semestre": 1,
-					"seccion": 3,
-					"estado": "Aprobado"
-				}
-			]
+			}
 		}
 	\end{verbatim}
 	
@@ -1238,7 +1241,7 @@
 		\item Índice en \texttt{datos\_academicos.codigo\_carrera}
 		\item Índice en \texttt{datos\_academicos.estado}
 		\item Índice en \texttt{datos\_personales.correo}
-		\item Índice en \texttt{cursos.estado}
+		\item Índice en \texttt{inscripciones.estado}
 	\end{itemize}
 	
 	\subsubsection{Consultas Comunes}
@@ -1250,8 +1253,8 @@
 		// Buscar alumnos de una carrera
 		db.students.find({"datos_academicos.codigo_carrera": "INF"})
 		
-		// Buscar alumnos cursando
-		db.students.find({"cursos": {$elemMatch: {"estado": "Cursando"}}})
+		// Buscar alumnos que estan cursando un ramo
+		db.inscripciones.find({"estado": "Cursando"})
 	\end{verbatim}
 	
 	%--------------------------------------------
@@ -1259,37 +1262,36 @@
 	%--------------------------------------------
 	
 	\subsubsection{Descripción}
-	Almacena los datos personales y académicos de los docentes, los cursos que dictan, sus horarios
-	y su trayectoria (publicaciones, proyectos, obras, entre otras secciones opcionales).
+	Almacena los datos personales y académicos de los docentes y su trayectoria (publicaciones,
+	proyectos, obras, entre otras secciones opcionales). Los cursos que dictan y sus horarios están
+	en la colección \texttt{ofertas}, no embebidos.
 	
 	\subsubsection{Estructura de la Tabla}
 	
-	\begin{longtable}{|p{3cm}|p{3cm}|p{8cm}|}
-		\hline
+	\begin{longtable}{@{}p{3.5cm}p{2.5cm}p{8.5cm}@{}}
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endfirsthead
 		
-		\hline
+		\toprule
+		\rowcolor{primary!15}
 		\textbf{Campo} & \textbf{Tipo} & \textbf{Descripción} \\
-		\hline
+		\midrule
 		\endhead
 		
-		\hline
+		\bottomrule
 		\endfoot
 		
 		rut & String & Identificador único del docente, distinto al de cualquier alumno \\
-		\hline
+		\midrule
 		datos\_personales & Object & Nombre, fecha de nacimiento, correo, teléfono y dirección \\
-		\hline
+		\midrule
 		datos\_academicos & Object & Contratación, departamento, cargo, dedicación y categoría \\
-		\hline
-		cursos & Array & codigo, anio, semestre, secciones (lista) y modalidad \\
-		\hline
-		horarios & Array & dia, bloque\_horario, codigo, anio, semestre y seccion \\
-		\hline
+		\midrule
 		publicaciones & Array & Trayectoria opcional (también proyectos, obras, premios, etc.) \\
-		\hline
+		\midrule
 	\end{longtable}
 	
 	\subsubsection{Ejemplo de Documento MongoDB}
@@ -1306,21 +1308,64 @@
 			},
 			"datos_academicos": {
 				"anio_contratacion": 2022,
-				"departamento": "Ciencias Básicas",
+				"departamento": "MAT",
 				"cargo": ["Rector", "Académico", "Investigador"],
 				"dedicacion": "Tiempo completo",
 				"grado_academico": "Doctor en Ciencias Físicas",
 				"areas_de_especializacion": ["Física", "Matemáticas"],
 				"categoria": "Profesor Titular"
-			},
-			"cursos": [
-				{ "codigo_curso": "MAT103", "anio": 2022, "semestre": 1,
-				  "secciones": [3], "modalidad": "Presencial" }
+			}
+		}
+	\end{verbatim}
+	
+	%--------------------------------------------
+	\subsection{Tabla: Ofertas (ofertas)}
+	%--------------------------------------------
+	
+	\subsubsection{Descripción}
+	\begingroup\sloppy
+	Una oferta por cada sección de un curso dictado. Su \texttt{id\_oferta} es
+	\texttt{codigo\_curso-anio-semestre-seccion} (por ejemplo \texttt{MAT103-2022-1-3}).
+	Incluye el o los docentes, la modalidad, el esquema de evaluación (cuyas ponderaciones suman 1)
+	y los horarios. Es la entidad que une a docentes y alumnos.
+	\par\endgroup
+	
+	\begin{verbatim}
+		{
+			"id_oferta": "MAT103-2022-1-3",
+			"codigo_curso": "MAT103",
+			"anio": 2022, "semestre": 1, "seccion": 3,
+			"rut_docentes": ["9157739-9"],
+			"modalidad": "Presencial",
+			"evaluacion": [
+				{ "nombre": "Certamen 1", "ponderacion": 0.3 },
+				{ "nombre": "Certamen 2", "ponderacion": 0.3 },
+				{ "nombre": "Examen", "ponderacion": 0.4 }
 			],
-			"horarios": [
-				{ "dia": "Lunes", "bloque_horario": [1, 2], "codigo_curso": "MAT103",
-				  "anio": 2022, "semestre": 1, "seccion": 3 }
-			]
+			"horarios": [ { "dia": "Lunes", "bloque_horario": [1, 2] } ]
+		}
+	\end{verbatim}
+	
+	%--------------------------------------------
+	\subsection{Tabla: Inscripciones (inscripciones)}
+	%--------------------------------------------
+	
+	\subsubsection{Descripción}
+	Una inscripción por alumno y oferta. El alumno solo tiene sus notas, el promedio ponderado
+	(calculado con el esquema de la oferta) y el estado, que se deriva de ese promedio.
+	El join alumno $\leftrightarrow$ oferta $\leftrightarrow$ docente es directo por \texttt{id\_oferta}.
+	
+	\begin{verbatim}
+		{
+			"rut_alumno": "16483921-4",
+			"id_oferta": "MAT103-2022-1-3",
+			"notas": [
+				{ "evaluacion": "Certamen 1", "nota": 5.5 },
+				{ "evaluacion": "Certamen 2", "nota": 4.8 },
+				{ "evaluacion": "Examen", "nota": null }
+			],
+			"promedio": null,
+			"estado": "Cursando"
 		}
 	\end{verbatim}
 	
@@ -1334,7 +1379,9 @@
 	El código del departamento coincide con el prefijo de los códigos de sus cursos.
 	
 	\begin{verbatim}
-		{ "codigo_departamento": "MAT", "nombre": "Matemáticas", "facultad": "Ciencias Básicas" }
+		{ "codigo_departamento": "MAT",
+		  "nombre": "Matemáticas",
+		  "facultad": "Ciencias Básicas" }
 	\end{verbatim}
 	
 	%--------------------------------------------
@@ -1356,7 +1403,7 @@
 			"codigo_carrera": "INF",
 			"nombre": "Ingeniería Civil Informática",
 			"duracion_semestres": 10,
-			"creditos_totales": 990,
+			"creditos_totales": 1680,
 			"malla": [
 				{ "semestre": 1,
 				  "cursos": ["MAT103", "MAT115", "CIC100", "INF100", "CIC101"] }
@@ -1367,9 +1414,11 @@
 	
 	\subsubsection{Colección propuesta: Funcionarios (funcionarios)}
 	
+	\begingroup\sloppy
 	Personal administrativo. Por ahora es solo un esquema propuesto, con plantilla en
 	\texttt{Plantillas/Funcionario.js}: \texttt{rut}, \texttt{datos\_personales},
 	\texttt{datos\_laborales} (cargo, facultad, unidad, año de contratación, tipo de contrato,
 	jornada y sueldo) y \texttt{horario}.
+	\par\endgroup
 	
 \end{document}
