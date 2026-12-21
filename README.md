@@ -25,12 +25,36 @@ de las notas (ponderado por créditos).
 ```
 Base Datos/       Datos de ejemplo en scripts de mongosh (respaldo de lo que hay en MongoDB)
   University.js     Consultas basicas
-  Consultas.js      8 agregaciones ($group, $lookup, $unwind, $facet)
+  Consultas.js      10 agregaciones ($group, $lookup, $unwind, $facet)
+Consultas/        Ejercicios por niveles, de find() basico a ingenieria de datos (ver Consultas/README.md)
 Catalogos/        CSV con los valores permitidos y los pools de nombres tematicos
 Plantillas/       Plantillas de un documento para agregar datos a mano
 Documentacion/    Universidad.xlsx (fuente de verdad de cursos), Universidad.tex, ESTANDARES.md
 script/           Herramientas en Python (pymongo, openpyxl)
+DashBoard/        Dashboard de estadisticas en Grafana (ver seccion siguiente)
 ```
+
+## Dashboard
+
+`DashBoard/` contiene un Grafana OSS standalone (sin Docker) conectado a MongoDB con el plugin comunitario
+`haohanyang-mongodb-datasource`. Es de solo lectura y sin login para quien lo visita, pensado para mostrarlo en la red interna.
+
+```powershell
+cd DashBoard
+.\Instalar.ps1     # una sola vez: descarga Grafana y el plugin a DashBoard\.bin (~500 MB)
+.\Iniciar.ps1      # levanta Grafana en http://localhost:3000 (imprime tambien las IPs de red)
+```
+
+Pestañas disponibles:
+
+- **Resumen general:** tarjetas con totales, alumnos y PGA por carrera, estados, becas, ofertas por periodo, cursos con mayor reprobacion y carga docente.
+- **Alumnos:** genero, facultades, distribucion del PGA, fraternidades, deportes mas populares, becas, cambios de carrera y cuotas impagas.
+- **Ficha de alumno:** se elige un alumno y muestra sus datos, financiamiento, actividades, avance de la carrera e historial de cursos con notas.
+- **Ficha de docente:** se elige un docente y muestra sus datos, trayectoria, carga por periodo y resultados de sus cursos.
+
+MongoDB debe estar corriendo en `127.0.0.1:27017` con la base `university` cargada. Los dashboards son JSON en
+`DashBoard/grafana/dashboards/` y Grafana los recarga solo al guardarlos. Detalles, firewall y modo pantalla en
+[`DashBoard/README.md`](DashBoard/README.md).
 
 ## Uso rapido
 

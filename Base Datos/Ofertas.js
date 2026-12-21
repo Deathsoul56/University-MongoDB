@@ -39396,5 +39396,4307 @@ db.ofertas.insertMany([
             }
         ],
         "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT105-2023-1-3
+    {
+        "id_oferta": "MAT105-2023-1-3",
+        "codigo_curso": "MAT105",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT135-2023-1-1
+    {
+        "id_oferta": "MAT135-2023-1-1",
+        "codigo_curso": "MAT135",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS106-2023-1-1
+    {
+        "id_oferta": "FIS106-2023-1-1",
+        "codigo_curso": "FIS106",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF102-2023-1-2
+    {
+        "id_oferta": "INF102-2023-1-2",
+        "codigo_curso": "INF102",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC110-2023-1-3
+    {
+        "id_oferta": "CBC110-2023-1-3",
+        "codigo_curso": "CBC110",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC111-2023-1-2
+    {
+        "id_oferta": "CBC111-2023-1-2",
+        "codigo_curso": "CBC111",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI119-2023-1-3
+    {
+        "id_oferta": "QUI119-2023-1-3",
+        "codigo_curso": "QUI119",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC105-2022-1-2
+    {
+        "id_oferta": "CBC105-2022-1-2",
+        "codigo_curso": "CBC105",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC110-2022-2-1
+    {
+        "id_oferta": "CBC110-2022-2-1",
+        "codigo_curso": "CBC110",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC111-2022-2-3
+    {
+        "id_oferta": "CBC111-2022-2-3",
+        "codigo_curso": "CBC111",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC112-2023-1-1
+    {
+        "id_oferta": "CBC112-2023-1-1",
+        "codigo_curso": "CBC112",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC100-2023-1-2
+    {
+        "id_oferta": "MEC100-2023-1-2",
+        "codigo_curso": "MEC100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC101-2023-1-2
+    {
+        "id_oferta": "MEC101-2023-1-2",
+        "codigo_curso": "MEC101",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC102-2023-1-1
+    {
+        "id_oferta": "MEC102-2023-1-1",
+        "codigo_curso": "MEC102",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC103-2023-1-3
+    {
+        "id_oferta": "MEC103-2023-1-3",
+        "codigo_curso": "MEC103",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC104-2023-1-1
+    {
+        "id_oferta": "MEC104-2023-1-1",
+        "codigo_curso": "MEC104",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI100-2020-1-3
+    {
+        "id_oferta": "ALI100-2020-1-3",
+        "codigo_curso": "ALI100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI101-2020-1-3
+    {
+        "id_oferta": "ALI101-2020-1-3",
+        "codigo_curso": "ALI101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL101-2020-1-2
+    {
+        "id_oferta": "PEL101-2020-1-2",
+        "codigo_curso": "PEL101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI103-2020-1-1
+    {
+        "id_oferta": "ALI103-2020-1-1",
+        "codigo_curso": "ALI103",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI107-2020-1-3
+    {
+        "id_oferta": "ALI107-2020-1-3",
+        "codigo_curso": "ALI107",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI111-2020-1-1
+    {
+        "id_oferta": "ALI111-2020-1-1",
+        "codigo_curso": "ALI111",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI115-2020-1-3
+    {
+        "id_oferta": "ALI115-2020-1-3",
+        "codigo_curso": "ALI115",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL100-2020-2-1
+    {
+        "id_oferta": "PEL100-2020-2-1",
+        "codigo_curso": "PEL100",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL105-2020-2-1
+    {
+        "id_oferta": "PEL105-2020-2-1",
+        "codigo_curso": "PEL105",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL102-2020-2-3
+    {
+        "id_oferta": "PEL102-2020-2-3",
+        "codigo_curso": "PEL102",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI104-2020-2-3
+    {
+        "id_oferta": "ALI104-2020-2-3",
+        "codigo_curso": "ALI104",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI108-2020-2-2
+    {
+        "id_oferta": "ALI108-2020-2-2",
+        "codigo_curso": "ALI108",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI112-2020-2-3
+    {
+        "id_oferta": "ALI112-2020-2-3",
+        "codigo_curso": "ALI112",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI116-2020-2-3
+    {
+        "id_oferta": "ALI116-2020-2-3",
+        "codigo_curso": "ALI116",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL106-2021-1-3
+    {
+        "id_oferta": "PEL106-2021-1-3",
+        "codigo_curso": "PEL106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL107-2021-1-1
+    {
+        "id_oferta": "PEL107-2021-1-1",
+        "codigo_curso": "PEL107",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL112-2021-1-2
+    {
+        "id_oferta": "PEL112-2021-1-2",
+        "codigo_curso": "PEL112",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI105-2021-1-3
+    {
+        "id_oferta": "ALI105-2021-1-3",
+        "codigo_curso": "ALI105",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI109-2021-1-1
+    {
+        "id_oferta": "ALI109-2021-1-1",
+        "codigo_curso": "ALI109",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI113-2021-1-2
+    {
+        "id_oferta": "ALI113-2021-1-2",
+        "codigo_curso": "ALI113",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI117-2021-1-2
+    {
+        "id_oferta": "ALI117-2021-1-2",
+        "codigo_curso": "ALI117",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC105-2020-1-3
+    {
+        "id_oferta": "CBC105-2020-1-3",
+        "codigo_curso": "CBC105",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC110-2020-2-1
+    {
+        "id_oferta": "CBC110-2020-2-1",
+        "codigo_curso": "CBC110",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC111-2020-2-3
+    {
+        "id_oferta": "CBC111-2020-2-3",
+        "codigo_curso": "CBC111",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC102-2021-1-2
+    {
+        "id_oferta": "MEC102-2021-1-2",
+        "codigo_curso": "MEC102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC103-2021-1-3
+    {
+        "id_oferta": "MEC103-2021-1-3",
+        "codigo_curso": "MEC103",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC104-2021-1-2
+    {
+        "id_oferta": "MEC104-2021-1-2",
+        "codigo_curso": "MEC104",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL100-2020-1-2
+    {
+        "id_oferta": "PEL100-2020-1-2",
+        "codigo_curso": "PEL100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL103-2020-1-3
+    {
+        "id_oferta": "PEL103-2020-1-3",
+        "codigo_curso": "PEL103",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL104-2020-1-2
+    {
+        "id_oferta": "PEL104-2020-1-2",
+        "codigo_curso": "PEL104",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL108-2020-2-1
+    {
+        "id_oferta": "PEL108-2020-2-1",
+        "codigo_curso": "PEL108",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL109-2021-1-3
+    {
+        "id_oferta": "PEL109-2021-1-3",
+        "codigo_curso": "PEL109",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL111-2021-1-1
+    {
+        "id_oferta": "PEL111-2021-1-1",
+        "codigo_curso": "PEL111",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL117-2021-1-3
+    {
+        "id_oferta": "PEL117-2021-1-3",
+        "codigo_curso": "PEL117",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL101-2021-1-3
+    {
+        "id_oferta": "PEL101-2021-1-3",
+        "codigo_curso": "PEL101",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL100-2021-1-1
+    {
+        "id_oferta": "PEL100-2021-1-1",
+        "codigo_curso": "PEL100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL103-2021-1-3
+    {
+        "id_oferta": "PEL103-2021-1-3",
+        "codigo_curso": "PEL103",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL104-2021-1-2
+    {
+        "id_oferta": "PEL104-2021-1-2",
+        "codigo_curso": "PEL104",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL102-2021-2-2
+    {
+        "id_oferta": "PEL102-2021-2-2",
+        "codigo_curso": "PEL102",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED107-2021-2-1
+    {
+        "id_oferta": "PED107-2021-2-1",
+        "codigo_curso": "PED107",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["8178061-7"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL108-2021-2-3
+    {
+        "id_oferta": "PEL108-2021-2-3",
+        "codigo_curso": "PEL108",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL109-2022-1-2
+    {
+        "id_oferta": "PEL109-2022-1-2",
+        "codigo_curso": "PEL109",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL111-2022-1-3
+    {
+        "id_oferta": "PEL111-2022-1-3",
+        "codigo_curso": "PEL111",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED108-2022-1-1
+    {
+        "id_oferta": "PED108-2022-1-1",
+        "codigo_curso": "PED108",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["8178061-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL117-2022-1-1
+    {
+        "id_oferta": "PEL117-2022-1-1",
+        "codigo_curso": "PEL117",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE100-2020-1-2
+    {
+        "id_oferta": "ATE100-2020-1-2",
+        "codigo_curso": "ATE100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE101-2020-1-3
+    {
+        "id_oferta": "ATE101-2020-1-3",
+        "codigo_curso": "ATE101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE108-2020-1-3
+    {
+        "id_oferta": "ATE108-2020-1-3",
+        "codigo_curso": "ATE108",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE113-2020-1-2
+    {
+        "id_oferta": "ATE113-2020-1-2",
+        "codigo_curso": "ATE113",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE121-2020-1-3
+    {
+        "id_oferta": "ATE121-2020-1-3",
+        "codigo_curso": "ATE121",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE139-2020-1-3
+    {
+        "id_oferta": "ATE139-2020-1-3",
+        "codigo_curso": "ATE139",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE102-2020-2-3
+    {
+        "id_oferta": "ATE102-2020-2-3",
+        "codigo_curso": "ATE102",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE109-2020-2-3
+    {
+        "id_oferta": "ATE109-2020-2-3",
+        "codigo_curso": "ATE109",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE114-2020-2-3
+    {
+        "id_oferta": "ATE114-2020-2-3",
+        "codigo_curso": "ATE114",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE122-2020-2-1
+    {
+        "id_oferta": "ATE122-2020-2-1",
+        "codigo_curso": "ATE122",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE140-2020-2-3
+    {
+        "id_oferta": "ATE140-2020-2-3",
+        "codigo_curso": "ATE140",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE143-2020-2-3
+    {
+        "id_oferta": "ATE143-2020-2-3",
+        "codigo_curso": "ATE143",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE144-2020-2-3
+    {
+        "id_oferta": "ATE144-2020-2-3",
+        "codigo_curso": "ATE144",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE103-2021-1-3
+    {
+        "id_oferta": "ATE103-2021-1-3",
+        "codigo_curso": "ATE103",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE110-2021-1-1
+    {
+        "id_oferta": "ATE110-2021-1-1",
+        "codigo_curso": "ATE110",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE115-2021-1-1
+    {
+        "id_oferta": "ATE115-2021-1-1",
+        "codigo_curso": "ATE115",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE123-2021-1-2
+    {
+        "id_oferta": "ATE123-2021-1-2",
+        "codigo_curso": "ATE123",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE141-2021-1-3
+    {
+        "id_oferta": "ATE141-2021-1-3",
+        "codigo_curso": "ATE141",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE145-2021-1-3
+    {
+        "id_oferta": "ATE145-2021-1-3",
+        "codigo_curso": "ATE145",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE150-2021-1-1
+    {
+        "id_oferta": "ATE150-2021-1-1",
+        "codigo_curso": "ATE150",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND112-2021-2-3
+    {
+        "id_oferta": "IND112-2021-2-3",
+        "codigo_curso": "IND112",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["13579246-2"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI122-2022-1-2
+    {
+        "id_oferta": "QUI122-2022-1-2",
+        "codigo_curso": "QUI122",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIL100-2022-1-1
+    {
+        "id_oferta": "FIL100-2022-1-1",
+        "codigo_curso": "FIL100",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": [],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT123-2023-1-2
+    {
+        "id_oferta": "MAT123-2023-1-2",
+        "codigo_curso": "MAT123",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIL100-2023-1-3
+    {
+        "id_oferta": "FIL100-2023-1-3",
+        "codigo_curso": "FIL100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": [],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC101-2021-2-1
+    {
+        "id_oferta": "CBC101-2021-2-1",
+        "codigo_curso": "CBC101",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI119-2022-1-3
+    {
+        "id_oferta": "QUI119-2022-1-3",
+        "codigo_curso": "QUI119",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT101-2022-1-3
+    {
+        "id_oferta": "MAT101-2022-1-3",
+        "codigo_curso": "MAT101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT124-2022-1-1
+    {
+        "id_oferta": "MAT124-2022-1-1",
+        "codigo_curso": "MAT124",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT123-2022-2-2
+    {
+        "id_oferta": "MAT123-2022-2-2",
+        "codigo_curso": "MAT123",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT125-2022-2-3
+    {
+        "id_oferta": "MAT125-2022-2-3",
+        "codigo_curso": "MAT125",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT117-2023-1-1
+    {
+        "id_oferta": "MAT117-2023-1-1",
+        "codigo_curso": "MAT117",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT118-2023-1-3
+    {
+        "id_oferta": "MAT118-2023-1-3",
+        "codigo_curso": "MAT118",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT120-2023-1-2
+    {
+        "id_oferta": "MAT120-2023-1-2",
+        "codigo_curso": "MAT120",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC105-2021-1-3
+    {
+        "id_oferta": "CBC105-2021-1-3",
+        "codigo_curso": "CBC105",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC110-2021-2-2
+    {
+        "id_oferta": "CBC110-2021-2-2",
+        "codigo_curso": "CBC110",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC111-2021-2-1
+    {
+        "id_oferta": "CBC111-2021-2-1",
+        "codigo_curso": "CBC111",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC102-2022-1-1
+    {
+        "id_oferta": "MEC102-2022-1-1",
+        "codigo_curso": "MEC102",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC103-2022-1-1
+    {
+        "id_oferta": "MEC103-2022-1-1",
+        "codigo_curso": "MEC103",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC104-2022-1-2
+    {
+        "id_oferta": "MEC104-2022-1-2",
+        "codigo_curso": "MEC104",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ICV100-2023-1-2
+    {
+        "id_oferta": "ICV100-2023-1-2",
+        "codigo_curso": "ICV100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["18393864-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI122-2023-1-3
+    {
+        "id_oferta": "QUI122-2023-1-3",
+        "codigo_curso": "QUI122",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CIC101-2020-1-1
+    {
+        "id_oferta": "CIC101-2020-1-1",
+        "codigo_curso": "CIC101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["18336231-3"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF100-2020-1-1
+    {
+        "id_oferta": "INF100-2020-1-1",
+        "codigo_curso": "INF100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN100-2020-2-2
+    {
+        "id_oferta": "FEN100-2020-2-2",
+        "codigo_curso": "FEN100",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND100-2020-2-3
+    {
+        "id_oferta": "IND100-2020-2-3",
+        "codigo_curso": "IND100",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN101-2021-1-2
+    {
+        "id_oferta": "FEN101-2021-1-2",
+        "codigo_curso": "FEN101",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN113-2021-1-1
+    {
+        "id_oferta": "FEN113-2021-1-1",
+        "codigo_curso": "FEN113",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN103-2021-1-3
+    {
+        "id_oferta": "FEN103-2021-1-3",
+        "codigo_curso": "FEN103",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN106-2021-1-1
+    {
+        "id_oferta": "FEN106-2021-1-1",
+        "codigo_curso": "FEN106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF105-2021-1-1
+    {
+        "id_oferta": "INF105-2021-1-1",
+        "codigo_curso": "INF105",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF106-2021-1-1
+    {
+        "id_oferta": "INF106-2021-1-1",
+        "codigo_curso": "INF106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM101-2022-2-1
+    {
+        "id_oferta": "PEM101-2022-2-1",
+        "codigo_curso": "PEM101",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM102-2023-1-3
+    {
+        "id_oferta": "PEM102-2023-1-3",
+        "codigo_curso": "PEM102",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED102-2023-1-3
+    {
+        "id_oferta": "PED102-2023-1-3",
+        "codigo_curso": "PED102",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8178061-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM105-2023-1-2
+    {
+        "id_oferta": "PEM105-2023-1-2",
+        "codigo_curso": "PEM105",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM100-2020-1-3
+    {
+        "id_oferta": "PEM100-2020-1-3",
+        "codigo_curso": "PEM100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT101-2020-1-2
+    {
+        "id_oferta": "MAT101-2020-1-2",
+        "codigo_curso": "MAT101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT124-2020-1-1
+    {
+        "id_oferta": "MAT124-2020-1-1",
+        "codigo_curso": "MAT124",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM101-2020-2-1
+    {
+        "id_oferta": "PEM101-2020-2-1",
+        "codigo_curso": "PEM101",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT125-2020-2-2
+    {
+        "id_oferta": "MAT125-2020-2-2",
+        "codigo_curso": "MAT125",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM104-2020-2-2
+    {
+        "id_oferta": "PEM104-2020-2-2",
+        "codigo_curso": "PEM104",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM102-2021-1-1
+    {
+        "id_oferta": "PEM102-2021-1-1",
+        "codigo_curso": "PEM102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT117-2021-1-2
+    {
+        "id_oferta": "MAT117-2021-1-2",
+        "codigo_curso": "MAT117",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM105-2021-1-2
+    {
+        "id_oferta": "PEM105-2021-1-2",
+        "codigo_curso": "PEM105",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CIC103-2022-1-3
+    {
+        "id_oferta": "CIC103-2022-1-3",
+        "codigo_curso": "CIC103",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["18336231-3"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO103-2022-2-2
+    {
+        "id_oferta": "BIO103-2022-2-2",
+        "codigo_curso": "BIO103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17654321-3"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO112-2023-1-3
+    {
+        "id_oferta": "BIO112-2023-1-3",
+        "codigo_curso": "BIO112",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17654321-3"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO105-2023-1-1
+    {
+        "id_oferta": "BIO105-2023-1-1",
+        "codigo_curso": "BIO105",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17654321-3"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO132-2023-1-1
+    {
+        "id_oferta": "BIO132-2023-1-1",
+        "codigo_curso": "BIO132",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["15673890-5"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF100-2021-1-3
+    {
+        "id_oferta": "INF100-2021-1-3",
+        "codigo_curso": "INF100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IEL100-2021-2-2
+    {
+        "id_oferta": "IEL100-2021-2-2",
+        "codigo_curso": "IEL100",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["20968696-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT123-2022-1-2
+    {
+        "id_oferta": "MAT123-2022-1-2",
+        "codigo_curso": "MAT123",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO103-2023-2-2
+    {
+        "id_oferta": "BIO103-2023-2-2",
+        "codigo_curso": "BIO103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["15715770-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM100-2023-1-1
+    {
+        "id_oferta": "PEM100-2023-1-1",
+        "codigo_curso": "PEM100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [3, 4]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM100-2023-1-2
+    {
+        "id_oferta": "PEM100-2023-1-2",
+        "codigo_curso": "PEM100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Jueves",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM103-2023-2-1
+    {
+        "id_oferta": "PEM103-2023-2-1",
+        "codigo_curso": "PEM103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Viernes",
+                "bloque_horario": [3, 4]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM103-2023-2-2
+    {
+        "id_oferta": "PEM103-2023-2-2",
+        "codigo_curso": "PEM103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN100-2023-1-1
+    {
+        "id_oferta": "FEN100-2023-1-1",
+        "codigo_curso": "FEN100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN100-2023-1-2
+    {
+        "id_oferta": "FEN100-2023-1-2",
+        "codigo_curso": "FEN100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Viernes",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN103-2023-2-1
+    {
+        "id_oferta": "FEN103-2023-2-1",
+        "codigo_curso": "FEN103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [5, 6]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN103-2023-2-2
+    {
+        "id_oferta": "FEN103-2023-2-2",
+        "codigo_curso": "FEN103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Jueves",
+                "bloque_horario": [3, 4]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED100-2023-1-1
+    {
+        "id_oferta": "PED100-2023-1-1",
+        "codigo_curso": "PED100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Jueves",
+                "bloque_horario": [5, 6]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED100-2023-1-2
+    {
+        "id_oferta": "PED100-2023-1-2",
+        "codigo_curso": "PED100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Viernes",
+                "bloque_horario": [7, 8]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED103-2023-2-1
+    {
+        "id_oferta": "PED103-2023-2-1",
+        "codigo_curso": "PED103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Martes",
+                "bloque_horario": [5, 6]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED103-2023-2-2
+    {
+        "id_oferta": "PED103-2023-2-2",
+        "codigo_curso": "PED103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [3, 4]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CBC103-2023-2-1
+    {
+        "id_oferta": "CBC103-2023-2-1",
+        "codigo_curso": "CBC103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17858944-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Jueves",
+                "bloque_horario": [5, 6]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS100-2023-1-2
+    {
+        "id_oferta": "FIS100-2023-1-2",
+        "codigo_curso": "FIS100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16740308-5"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Miércoles",
+                "bloque_horario": [3, 4]
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS103-2023-2-2
+    {
+        "id_oferta": "FIS103-2023-2-2",
+        "codigo_curso": "FIS103",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16740308-5"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": [
+            {
+                "dia": "Lunes",
+                "bloque_horario": [7, 8]
+            }
+        ]
     }
 ])

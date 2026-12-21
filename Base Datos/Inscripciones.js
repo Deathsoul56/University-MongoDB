@@ -86757,5 +86757,12808 @@ db.inscripciones.insertMany([
         ],
         "promedio": 3.6,
         "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT103-2022-1-3
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT103-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 3.8,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT115-2022-1-2
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT115-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - QUI100-2022-1-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "QUI100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - CBC100-2022-1-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "CBC100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - FIS100-2022-1-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "FIS100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT104-2022-2-3
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT116-2022-2-2
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - FIS101-2022-2-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "FIS101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.8
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - INF101-2022-2-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "INF101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - QUI101-2022-2-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "QUI101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT105-2023-1-3
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - MAT135-2023-1-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - FIS102-2023-1-2
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "FIS102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - FIS106-2023-1-1
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "FIS106-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - INF102-2023-1-2
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "INF102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - CBC110-2023-1-3
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "CBC110-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17121342-8 - CBC101-2023-1-3
+    {
+        "rut_alumno": "17121342-8",
+        "id_oferta": "CBC101-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT103-2022-1-2
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT103-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT115-2022-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT115-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.8
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - QUI100-2022-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "QUI100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - CBC100-2022-1-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "CBC100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.8
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - FIS100-2022-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "FIS100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT104-2022-2-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT116-2022-2-2
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - QUI101-2022-2-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "QUI101-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - INF101-2022-2-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "INF101-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - CBC101-2022-2-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "CBC101-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT105-2023-1-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - MAT135-2023-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - QUI102-2023-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "QUI102-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - CBC111-2023-1-2
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "CBC111-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - QUI119-2023-1-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "QUI119-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - FIS101-2023-1-1
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "FIS101-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17371721-0 - CBC102-2023-1-3
+    {
+        "rut_alumno": "17371721-0",
+        "id_oferta": "CBC102-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - ENG100-2020-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "ENG100-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.0
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN100-2020-1-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN100-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN104-2020-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN104-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 3.4,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PED106-2020-1-3
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PED106-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN103-2020-1-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN103-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.0
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN116-2020-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN116-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.0
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - ENG101-2020-2-3
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "ENG101-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN101-2020-2-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN101-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN105-2020-2-3
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN105-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PED101-2020-2-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PED101-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PED107-2020-2-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PED107-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN117-2020-2-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN117-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - ENG102-2021-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "ENG102-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN102-2021-1-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN108-2021-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN108-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PED102-2021-1-3
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PED102-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PED108-2021-1-2
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PED108-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17994009-4 - PIN110-2021-1-1
+    {
+        "rut_alumno": "17994009-4",
+        "id_oferta": "PIN110-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC100-2022-1-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC101-2022-1-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC102-2022-1-2
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC102-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC103-2022-1-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC103-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC104-2022-1-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC104-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.7
+            }
+        ],
+        "promedio": 3.4,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC105-2022-1-2
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC105-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC106-2022-2-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC106-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC107-2022-2-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC107-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 6.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC108-2022-2-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC108-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC109-2022-2-2
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC109-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC110-2022-2-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC110-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC111-2022-2-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC111-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - CBC112-2023-1-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "CBC112-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - MEC100-2023-1-2
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "MEC100-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - MEC101-2023-1-2
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "MEC101-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - MEC102-2023-1-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "MEC102-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - MEC103-2023-1-3
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "MEC103-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17993146-K - MEC104-2023-1-1
+    {
+        "rut_alumno": "17993146-K",
+        "id_oferta": "MEC104-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI100-2020-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI101-2020-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI101-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL101-2020-1-2
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL101-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.1
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI103-2020-1-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI103-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI107-2020-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI107-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI111-2020-1-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI111-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.5
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI115-2020-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI115-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.4
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL100-2020-2-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL100-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL105-2020-2-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL105-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.5
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL102-2020-2-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL102-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI104-2020-2-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI104-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.3
+            }
+        ],
+        "promedio": 3.4,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI108-2020-2-2
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI108-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI112-2020-2-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI112-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.9
+            }
+        ],
+        "promedio": 3.6,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI116-2020-2-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI116-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL106-2021-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL107-2021-1-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL107-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - PEL112-2021-1-2
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "PEL112-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI105-2021-1-3
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI105-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI109-2021-1-1
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI109-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI113-2021-1-2
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI113-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 10954319-5 - ALI117-2021-1-2
+    {
+        "rut_alumno": "10954319-5",
+        "id_oferta": "ALI117-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT103-2021-1-2
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT115-2021-1-2
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT115-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - AST100-2021-1-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "AST100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.2
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - CBC100-2021-1-2
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "CBC100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - FIS100-2021-1-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "FIS100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT104-2021-2-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT104-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT116-2021-2-2
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT116-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - AST101-2021-2-3
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "AST101-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.8
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - INF101-2021-2-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "INF101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - QUI101-2021-2-2
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "QUI101-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT105-2022-1-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - MAT135-2022-1-3
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "MAT135-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - AST102-2022-1-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "AST102-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - INF102-2022-1-3
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "INF102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - FIS101-2022-1-3
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "FIS101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 13926285-9 - CBC101-2022-1-1
+    {
+        "rut_alumno": "13926285-9",
+        "id_oferta": "CBC101-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC100-2020-1-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC100-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC101-2020-1-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC101-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC102-2020-1-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC102-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC103-2020-1-2
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC103-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC104-2020-1-2
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC104-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.9
+            }
+        ],
+        "promedio": 3.5,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC105-2020-1-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC105-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.4
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC106-2020-2-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC106-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC107-2020-2-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC107-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC108-2020-2-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC108-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.9
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC109-2020-2-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC109-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.8
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC110-2020-2-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC110-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC111-2020-2-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC111-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.0
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - CBC112-2021-1-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "CBC112-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - MEC100-2021-1-2
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "MEC100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - MEC101-2021-1-1
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "MEC101-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - MEC102-2021-1-2
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "MEC102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - MEC103-2021-1-3
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "MEC103-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15403183-9 - MEC104-2021-1-2
+    {
+        "rut_alumno": "15403183-9",
+        "id_oferta": "MEC104-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL101-2020-1-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL101-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.9
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL100-2020-1-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL100-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL103-2020-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL103-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PED106-2020-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PED106-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - ALI101-2020-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "ALI101-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL104-2020-1-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL104-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL102-2020-2-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL102-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL105-2020-2-1
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL105-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PED101-2020-2-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PED101-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PED107-2020-2-1
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PED107-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL108-2020-2-1
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL108-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL109-2021-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL109-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL106-2021-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL111-2021-1-1
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL111-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PED102-2021-1-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PED102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PED108-2021-1-2
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PED108-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19771032-2 - PEL117-2021-1-3
+    {
+        "rut_alumno": "19771032-2",
+        "id_oferta": "PEL117-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC100-2020-1-2
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC100-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC101-2020-1-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC101-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC102-2020-1-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC102-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC103-2020-1-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC103-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC104-2020-1-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC104-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC105-2020-1-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC105-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.1
+            }
+        ],
+        "promedio": 3.1,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC106-2020-2-2
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC106-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC107-2020-2-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC107-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC108-2020-2-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC108-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC109-2020-2-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC109-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC110-2020-2-1
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC110-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.8
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC111-2020-2-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC111-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - CBC112-2021-1-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "CBC112-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - MEC100-2021-1-2
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "MEC100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - MEC101-2021-1-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "MEC101-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - MEC102-2021-1-2
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "MEC102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - MEC103-2021-1-3
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "MEC103-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 18442346-4 - MEC104-2021-1-2
+    {
+        "rut_alumno": "18442346-4",
+        "id_oferta": "MEC104-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL101-2021-1-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL101-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.4
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL100-2021-1-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL103-2021-1-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL103-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PED106-2021-1-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PED106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.8
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - ALI101-2021-1-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "ALI101-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL104-2021-1-2
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL104-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL102-2021-2-2
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL102-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL105-2021-2-2
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL105-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PED101-2021-2-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PED101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PED107-2021-2-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PED107-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL108-2021-2-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL108-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL109-2022-1-2
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL109-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL106-2022-1-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL106-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL111-2022-1-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL111-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PED102-2022-1-3
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PED102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PED108-2022-1-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PED108-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16783396-9 - PEL117-2022-1-1
+    {
+        "rut_alumno": "16783396-9",
+        "id_oferta": "PEL117-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI100-2021-1-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.2
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI101-2021-1-1
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI101-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL101-2021-1-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL101-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI103-2021-1-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.1
+            }
+        ],
+        "promedio": 3.8,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI107-2021-1-1
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI107-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI111-2021-1-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI111-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI115-2021-1-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI115-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.3
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL100-2021-2-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL100-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 3.9,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL105-2021-2-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL105-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL102-2021-2-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL102-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI104-2021-2-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI104-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.7
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI108-2021-2-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI108-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI112-2021-2-1
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI112-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI116-2021-2-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI116-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL106-2022-1-1
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL106-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL107-2022-1-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL107-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - PEL112-2022-1-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "PEL112-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI105-2022-1-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI105-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI109-2022-1-2
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI109-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI113-2022-1-1
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI113-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26139134-1 - ALI117-2022-1-3
+    {
+        "rut_alumno": "26139134-1",
+        "id_oferta": "ALI117-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE100-2020-1-2
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE100-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE101-2020-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE101-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE108-2020-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE108-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE113-2020-1-2
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE113-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.7
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE121-2020-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE121-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE139-2020-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE139-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - AMU100-2020-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "AMU100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE102-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE102-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE109-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE109-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.0
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE114-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE114-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.5
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE122-2020-2-1
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE122-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 3.8,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE140-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE140-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE143-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE143-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE144-2020-2-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE144-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.0
+            }
+        ],
+        "promedio": 3.9,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE103-2021-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE103-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE110-2021-1-1
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE110-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE115-2021-1-1
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE115-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE123-2021-1-2
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE123-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE141-2021-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE141-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE145-2021-1-3
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE145-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 12502028-3 - ATE150-2021-1-1
+    {
+        "rut_alumno": "12502028-3",
+        "id_oferta": "ATE150-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT103-2021-1-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT115-2021-1-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT115-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - CIC100-2021-1-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "CIC100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 6.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - CIC101-2021-1-3
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "CIC101-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.2
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - IND100-2021-1-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "IND100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.4
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT104-2021-2-3
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT104-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT116-2021-2-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT116-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 1.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - INF101-2021-2-1
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "INF101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.3
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - QUI101-2021-2-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "QUI101-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - IND112-2021-2-3
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "IND112-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT105-2022-1-1
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - MAT135-2022-1-1
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "MAT135-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - INF102-2022-1-3
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "INF102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - FIS101-2022-1-3
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "FIS101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 3.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - QUI122-2022-1-2
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "QUI122-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 14162122-K - FIL100-2022-1-1
+    {
+        "rut_alumno": "14162122-K",
+        "id_oferta": "FIL100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT103-2022-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT103-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT115-2022-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT115-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - CIC100-2022-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "CIC100-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 1.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - INF100-2022-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "INF100-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.8
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - FIS100-2022-1-1
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "FIS100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT104-2022-2-1
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT104-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT116-2022-2-3
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT116-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - INF101-2022-2-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "INF101-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - IEL100-2022-2-1
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "IEL100-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - QUI101-2022-2-3
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "QUI101-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT105-2023-1-3
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT135-2023-1-1
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - INF102-2023-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "INF102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 3.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - FIS101-2023-1-1
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "FIS101-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - MAT123-2023-1-2
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "MAT123-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15790199-0 - FIL100-2023-1-3
+    {
+        "rut_alumno": "15790199-0",
+        "id_oferta": "FIL100-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT103-2021-1-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.4
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT115-2021-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT115-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - QUI100-2021-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "QUI100-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - CBC100-2021-1-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "CBC100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - FIS100-2021-1-1
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "FIS100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.2
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT104-2021-2-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT104-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.7
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT116-2021-2-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT116-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.2
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - QUI101-2021-2-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "QUI101-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 6.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - INF101-2021-2-1
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "INF101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 3.9,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - CBC101-2021-2-1
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "CBC101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT105-2022-1-1
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - MAT135-2022-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "MAT135-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - QUI102-2022-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "QUI102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - CBC111-2022-1-2
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "CBC111-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - QUI119-2022-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "QUI119-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - FIS101-2022-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "FIS101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19930467-4 - CBC102-2022-1-3
+    {
+        "rut_alumno": "19930467-4",
+        "id_oferta": "CBC102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT103-2022-1-2
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT103-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT115-2022-1-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT115-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT101-2022-1-3
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT124-2022-1-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT124-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - CBC100-2022-1-3
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "CBC100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT104-2022-2-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT104-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT116-2022-2-2
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT123-2022-2-2
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT123-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT125-2022-2-3
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT125-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - INF101-2022-2-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "INF101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 7.0
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT105-2023-1-3
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT117-2023-1-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT117-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT135-2023-1-1
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT118-2023-1-3
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT118-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - MAT120-2023-1-2
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "MAT120-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26651683-5 - INF102-2023-1-2
+    {
+        "rut_alumno": "26651683-5",
+        "id_oferta": "INF102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC100-2021-1-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.9
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC101-2021-1-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC101-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC102-2021-1-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.8
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC103-2021-1-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.5
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC104-2021-1-3
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC104-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC105-2021-1-3
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC105-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.4
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC106-2021-2-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC106-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC107-2021-2-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC107-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 7.0
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC108-2021-2-3
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC108-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.1
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC109-2021-2-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC109-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC110-2021-2-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC110-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC111-2021-2-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC111-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - CBC112-2022-1-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "CBC112-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - MEC100-2022-1-3
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "MEC100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - MEC101-2022-1-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "MEC101-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - MEC102-2022-1-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "MEC102-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - MEC103-2022-1-1
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "MEC103-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 26348038-4 - MEC104-2022-1-2
+    {
+        "rut_alumno": "26348038-4",
+        "id_oferta": "MEC104-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI100-2020-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI101-2020-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI101-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL101-2020-1-2
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL101-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI103-2020-1-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI103-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI107-2020-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI107-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 3.2,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI111-2020-1-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI111-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.2
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI115-2020-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI115-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL100-2020-2-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL100-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL105-2020-2-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL105-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL102-2020-2-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL102-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI104-2020-2-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI104-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI108-2020-2-2
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI108-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI112-2020-2-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI112-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 3.2,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI116-2020-2-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI116-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL106-2021-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL107-2021-1-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL107-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - PEL112-2021-1-2
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "PEL112-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI105-2021-1-3
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI105-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI109-2021-1-1
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI109-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI113-2021-1-2
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI113-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15342906-5 - ALI117-2021-1-2
+    {
+        "rut_alumno": "15342906-5",
+        "id_oferta": "ALI117-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT103-2022-1-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT103-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT115-2022-1-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT115-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.0
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT101-2022-1-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT124-2022-1-1
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT124-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.8
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - CBC100-2022-1-2
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "CBC100-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.4
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT104-2022-2-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT116-2022-2-2
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.8
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT123-2022-2-2
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT123-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 2.3,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT125-2022-2-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT125-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.1
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - INF101-2022-2-1
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "INF101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT105-2023-1-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT117-2023-1-1
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT117-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT135-2023-1-1
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT118-2023-1-3
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT118-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - MAT120-2023-1-2
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "MAT120-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16170521-7 - INF102-2023-1-2
+    {
+        "rut_alumno": "16170521-7",
+        "id_oferta": "INF102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT103-2022-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT103-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.7
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT115-2022-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT115-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - CIC100-2022-1-1
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "CIC100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.8
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - CIC101-2022-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "CIC101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - FIS100-2022-1-1
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "FIS100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT104-2022-2-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT116-2022-2-2
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - INF101-2022-2-1
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "INF101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - QUI101-2022-2-2
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "QUI101-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 3.2,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - FIS101-2022-2-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "FIS101-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.3
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT105-2023-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - MAT135-2023-1-1
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - INF102-2023-1-2
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "INF102-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - ICV100-2023-1-2
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "ICV100-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - QUI122-2023-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "QUI122-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17677545-9 - FIL100-2023-1-3
+    {
+        "rut_alumno": "17677545-9",
+        "id_oferta": "FIL100-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT103-2020-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT103-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.4
+            }
+        ],
+        "promedio": 3.6,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT115-2020-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT115-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.1
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - CIC100-2020-1-3
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "CIC100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - CIC101-2020-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "CIC101-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - INF100-2020-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "INF100-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT104-2020-2-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT104-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.9
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT116-2020-2-3
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT116-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - FEN100-2020-2-2
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "FEN100-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - INF101-2020-2-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "INF101-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - IND100-2020-2-3
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "IND100-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT105-2021-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT105-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - MAT135-2021-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "MAT135-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - FEN101-2021-1-2
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "FEN101-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - FEN113-2021-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "FEN113-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - FEN103-2021-1-3
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "FEN103-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16750260-1 - FEN106-2021-1-1
+    {
+        "rut_alumno": "16750260-1",
+        "id_oferta": "FEN106-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT103-2020-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT103-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT115-2020-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT115-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.1
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - CIC100-2020-1-3
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "CIC100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - INF100-2020-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "INF100-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - CIC101-2020-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "CIC101-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 1.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT104-2020-2-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT104-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT116-2020-2-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT116-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 6.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - INF101-2020-2-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "INF101-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - QUI101-2020-2-2
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "QUI101-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.8
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT105-2021-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT105-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - MAT135-2021-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "MAT135-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - INF102-2021-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "INF102-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - INF105-2021-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "INF105-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - FIS101-2021-1-3
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "FIS101-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 7438536-2 - INF106-2021-1-1
+    {
+        "rut_alumno": "7438536-2",
+        "id_oferta": "INF106-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PEM100-2022-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PEM100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.0
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT103-2022-1-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT103-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.5
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT115-2022-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT115-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT101-2022-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT124-2022-1-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT124-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PED106-2022-1-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PED106-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PEM101-2022-2-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PEM101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.5
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT104-2022-2-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT104-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT116-2022-2-2
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT116-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT125-2022-2-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT125-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.0
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PED101-2022-2-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PED101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PEM104-2022-2-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PEM104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PEM102-2023-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PEM102-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT105-2023-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT105-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT117-2023-1-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT117-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - MAT135-2023-1-1
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "MAT135-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PED102-2023-1-3
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PED102-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 16720449-K - PEM105-2023-1-2
+    {
+        "rut_alumno": "16720449-K",
+        "id_oferta": "PEM105-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PEM100-2020-1-3
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PEM100-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT103-2020-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT103-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.9
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT115-2020-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT115-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT101-2020-1-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT101-2020-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.5
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT124-2020-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT124-2020-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.9
+            }
+        ],
+        "promedio": 3.2,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PED106-2020-1-3
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PED106-2020-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PEM101-2020-2-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PEM101-2020-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.1
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT104-2020-2-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT104-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT116-2020-2-3
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT116-2020-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 6.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT125-2020-2-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT125-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.2
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PED101-2020-2-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PED101-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PEM104-2020-2-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PEM104-2020-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PEM102-2021-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PEM102-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT105-2021-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT105-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT117-2021-1-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT117-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - MAT135-2021-1-1
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "MAT135-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PED102-2021-1-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PED102-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 17850765-6 - PEM105-2021-1-2
+    {
+        "rut_alumno": "17850765-6",
+        "id_oferta": "PEM105-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT103-2021-1-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT103-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.4
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT115-2021-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT115-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - QUI100-2021-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "QUI100-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - CBC100-2021-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "CBC100-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.6
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - FIS100-2021-1-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "FIS100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.7
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT104-2021-2-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT104-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT116-2021-2-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT116-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.8
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - QUI101-2021-2-2
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "QUI101-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - INF101-2021-2-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "INF101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.7
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - CBC101-2021-2-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "CBC101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.5
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT105-2022-1-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - MAT135-2022-1-1
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "MAT135-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - QUI102-2022-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "QUI102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - CBC111-2022-1-2
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "CBC111-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - QUI119-2022-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "QUI119-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - FIS101-2022-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "FIS101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19038115-3 - CBC102-2022-1-3
+    {
+        "rut_alumno": "19038115-3",
+        "id_oferta": "CBC102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC100-2021-1-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.4
+            }
+        ],
+        "promedio": 3.3,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC101-2021-1-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC101-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC102-2021-1-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC102-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC103-2021-1-2
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 3.9,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC104-2021-1-2
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC104-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC105-2021-1-3
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC105-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.2
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC106-2021-2-3
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC106-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.9
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC107-2021-2-2
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC107-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC108-2021-2-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC108-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC109-2021-2-3
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC109-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC110-2021-2-2
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC110-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 2.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.6
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC111-2021-2-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC111-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.6
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CBC112-2022-1-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CBC112-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CIC100-2022-1-3
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CIC100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CIC101-2022-1-1
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CIC101-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - CIC103-2022-1-3
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "CIC103-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15424025-K - AMU100-2022-1-2
+    {
+        "rut_alumno": "15424025-K",
+        "id_oferta": "AMU100-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - MAT103-2022-1-3
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "MAT103-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.3
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - MAT115-2022-1-2
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "MAT115-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.8
+            }
+        ],
+        "promedio": 3.6,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO100-2022-1-3
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.7
+            }
+        ],
+        "promedio": 3.5,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - CBC100-2022-1-2
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "CBC100-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.7
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - QUI100-2022-1-3
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "QUI100-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.0
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - MAT104-2022-2-3
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "MAT104-2022-2-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO101-2022-2-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.3
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.1
+            }
+        ],
+        "promedio": 3.1,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - QUI101-2022-2-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "QUI101-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO103-2022-2-2
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO103-2022-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO104-2022-2-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO104-2022-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO112-2023-1-3
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO112-2023-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO102-2023-1-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO102-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - FIS101-2023-1-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "FIS101-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO105-2023-1-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO105-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - QUI103-2023-1-2
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "QUI103-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - BIO132-2023-1-1
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "BIO132-2023-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21051736-7 - CBC101-2023-1-2
+    {
+        "rut_alumno": "21051736-7",
+        "id_oferta": "CBC101-2023-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PEM100-2021-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PEM100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.3
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT103-2021-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.1
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT115-2021-1-1
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT115-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.5
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT101-2021-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT101-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT124-2021-1-1
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT124-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 1.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.3
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PED106-2021-1-3
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PED106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.5
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PEM101-2021-2-1
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PEM101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.8
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT104-2021-2-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT104-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.1
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT116-2021-2-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT116-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 2.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.8
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT125-2021-2-3
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT125-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PED101-2021-2-1
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PED101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PEM104-2021-2-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PEM104-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.1
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PEM102-2022-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PEM102-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT105-2022-1-1
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT117-2022-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT117-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - MAT135-2022-1-3
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "MAT135-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PED102-2022-1-3
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PED102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 19363734-5 - PEM105-2022-1-2
+    {
+        "rut_alumno": "19363734-5",
+        "id_oferta": "PEM105-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.7,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PEM100-2021-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PEM100-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT103-2021-1-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT103-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.8
+            }
+        ],
+        "promedio": 2.9,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT115-2021-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT115-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.4
+            }
+        ],
+        "promedio": 5.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT101-2021-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT101-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 7.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.7
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT124-2021-1-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT124-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.1
+            }
+        ],
+        "promedio": 5.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PED106-2021-1-3
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PED106-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 2.8
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PEM101-2021-2-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PEM101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.8
+            }
+        ],
+        "promedio": 5.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT104-2021-2-3
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT104-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.6
+            }
+        ],
+        "promedio": 4.9,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT116-2021-2-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT116-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 1.9
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.9
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT125-2021-2-3
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT125-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.0
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PED101-2021-2-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PED101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.8
+            }
+        ],
+        "promedio": 4.7,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PEM104-2021-2-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PEM104-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 1.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 3.2
+            }
+        ],
+        "promedio": 3.7,
+        "estado": "Reprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PEM102-2022-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PEM102-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT105-2022-1-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 4.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT117-2022-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT117-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - MAT135-2022-1-1
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "MAT135-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.4,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PED102-2022-1-3
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PED102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.6
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 15343793-9 - PEM105-2022-1-2
+    {
+        "rut_alumno": "15343793-9",
+        "id_oferta": "PEM105-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT103-2021-1-2
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT103-2021-1-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.5
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.6
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT115-2021-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT115-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.5
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.5
+            }
+        ],
+        "promedio": 5.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - CIC100-2021-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "CIC100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.9
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - INF100-2021-1-3
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "INF100-2021-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.9
+            }
+        ],
+        "promedio": 4.6,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - FIS100-2021-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "FIS100-2021-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.9
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 1.9
+            }
+        ],
+        "promedio": 4.5,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT104-2021-2-3
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT104-2021-2-3",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 4.7
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.2
+            }
+        ],
+        "promedio": 5.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT116-2021-2-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT116-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 3.0
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.0
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.3
+            }
+        ],
+        "promedio": 4.1,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - INF101-2021-2-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "INF101-2021-2-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 2.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 4.1
+            }
+        ],
+        "promedio": 4.2,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - IEL100-2021-2-2
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "IEL100-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 5.2
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 6.4
+            }
+        ],
+        "promedio": 6.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - QUI101-2021-2-2
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "QUI101-2021-2-2",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 2.4
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.2
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": 5.2
+            }
+        ],
+        "promedio": 4.0,
+        "estado": "Aprobado"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT105-2022-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT105-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 6.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT135-2022-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT135-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 3.7
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 4.4
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 4.3,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - INF102-2022-1-3
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "INF102-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 3.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 3.8,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - FIS101-2022-1-3
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "FIS101-2022-1-3",
+        "notas": [
+            {
+                "evaluacion": "Informe",
+                "nota": 6.7
+            },
+            {
+                "evaluacion": "Presentación",
+                "nota": 6.6
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 6.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - MAT123-2022-1-2
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "MAT123-2022-1-2",
+        "notas": [
+            {
+                "evaluacion": "Control 1",
+                "nota": 6.1
+            },
+            {
+                "evaluacion": "Control 2",
+                "nota": 4.8
+            },
+            {
+                "evaluacion": "Tarea",
+                "nota": 5.8
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.6,
+        "estado": "Cursando"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // 21677964-9 - FIL100-2022-1-1
+    {
+        "rut_alumno": "21677964-9",
+        "id_oferta": "FIL100-2022-1-1",
+        "notas": [
+            {
+                "evaluacion": "Certamen 1",
+                "nota": 6.3
+            },
+            {
+                "evaluacion": "Certamen 2",
+                "nota": 5.3
+            },
+            {
+                "evaluacion": "Examen",
+                "nota": null
+            }
+        ],
+        "promedio": 5.8,
+        "estado": "Cursando"
     }
 ])

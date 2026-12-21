@@ -7885,6 +7885,1149 @@ db.students.insertMany([
             "deportes": null,
             "fraternidad": "Los Maestroa"
         }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Sam Wilson
+    {
+        "rut": "17121342-8",
+        "datos_personales": {
+            "nombre": "Sam Wilson",
+            "fecha_nacimiento": ISODate("2004-06-01"),
+            "genero": "Femenino",
+            "direccion": "Nueva York",
+            "correo": "sam_wilson@gmail.com",
+            "telefono": "961611869"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "FIS",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Los Cuánticos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Scott Lang
+    {
+        "rut": "17371721-0",
+        "datos_personales": {
+            "nombre": "Scott Lang",
+            "fecha_nacimiento": ISODate("2004-05-26"),
+            "genero": "Femenino",
+            "direccion": "Nueva York",
+            "correo": "scott_lang@gmail.com",
+            "telefono": "967884297"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "QUI",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": "Beca Vocación Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "karate",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                }
+            ],
+            "fraternidad": "Alta Gamma"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Gary Oak
+    {
+        "rut": "17994009-4",
+        "datos_personales": {
+            "nombre": "Gary Oak",
+            "fecha_nacimiento": ISODate("2002-06-17"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "gary_oak@gmail.com",
+            "telefono": "982175640"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PIN",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 5.0,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "surf",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": "Los Moluscos Brillantes"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Fox McCloud
+    {
+        "rut": "17993146-K",
+        "datos_personales": {
+            "nombre": "Fox McCloud",
+            "fecha_nacimiento": ISODate("2004-06-28"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "fox_mccloud@gmail.com",
+            "telefono": "936546618"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MEC",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "levantamiento de pesas",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                },
+                {
+                    "nombre": "pesca deportiva",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                }
+            ],
+            "fraternidad": "Los Cascarudos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Mario Mario
+    {
+        "rut": "10954319-5",
+        "datos_personales": {
+            "nombre": "Mario Mario",
+            "fecha_nacimiento": ISODate("2002-09-12"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "mario_mario@gmail.com",
+            "telefono": "960540780"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "ALI",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": "Beca Deportiva"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.4,
+            "porcentaje_pago_directo": 0.6,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "tenis",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": "Las Industriosas"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Princesa Daisy
+    {
+        "rut": "13926285-9",
+        "datos_personales": {
+            "nombre": "Princesa Daisy",
+            "fecha_nacimiento": ISODate("2003-05-28"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "princesa_daisy@gmail.com",
+            "telefono": "983387249"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "AST",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca Talento Científico"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Las Circuitos Integrados"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Kirby
+    {
+        "rut": "15403183-9",
+        "datos_personales": {
+            "nombre": "Kirby",
+            "fecha_nacimiento": ISODate("2002-12-26"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "kirby@gmail.com",
+            "telefono": "920125087"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MEC",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca de Alimentación"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "boxeo",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Groot
+    {
+        "rut": "19771032-2",
+        "datos_personales": {
+            "nombre": "Groot",
+            "fecha_nacimiento": ISODate("2002-10-31"),
+            "genero": "Femenino",
+            "direccion": "Nueva York",
+            "correo": "groot@gmail.com",
+            "telefono": "975140325"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEL",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca de Pedagogía"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.8,
+            "porcentaje_pago_directo": 0.2,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "surf",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                },
+                {
+                    "nombre": "buceo",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": "Rocosos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Clint Barton
+    {
+        "rut": "18442346-4",
+        "datos_personales": {
+            "nombre": "Clint Barton",
+            "fecha_nacimiento": ISODate("2002-02-22"),
+            "genero": "Masculino",
+            "direccion": "Nueva York",
+            "correo": "clint_barton@gmail.com",
+            "telefono": "933542392"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MEC",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.7,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca Vocación Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Gale Hawthorne
+    {
+        "rut": "16783396-9",
+        "datos_personales": {
+            "nombre": "Gale Hawthorne",
+            "fecha_nacimiento": ISODate("2003-05-03"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "gale_hawthorne@gmail.com",
+            "telefono": "978304000"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEL",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca de Alimentación"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.3,
+            "porcentaje_pago_directo": 0.7,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Rocosos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Videl
+    {
+        "rut": "26139134-1",
+        "datos_personales": {
+            "nombre": "Videl",
+            "fecha_nacimiento": ISODate("2003-03-10"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "videl@gmail.com",
+            "telefono": "938499097"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "ALI",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.5,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": "Beca Vocación de Profesor"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.4,
+            "porcentaje_pago_directo": 0.6,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "boxeo",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": "Las Industriosas"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Moe Szyslak
+    {
+        "rut": "12502028-3",
+        "datos_personales": {
+            "nombre": "Moe Szyslak",
+            "fecha_nacimiento": ISODate("2002-12-26"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "moe_szyslak@gmail.com",
+            "telefono": "992121864"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "ATE",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "karate",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Tony Tony Chopper
+    {
+        "rut": "14162122-K",
+        "datos_personales": {
+            "nombre": "Tony Tony Chopper",
+            "fecha_nacimiento": ISODate("2003-09-23"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "tony_tony_chopper@gmail.com",
+            "telefono": "970687492"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "IND",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.7,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "carrera de caracoles",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": "Pescadores Unidos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Franky
+    {
+        "rut": "15790199-0",
+        "datos_personales": {
+            "nombre": "Franky",
+            "fecha_nacimiento": ISODate("2004-07-30"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "franky@gmail.com",
+            "telefono": "915241333"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "IEL",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca Artística"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.6,
+            "porcentaje_pago_directo": 0.4,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "e-sports",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                },
+                {
+                    "nombre": "robótica",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                }
+            ],
+            "fraternidad": "Valde de Carnada"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Finnick Odair
+    {
+        "rut": "19930467-4",
+        "datos_personales": {
+            "nombre": "Finnick Odair",
+            "fecha_nacimiento": ISODate("2003-08-28"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "finnick_odair@gmail.com",
+            "telefono": "958312844"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "QUI",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 240,
+            "becas": "Beca de Excelencia Académica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.3,
+            "porcentaje_pago_directo": 0.7,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Piccolo
+    {
+        "rut": "26651683-5",
+        "datos_personales": {
+            "nombre": "Piccolo",
+            "fecha_nacimiento": ISODate("2004-11-13"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "piccolo@gmail.com",
+            "telefono": "958597558"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MAT",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca Deportiva"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.9,
+            "porcentaje_pago_directo": 0.1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Los Músculos Marinos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Ten Shin Han
+    {
+        "rut": "26348038-4",
+        "datos_personales": {
+            "nombre": "Ten Shin Han",
+            "fecha_nacimiento": ISODate("2003-01-19"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "ten_shin_han@gmail.com",
+            "telefono": "988587327"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MEC",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": "Beca Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "carrera de caracoles",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": "Los Maestroa"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Timón
+    {
+        "rut": "15342906-5",
+        "datos_personales": {
+            "nombre": "Timón",
+            "fecha_nacimiento": ISODate("2002-12-15"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "timon@gmail.com",
+            "telefono": "994525378"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "ALI",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "golf",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Pinocho
+    {
+        "rut": "16170521-7",
+        "datos_personales": {
+            "nombre": "Pinocho",
+            "fecha_nacimiento": ISODate("2004-04-10"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "pinocho@gmail.com",
+            "telefono": "965425814"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "MAT",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.4,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 240,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Los Texanos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Rocket Raccoon
+    {
+        "rut": "17677545-9",
+        "datos_personales": {
+            "nombre": "Rocket Raccoon",
+            "fecha_nacimiento": ISODate("2004-05-16"),
+            "genero": "Femenino",
+            "direccion": "Nueva York",
+            "correo": "rocket_raccoon@gmail.com",
+            "telefono": "920820892"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "ICV",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "natación",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                },
+                {
+                    "nombre": "ajedrez",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                }
+            ],
+            "fraternidad": "Pescadores Unidos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Obi-Wan Kenobi
+    {
+        "rut": "16750260-1",
+        "datos_personales": {
+            "nombre": "Obi-Wan Kenobi",
+            "fecha_nacimiento": ISODate("2002-03-08"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "obiwan_kenobi@gmail.com",
+            "telefono": "933462681"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "FEN",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": "Beca de Pedagogía"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.3,
+            "porcentaje_pago_directo": 0.7,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "carrera de larga distancia",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                },
+                {
+                    "nombre": "ajedrez",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": "Rocosos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Roronoa Zoro
+    {
+        "rut": "7438536-2",
+        "datos_personales": {
+            "nombre": "Roronoa Zoro",
+            "fecha_nacimiento": ISODate("2002-07-22"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "roronoa_zoro@gmail.com",
+            "telefono": "970898737"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "INF",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 5.1,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": "Beca Vocación de Profesor"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.3,
+            "porcentaje_pago_directo": 0.7,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "carrera de caracoles",
+                    "periodos": ["2020-1", "2020-2", "2020-3"]
+                }
+            ],
+            "fraternidad": "Pescadores Unidos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Harry Potter
+    {
+        "rut": "16720449-K",
+        "datos_personales": {
+            "nombre": "Harry Potter",
+            "fecha_nacimiento": ISODate("2004-11-19"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "harry_potter@gmail.com",
+            "telefono": "991792770"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEM",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.6,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca Deportiva"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.6,
+            "porcentaje_pago_directo": 0.4,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Los Pinceles"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Hinata Hyuga
+    {
+        "rut": "17850765-6",
+        "datos_personales": {
+            "nombre": "Hinata Hyuga",
+            "fecha_nacimiento": ISODate("2002-08-09"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "hinata_hyuga@gmail.com",
+            "telefono": "957438778"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEM",
+            "anio_ingreso": 2020,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 330,
+            "becas": "Beca Artística"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Serena
+    {
+        "rut": "19038115-3",
+        "datos_personales": {
+            "nombre": "Serena",
+            "fecha_nacimiento": ISODate("2003-03-20"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "serena@gmail.com",
+            "telefono": "972866546"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "QUI",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 270,
+            "becas": "Beca de Excelencia Académica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Leonard McCoy
+    {
+        "rut": "15424025-K",
+        "datos_personales": {
+            "nombre": "Leonard McCoy",
+            "fecha_nacimiento": ISODate("2003-08-06"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "leonard_mccoy@gmail.com",
+            "telefono": "956927333"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "AMU",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.7,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca Vocación Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "e-sports",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                },
+                {
+                    "nombre": "boxeo",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Ralph Wiggum
+    {
+        "rut": "21051736-7",
+        "datos_personales": {
+            "nombre": "Ralph Wiggum",
+            "fecha_nacimiento": ISODate("2004-08-23"),
+            "genero": "Femenino",
+            "direccion": "Fondo de Bikini",
+            "correo": "ralph_wiggum@gmail.com",
+            "telefono": "916186117"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "BIO",
+            "anio_ingreso": 2022,
+            "estado": "Alumno Activo",
+            "pga": 4.3,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 210,
+            "becas": "Beca Científica"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.7,
+            "porcentaje_pago_directo": 0.3,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "ajedrez",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                },
+                {
+                    "nombre": "buceo",
+                    "periodos": ["2022-1", "2022-2", "2022-3"]
+                }
+            ],
+            "fraternidad": null
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Bruce Banner
+    {
+        "rut": "19363734-5",
+        "datos_personales": {
+            "nombre": "Bruce Banner",
+            "fecha_nacimiento": ISODate("2003-01-28"),
+            "genero": "Masculino",
+            "direccion": "Nueva York",
+            "correo": "bruce_banner@gmail.com",
+            "telefono": "983557598"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEM",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.9,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 360,
+            "becas": null
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0,
+            "porcentaje_pago_directo": 1,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "levantamiento de pesas",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": "Los Músculos Marinos"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Ness
+    {
+        "rut": "15343793-9",
+        "datos_personales": {
+            "nombre": "Ness",
+            "fecha_nacimiento": ISODate("2003-02-03"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "ness@gmail.com",
+            "telefono": "996370169"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "PEM",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.7,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca de Pedagogía"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.5,
+            "porcentaje_pago_directo": 0.5,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": null,
+            "fraternidad": "Los Moluscos Brillantes"
+        }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Jean-Luc Picard
+    {
+        "rut": "21677964-9",
+        "datos_personales": {
+            "nombre": "Jean-Luc Picard",
+            "fecha_nacimiento": ISODate("2003-04-11"),
+            "genero": "Masculino",
+            "direccion": "Fondo de Bikini",
+            "correo": "jeanluc_picard@gmail.com",
+            "telefono": "944316739"
+        },
+        "datos_academicos": {
+            "codigo_carrera": "IEL",
+            "anio_ingreso": 2021,
+            "estado": "Alumno Activo",
+            "pga": 4.8,
+            "cambios_carrera": null,
+            "cambios_universidad": null,
+            "asignaturas_convalidadas": null,
+            "creditos_aprobados": 300,
+            "becas": "Beca Talento Regional"
+        },
+        "financiamiento": {
+            "porcentaje_beca": 0.6,
+            "porcentaje_pago_directo": 0.4,
+            "cuotas_impagas": 0
+        },
+        "datos_extracurriculares": {
+            "deportes": [
+                {
+                    "nombre": "pesca deportiva",
+                    "periodos": ["2021-1", "2021-2", "2021-3"]
+                }
+            ],
+            "fraternidad": "Alta Gamma"
+        }
     }
 ]);
 

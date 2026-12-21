@@ -1136,6 +1136,421 @@ db.docentes.insertMany([
             "areas_de_especializacion": ["Química"],
             "categoria": "Profesor Asociado"
         }
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Bernhard Riemann
+    {
+        "rut": "15353897-2",
+        "datos_personales": {
+            "nombre": "Bernhard Riemann",
+            "fecha_nacimiento": ISODate("1985-08-05"),
+            "correo": "bernhard_riemann@universidad.cl",
+            "telefono": "969017042",
+            "direccion": "Departamento de Matemáticas"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2010,
+            "departamento": "MAT",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Matemáticas",
+            "areas_de_especializacion": ["Matemáticas"],
+            "categoria": "Profesor Asociado"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a las Matemáticas",
+                "anio": 2022,
+                "revista": "Revista de Matemáticas",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dr. Moreau
+    {
+        "rut": "15715770-1",
+        "datos_personales": {
+            "nombre": "Dr. Moreau",
+            "fecha_nacimiento": ISODate("1974-01-12"),
+            "correo": "dr_moreau@universidad.cl",
+            "telefono": "936142855",
+            "direccion": "Departamento de Biología"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2018,
+            "departamento": "BIO",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Biología",
+            "areas_de_especializacion": ["Biología"],
+            "categoria": "Profesor Asistente"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Biología",
+                "anio": 2022,
+                "revista": "Revista de Biología",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Paul Halmos
+    {
+        "rut": "15465035-0",
+        "datos_personales": {
+            "nombre": "Paul Halmos",
+            "fecha_nacimiento": ISODate("1980-10-26"),
+            "correo": "paul_halmos@universidad.cl",
+            "telefono": "941430054",
+            "direccion": "Departamento de Matemáticas"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2011,
+            "departamento": "PEM",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Matemáticas",
+            "areas_de_especializacion": ["Matemáticas"],
+            "categoria": "Profesor Emérito"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Enseñanza de la Matemáticas",
+                "anio": 2022,
+                "revista": "Revista de Matemáticas",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Milton Friedman
+    {
+        "rut": "17544694-K",
+        "datos_personales": {
+            "nombre": "Milton Friedman",
+            "fecha_nacimiento": ISODate("1965-04-04"),
+            "correo": "milton_friedman@universidad.cl",
+            "telefono": "990870403",
+            "direccion": "Departamento de Economía"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2018,
+            "departamento": "FEN",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Economía",
+            "areas_de_especializacion": ["Economía"],
+            "categoria": "Investigador Senior"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Economía I",
+                "anio": 2022,
+                "revista": "Revista de Economía",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // John Dewey
+    {
+        "rut": "17564295-1",
+        "datos_personales": {
+            "nombre": "John Dewey",
+            "fecha_nacimiento": ISODate("1973-10-14"),
+            "correo": "john_dewey@universidad.cl",
+            "telefono": "992970731",
+            "direccion": "Departamento de Común"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2017,
+            "departamento": "PED",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Común",
+            "areas_de_especializacion": ["Común"],
+            "categoria": "Profesor Adjunto"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Gestión Escolar",
+                "anio": 2022,
+                "revista": "Revista de Común",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Aristóteles
+    {
+        "rut": "17858944-K",
+        "datos_personales": {
+            "nombre": "Aristóteles",
+            "fecha_nacimiento": ISODate("1962-04-10"),
+            "correo": "aristoteles@universidad.cl",
+            "telefono": "936344309",
+            "direccion": "Departamento de Común"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2012,
+            "departamento": "CBC",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo parcial",
+            "grado_academico": "Doctor en Común",
+            "areas_de_especializacion": ["Común"],
+            "categoria": "Profesor Adjunto"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a las Ciencias",
+                "anio": 2022,
+                "revista": "Revista de Común",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Jonas Salk
+    {
+        "rut": "16387699-K",
+        "datos_personales": {
+            "nombre": "Jonas Salk",
+            "fecha_nacimiento": ISODate("1970-03-19"),
+            "correo": "jonas_salk@universidad.cl",
+            "telefono": "920417682",
+            "direccion": "Departamento de Biología"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2016,
+            "departamento": "BIO",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Biología",
+            "areas_de_especializacion": ["Biología"],
+            "categoria": "Profesor Titular"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Biología",
+                "anio": 2022,
+                "revista": "Revista de Biología",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Charles Darwin
+    {
+        "rut": "17587735-5",
+        "datos_personales": {
+            "nombre": "Charles Darwin",
+            "fecha_nacimiento": ISODate("1968-04-28"),
+            "correo": "charles_darwin@universidad.cl",
+            "telefono": "912907421",
+            "direccion": "Departamento de Biología"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2020,
+            "departamento": "BIO",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Medio tiempo",
+            "grado_academico": "Doctor en Biología",
+            "areas_de_especializacion": ["Biología"],
+            "categoria": "Profesor Titular"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Biología",
+                "anio": 2022,
+                "revista": "Revista de Biología",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dr. Peter Venkman
+    {
+        "rut": "17473475-5",
+        "datos_personales": {
+            "nombre": "Dr. Peter Venkman",
+            "fecha_nacimiento": ISODate("1960-08-19"),
+            "correo": "dr_peter_venkman@universidad.cl",
+            "telefono": "961127890",
+            "direccion": "Departamento de Filosofía"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2015,
+            "departamento": "FIL",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo parcial",
+            "grado_academico": "Doctor en Filosofía",
+            "areas_de_especializacion": ["Filosofía"],
+            "categoria": "Profesor Investigador"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Ética",
+                "anio": 2022,
+                "revista": "Revista de Filosofía",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Dr. Emmett Brown
+    {
+        "rut": "16740308-5",
+        "datos_personales": {
+            "nombre": "Dr. Emmett Brown",
+            "fecha_nacimiento": ISODate("1965-01-03"),
+            "correo": "dr_emmett_brown@universidad.cl",
+            "telefono": "922308929",
+            "direccion": "Departamento de Física"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2017,
+            "departamento": "FIS",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Física",
+            "areas_de_especializacion": ["Física"],
+            "categoria": "Profesor Adjunto"
+        },
+        "publicaciones": [
+            {
+                "titulo": "Avances en la enseñanza de Introducción a la Física",
+                "anio": 2022,
+                "revista": "Revista de Física",
+                "tipo_publicacion": "Artículo de revista"
+            }
+        ]
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Edwin Hubble
+    {
+        "rut": "16954805-6",
+        "datos_personales": {
+            "nombre": "Edwin Hubble",
+            "fecha_nacimiento": ISODate("1971-03-12"),
+            "correo": "edwin_hubble@universidad.cl",
+            "telefono": "959874576",
+            "direccion": "Departamento de Astronomía"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2021,
+            "departamento": "AST",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Astronomía",
+            "areas_de_especializacion": ["Astronomía"],
+            "categoria": "Profesor Emérito"
+        },
+        "publicaciones": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Julio Cortázar
+    {
+        "rut": "17411599-0",
+        "datos_personales": {
+            "nombre": "Julio Cortázar",
+            "fecha_nacimiento": ISODate("1953-07-23"),
+            "correo": "julio_cortazar@universidad.cl",
+            "telefono": "961260465",
+            "direccion": "Departamento de Artes Literarias"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2014,
+            "departamento": "ALI",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Artes Literarias",
+            "areas_de_especializacion": ["Artes Literarias"],
+            "categoria": "Profesor Titular"
+        },
+        "publicaciones": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Werner Heisenberg
+    {
+        "rut": "16393141-9",
+        "datos_personales": {
+            "nombre": "Werner Heisenberg",
+            "fecha_nacimiento": ISODate("1968-01-05"),
+            "correo": "werner_heisenberg@universidad.cl",
+            "telefono": "975061304",
+            "direccion": "Departamento de Física"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2021,
+            "departamento": "FIS",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Física",
+            "areas_de_especializacion": ["Física"],
+            "categoria": "Profesor Emérito"
+        },
+        "publicaciones": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Robert Oppenheimer
+    {
+        "rut": "15966356-6",
+        "datos_personales": {
+            "nombre": "Robert Oppenheimer",
+            "fecha_nacimiento": ISODate("1979-02-06"),
+            "correo": "robert_oppenheimer@universidad.cl",
+            "telefono": "919352031",
+            "direccion": "Departamento de Física"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2013,
+            "departamento": "FIS",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Física",
+            "areas_de_especializacion": ["Física"],
+            "categoria": "Investigador Senior"
+        },
+        "publicaciones": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Vera Rubin
+    {
+        "rut": "16618863-6",
+        "datos_personales": {
+            "nombre": "Vera Rubin",
+            "fecha_nacimiento": ISODate("1956-11-01"),
+            "correo": "vera_rubin@universidad.cl",
+            "telefono": "984788566",
+            "direccion": "Departamento de Astronomía"
+        },
+        "datos_academicos": {
+            "anio_contratacion": 2022,
+            "departamento": "AST",
+            "cargo": ["Académico", "Investigador"],
+            "dedicacion": "Tiempo completo",
+            "grado_academico": "Doctor en Astronomía",
+            "areas_de_especializacion": ["Astronomía"],
+            "categoria": "Profesor Asistente"
+        },
+        "publicaciones": []
     }
 ])
 

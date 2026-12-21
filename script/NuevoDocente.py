@@ -55,6 +55,30 @@ class Generador:
         self.nombres_libres = [n for n in nombres if n["nombre"] not in self.nombres_usados]
         self.rnd.shuffle(self.nombres_libres)
 
+    def perfil(self, nombre, prefijo, rut, nombre_departamento):
+        """Documento del docente (perfil), sin cursos embebidos."""
+        return {
+            "rut": rut,
+            "datos_personales": {
+                "nombre": nombre,
+                "fecha_nacimiento": C.ISODate(f"{self.rnd.randint(1950, 1985)}-"
+                                              f"{self.rnd.randint(1, 12):02d}-{self.rnd.randint(1, 28):02d}"),
+                "correo": f"{slug(nombre)}@universidad.cl",
+                "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
+                "direccion": f"Departamento de {nombre_departamento}",
+            },
+            "datos_academicos": {
+                "anio_contratacion": self.rnd.randint(2010, 2023),
+                "departamento": prefijo,
+                "cargo": ["Académico", "Investigador"],
+                "dedicacion": self.rnd.choice(self.dedicaciones),
+                "grado_academico": f"Doctor en {nombre_departamento}",
+                "areas_de_especializacion": [nombre_departamento],
+                "categoria": self.rnd.choice(self.categorias),
+            },
+            "publicaciones": [],
+        }
+
     def generar(self):
         a = self.args
         if not self.ruts_libres:
@@ -64,6 +88,13 @@ class Generador:
 
         persona = self.nombres_libres.pop(0)
         nombre, prefijo = persona["nombre"], persona["prefijo"]
+        if self.args.desvinculados:
+            # Docente sin carga: mismo perfil, pero sin cursos ni ofertas.
+            departamento = prefijo
+            nombre_departamento = self.departamentos.get(departamento, departamento)
+            rut = self.ruts_libres.pop(0)
+            self.ofertas_por_docente[rut] = []
+            return self.perfil(nombre, prefijo, rut, nombre_departamento)
         del_area = [c for c in self.cursos if c["codigo_curso"].startswith(prefijo)]
         if not del_area:
             sys.exit(f"No hay cursos con prefijo {prefijo} en Cursos.js.")
@@ -104,35 +135,23 @@ class Generador:
             "tipo_publicacion": "Artículo de revista",
         } for curso in elegidos[:1]]
 
-        docente = {
-            "rut": rut,
-            "datos_personales": {
-                "nombre": nombre,
-                "fecha_nacimiento": C.ISODate(f"{self.rnd.randint(1950, 1985)}-"
-                                              f"{self.rnd.randint(1, 12):02d}-{self.rnd.randint(1, 28):02d}"),
-                "correo": f"{slug(nombre)}@universidad.cl",
-                "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
-                "direccion": f"Departamento de {nombre_departamento}",
-            },
-            "datos_academicos": {
-                "anio_contratacion": self.rnd.randint(2010, 2023),
-                "departamento": departamento,
-                "cargo": ["Académico", "Investigador"],
-                "dedicacion": self.rnd.choice(self.dedicaciones),
-                "grado_academico": f"Doctor en {nombre_departamento}",
-                "areas_de_especializacion": [nombre_departamento],
-                "categoria": self.rnd.choice(self.categorias),
-            },
-            "publicaciones": publicaciones,
-        }
+        docente = self.perfil(nombre, prefijo, rut, nombre_departamento)
+        docente["publicaciones"] = publicaciones
         # Los cursos del docente se materializan como ofertas, una por sección.
+        # Si la oferta ya existe (mismo id_oferta), se agrega el docente a ella en vez de duplicarla.
+        existentes = {o["id_oferta"]: o for o in self.ofertas_existentes}
         ofertas = []
         for c in cursos:
             for seccion in c["secciones"]:
+                oid = f"{c['codigo_curso']}-{c['anio']}-{c['semestre']}-{seccion}"
                 hs = [{"dia": h["dia"], "bloque_horario": h["bloque_horario"]} for h in horarios
                       if h["codigo_curso"] == c["codigo_curso"] and h["seccion"] == seccion]
+                if oid in existentes:
+                    if rut not in existentes[oid]["rut_docentes"]:
+                        existentes[oid]["rut_docentes"].append(rut)
+                    continue
                 ofertas.append({
-                    "id_oferta": f"{c['codigo_curso']}-{c['anio']}-{c['semestre']}-{seccion}",
+                    "id_oferta": oid,
                     "codigo_curso": c["codigo_curso"],
                     "anio": c["anio"],
                     "semestre": c["semestre"],
@@ -154,6 +173,8 @@ def main():
     ap.add_argument("--tipo", choices=["cientifico", "ficticio"], help="Filtra el pool de nombres.")
     ap.add_argument("--prefijo", help="Prefijo del área (FIS, MAT, INF, BIO, ...).")
     ap.add_argument("--cursos", type=int, default=2, choices=[1, 2], help="Cursos que dicta. Por defecto: 2.")
+    ap.add_argument("--desvinculados", action="store_true",
+                    help="Genera docentes sin ofertas asignadas (investigadores, sin carga docente).")
     ap.add_argument("--anio", type=int, default=2023, help="Año de los cursos. Por defecto: 2023.")
     ap.add_argument("--seed", type=int, help="Semilla aleatoria.")
     ap.add_argument("--aplicar", action="store_true", help="Escribe los docentes en Docentes.js.")

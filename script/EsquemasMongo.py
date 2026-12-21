@@ -41,7 +41,12 @@ def obj(props, requeridos=None, adicionales=False, con_id=False):
             "properties": props}
 
 
-def personas_academicas(cat):
+def personas_academicas(cat, genero_requerido=True):
+    # En students y funcionarios el género es obligatorio; en docentes es opcional
+    # (sus datos originales no lo tenían).
+    requeridos = ["nombre", "fecha_nacimiento", "direccion", "correo", "telefono"]
+    if genero_requerido:
+        requeridos.append("genero")
     return obj({
         "nombre": {"bsonType": "string"},
         "fecha_nacimiento": {"bsonType": "date"},
@@ -49,7 +54,7 @@ def personas_academicas(cat):
         "direccion": {"bsonType": "string"},
         "correo": {"bsonType": "string"},
         "telefono": {"bsonType": "string", "pattern": TEL},
-    })
+    }, requeridos=requeridos)
 
 
 def esquemas(cat):
@@ -83,7 +88,7 @@ def esquemas(cat):
         }, con_id=True),
         "docentes": obj({
             "rut": {"bsonType": "string", "pattern": RUT},
-            "datos_personales": personas_academicas(cat),
+            "datos_personales": personas_academicas(cat, genero_requerido=False),
             "datos_academicos": obj({
                 "anio_contratacion": {"bsonType": "int"},
                 "departamento": {"bsonType": "string"},
