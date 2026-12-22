@@ -19,15 +19,18 @@ Los niveles 1 al 5 son **solo lectura**. A partir del nivel 6 hay archivos que e
 | 2 | `02_Filtros.js` | Listo (57) | Comparación, lógicos, nulos, anidados, arrays, `$regex`, fechas, `$expr`, paginación |
 | 3 | `03_Agregacion_Basica.js` | Listo (42) | `$match`, `$group`, `$project`, `$addFields`, `$unwind`, `$sortByCount`, operadores de expresión |
 | 4 | `04_Joins.js` | Listo (39) | `$lookup` (simple, con array, con `let` + `pipeline`), joins encadenados, self-join, anti-join, left join, malla curricular, ficha de alumno en una consulta |
-| 5 | `05_Analitica.js` | Pendiente | `$facet`, `$bucket`, `$setWindowFields` (rankings, acumulados), `$graphLookup`, `$unionWith`, reportes |
+| 5 | `05_Analitica.js` | Listo (35) | `$facet`, `$bucket`/`$bucketAuto`, ventanas (`$setWindowFields`: ranking, acumulados, promedios móviles, `$shift`), `$median`/`$percentile`, `$topN`, z-score, pivot, cohortes, `$unionWith`, co-ocurrencia |
 | 6 | `06_Extraccion.js` | Pendiente | Datasets planos para BI, vistas (`createView`), `$out` y `$merge`, exportación |
 | 7 | `07_Calidad_y_Rendimiento.js` | Pendiente | Checks de calidad que devuelven 0 filas si todo está bien, `explain()`, índices |
 | 8 | `08_Cargas_Incrementales.js` | Pendiente | Pipelines idempotentes con `$merge`, snapshots, tablas derivadas |
 | 9 | `09_Migraciones_CICD.js` | Pendiente | Migraciones versionadas con verificación previa/posterior y rollback, checks para pipelines de CI/CD |
 
-Siete de las 10 agregaciones de `Base Datos/Consultas.js` ya se migraron al nivel 4 (cada una lleva la marca `[antes: Consultas.js n.X]`).
-De las 3 restantes, la 4 (fraternidades) y la 8 (funcionarios) quedaron cubiertas por el nivel 3 (`3.10` y `3.37`) y la 7 (`$facet`)
-pasará al nivel 5; después de eso `Consultas.js` se eliminará.
+Las 10 agregaciones de `Base Datos/Consultas.js` ya están cubiertas por los niveles 3 al 5: siete en el nivel 4 (cada una lleva la marca
+`[antes: Consultas.js n.X]`), la 7 (`$facet`) es la `5.1`, y la 4 (fraternidades) y la 8 (funcionarios) quedaron en `3.10` y `3.37`.
+Ese archivo ya se puede eliminar.
+
+`$graphLookup` no se incluyó: el modelo actual no tiene relaciones jerárquicas (prerrequisitos entre cursos, jefaturas) que lo justifiquen.
+Si se agregan, tendría su sección en el nivel 5.
 
 ## Convenciones
 
