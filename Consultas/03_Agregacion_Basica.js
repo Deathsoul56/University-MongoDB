@@ -7,8 +7,8 @@
 //            $sort, $skip, $limit, $project, $addFields, $unwind, $count,
 //            $sortByCount, $sample, y operadores de expresion
 //            ($cond $switch $ifNull $concat $round $size $dateDiff $year)
-// Colecciones: students, docentes, courses, carreras, ofertas, inscripciones,
-//              funcionarios
+// Colecciones: students, teachers, courses, programs, offerings, enrollments,
+//              staff
 //
 // SOLO LECTURA. No modifica ningun dato.
 // Ejecutar: mongosh < "Consultas/03_Agregacion_Basica.js"
@@ -87,7 +87,7 @@ db.students.aggregate([
 ])
 
 // 3.11 - Categorias distintas que hay en cada departamento docente ($addToSet = lista sin repetidos)
-db.docentes.aggregate([
+db.teachers.aggregate([
   { $group: { _id: "$datos_academicos.departamento", docentes: { $sum: 1 }, categorias: { $addToSet: "$datos_academicos.categoria" } } },
   { $sort: { docentes: -1 } }
 ])
@@ -198,7 +198,7 @@ db.students.aggregate([
 ])
 
 // 3.25 - Los 5 docentes con mas cargos ($size cuenta los elementos de un array)
-db.docentes.aggregate([
+db.teachers.aggregate([
   { $project: { _id: 0, nombre: "$datos_personales.nombre", cantidad_cargos: { $size: "$datos_academicos.cargo" } } },
   { $sort: { cantidad_cargos: -1 } },
   { $limit: 5 }
@@ -225,14 +225,14 @@ db.students.aggregate([
 ])
 
 // 3.28 - Cuantos docentes tiene cada cargo
-db.docentes.aggregate([
+db.teachers.aggregate([
   { $unwind: "$datos_academicos.cargo" },
   { $group: { _id: "$datos_academicos.cargo", docentes: { $sum: 1 } } },
   { $sort: { docentes: -1 } }
 ])
 
 // 3.29 - Areas de especializacion mas comunes entre los docentes
-db.docentes.aggregate([
+db.teachers.aggregate([
   { $unwind: "$datos_academicos.areas_de_especializacion" },
   { $group: { _id: "$datos_academicos.areas_de_especializacion", docentes: { $sum: 1 } } },
   { $sort: { docentes: -1 } },
@@ -266,38 +266,38 @@ db.courses.aggregate([
 ])
 
 // 3.33 - Ofertas por periodo (_id compuesto: anio y semestre)
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $group: { _id: { anio: "$anio", semestre: "$semestre" }, ofertas: { $sum: 1 } } },
   { $sort: { "_id.anio": 1, "_id.semestre": 1 } }
 ])
 
 // 3.34 - Ofertas por modalidad
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $group: { _id: "$modalidad", ofertas: { $sum: 1 } } },
   { $sort: { ofertas: -1 } }
 ])
 
 // 3.35 - Inscripciones por estado, con su promedio de notas
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $group: { _id: "$estado", inscripciones: { $sum: 1 }, promedio: { $avg: "$promedio" } } },
   { $project: { inscripciones: 1, promedio: { $round: ["$promedio", 2] } } }
 ])
 
 // 3.36 - Tasa de aprobacion global entre las inscripciones ya cerradas
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
   { $group: { _id: null, cerradas: { $sum: 1 }, aprobadas: { $sum: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } } } },
   { $project: { _id: 0, cerradas: 1, aprobadas: 1, tasa_aprobacion: { $round: [{ $divide: ["$aprobadas", "$cerradas"] }, 3] } } }
 ])
 
 // 3.37 - Funcionarios: dotacion y sueldo promedio por facultad
-db.funcionarios.aggregate([
+db.staff.aggregate([
   { $group: { _id: "$datos_laborales.facultad", funcionarios: { $sum: 1 }, sueldo_promedio: { $avg: "$datos_laborales.sueldo" }, masa_salarial: { $sum: "$datos_laborales.sueldo" } } },
   { $sort: { masa_salarial: -1 } }
 ])
 
 // 3.38 - Cuantos cursos tiene la malla de cada carrera ($reduce recorre el array de semestres)
-db.carreras.aggregate([
+db.programs.aggregate([
   { $project: { _id: 0, codigo_carrera: 1, nombre: 1, cursos_en_malla: { $reduce: { input: "$malla", initialValue: 0, in: { $add: ["$$value", { $size: "$$this.cursos" }] } } } } },
   { $sort: { cursos_en_malla: -1 } }
 ])

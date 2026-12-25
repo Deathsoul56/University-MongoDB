@@ -1,0 +1,640 @@
+﻿codigo_curso;nombre;electivo;pre_requisito;pre_requisito_nombres
+MAT100;Introducción a las Matemáticas;no;;
+MAT101;Aritmética y Combinatoria;no;MAT100;Introducción a las Matemáticas
+MAT102;Teoría de Números;no;MAT101;Aritmética y Combinatoria
+MAT103;Cálculo I;no;;
+MAT104;Cálculo II;no;MAT103;Cálculo I
+MAT105;Cálculo III;no;MAT104;Cálculo II
+MAT106;Calculo IV;no;MAT105;Cálculo III
+MAT107;Calculo Numérico;no;MAT104 MAT116;Cálculo II + Algebra Lineal
+MAT108;Variable Compleja;no;MAT105;Cálculo III
+MAT109;Cálculo de Variaciones;si;MAT105 MAT104 MAT116;Cálculo III + Cálculo II + Algebra Lineal
+MAT110;Análisis Real I;no;MAT104;Cálculo II
+MAT111;Análisis Real II;no;MAT110;Análisis Real I
+MAT112;Análisis Complejo;no;MAT108 MAT110;Variable Compleja + Análisis Real I
+MAT113;Análisis Numérico;no;MAT107;Calculo Numérico
+MAT114;Teoría de la Medida e Integración;no;MAT111;Análisis Real II
+MAT115;Algebra;no;;
+MAT116;Algebra Lineal;no;MAT115;Algebra
+MAT117;Algebra Abstracta;no;MAT116;Algebra Lineal
+MAT118;Estructuras Algebraicas;no;MAT116;Algebra Lineal
+MAT119;Teoría de Grupos;no;MAT117;Algebra Abstracta
+MAT120;Anillos y Módulos;no;;
+MAT121;Cuerpos y Algebras;no;MAT120;Anillos y Módulos
+MAT122;Teoría de Galois;si;MAT121;Cuerpos y Algebras
+MAT123;Matemáticas Discretas;no;MAT101;Aritmética y Combinatoria
+MAT124;Geometría I;no;;
+MAT125;Geometría II;no;MAT124;Geometría I
+MAT126;Topología General;no;MAT104;Cálculo II
+MAT127;Topología Algebraica;no;MAT126 MAT117;Topología General + Algebra Abstracta
+MAT128;Topología Diferencial;si;MAT126 MAT125;Topología General + Geometría II
+MAT129;Espacios Métricos y Normados;no;MAT104;Cálculo II
+MAT130;Análisis Funcional;si;MAT129;Espacios Métricos y Normados
+MAT131;Análisis de Fourier;no;MAT105;Cálculo III
+MAT132;Ecuaciones Diferenciales Ordinarias I;no;MAT104 MAT116;Cálculo II + Algebra Lineal
+MAT133;Ecuaciones Diferenciales Ordinarias II;no;MAT132;Ecuaciones Diferenciales Ordinarias I
+MAT134;Ecuaciones en Derivadas Parciales;si;MAT133;Ecuaciones Diferenciales Ordinarias II
+MAT135;Probabilidad y Estadística;no;MAT104;Cálculo II
+MAT136;Análisis Multivariado;no;MAT135 MAT116;Probabilidad y Estadística + Algebra Lineal
+MAT137;Teoría de Probabilidades;no;MAT135;Probabilidad y Estadística
+MAT138;Regresión;no;MAT135 MAT116;Probabilidad y Estadística + Algebra Lineal
+MAT139;Modelos Lineales;si;MAT138;Regresión
+MAT140;Modelos Lineales Generalizados;si;MAT139;Modelos Lineales
+MAT141;Inferencia Estadística I;no;MAT137;Teoría de Probabilidades
+MAT142;Inferencia Estadística II;no;MAT141;Inferencia Estadística I
+MAT143;Estadística no Paramétrica;si;MAT141;Inferencia Estadística I
+MAT144;Muestreo y Encuestas;si;MAT135;Probabilidad y Estadística
+MAT145;Series de Tiempo;si;MAT138;Regresión
+MAT146;Análisis Bayesiano;si;MAT141;Inferencia Estadística I
+MAT147;Procesos Estocásticos;si;MAT137;Teoría de Probabilidades
+MAT148;Optimización Lineal;no;MAT116;Algebra Lineal
+MAT149;Optimización No Lineal;si;MAT148 MAT105;Optimización Lineal + Cálculo III
+MAT150;Elementos Finitos;si;MAT107 MAT133;Calculo Numérico + Ecuaciones Diferenciales Ordinarias II
+MAT151;Sistemas Dinámicos;si;MAT133;Ecuaciones Diferenciales Ordinarias II
+MAT152;Análisis Espectral;si;MAT130;Análisis Funcional
+FIS100;Introducción a la Física;no;;
+FIS101;Física Mecánica;no;;
+FIS102;Mecánica Solidos Rígidos I;no;FIS101;Física Mecánica
+FIS103;Mecánica Solidos Rígidos II;no;FIS102;Mecánica Solidos Rígidos I
+FIS104;Mecánica Clásica I;no;FIS101 MAT104;Física Mecánica + Cálculo II
+FIS105;Mecánica Clásica II;no;FIS104;Mecánica Clásica I
+FIS106;Electromagnetismo I;no;FIS101 MAT104;Física Mecánica + Cálculo II
+FIS107;Electromagnetismo II;no;FIS106;Electromagnetismo I
+FIS108;Electrodinámica I;no;FIS107;Electromagnetismo II
+FIS109;Electrodinámica II;no;FIS108;Electrodinámica I
+FIS110;Termodinámica;no;FIS101 MAT104;Física Mecánica + Cálculo II
+FIS111;Física-Matemática I;no;MAT105;Cálculo III
+FIS112;Física-Matemática II;no;FIS111;Física-Matemática I
+FIS113;Física-Matemática III;no;FIS112;Física-Matemática II
+FIS114;Óptica;no;FIS107;Electromagnetismo II
+FIS115;Ondas y Vibraciones;no;FIS101 MAT104;Física Mecánica + Cálculo II
+FIS116;Introducción a la Mecánica Cuántica;si;FIS115 MAT116;Ondas y Vibraciones + Algebra Lineal
+FIS117;Mecánica Cuántica I;si;FIS116;Introducción a la Mecánica Cuántica
+FIS118;Mecánica Cuántica II;si;FIS117;Mecánica Cuántica I
+FIS119;Mecánica de Fluidos;no;FIS101 MAT105;Física Mecánica + Cálculo III
+FIS120;Física Estadística;si;FIS110 FIS116;Termodinámica + Introducción a la Mecánica Cuántica
+FIS121;Física del Estado Solido;si;FIS117;Mecánica Cuántica I
+FIS122;Física Contemporánea I;si;FIS116;Introducción a la Mecánica Cuántica
+FIS123;Física Contemporánea II;si;FIS122;Física Contemporánea I
+FIS124;Física Molecular;si;FIS117;Mecánica Cuántica I
+QUI100;Introducción a las Química;no;;
+QUI101;Química General I;no;;
+QUI102;Química General II;no;QUI101;Química General I
+QUI103;Química Orgánica I;no;QUI102;Química General II
+QUI104;Química Orgánica II;no;QUI103;Química Orgánica I
+QUI105;Química Orgánica III;no;QUI104;Química Orgánica II
+QUI106;Química Analítica;no;QUI102;Química General II
+QUI107;Química Inorgánica I;no;QUI102;Química General II
+QUI108;Química Inorgánica II;no;QUI107;Química Inorgánica I
+QUI109;Termodinámica de Procesos;no;QUI102 MAT104;Química General II + Cálculo II
+QUI110;Reactores Químicos;no;QUI109;Termodinámica de Procesos
+QUI111;Bio-Reactores;si;QUI110;Reactores Químicos
+QUI112;Dinámica y Control de Procesos;si;QUI110;Reactores Químicos
+QUI113;Síntesis y Optimización de Procesos;si;QUI112;Dinámica y Control de Procesos
+QUI114;Operaciones de Separación;no;QUI109;Termodinámica de Procesos
+QUI115;Metalurgia;no;QUI109;Termodinámica de Procesos
+QUI116;Electroquímica;si;QUI106;Química Analítica
+QUI117;Físico-Química I;no;QUI102 MAT104;Química General II + Cálculo II
+QUI118;Físico-Química II;no;QUI117;Físico-Química I
+QUI119;Cinética de los Gases;no;MAT104;Cálculo II
+QUI120;Química Ambiental;no;QUI106;Química Analítica
+QUI121;Química de los Materiales;si;QUI107;Química Inorgánica I
+QUI122;Ciencia de los Materiales;si;;
+QUI123;Quimiometria;si;QUI106 MAT135;Química Analítica + Probabilidad y Estadística
+QUI124;Análisis Instrumental (Física);no;FIS106;Electromagnetismo I
+QUI125;Análisis Instrumental (Química);no;QUI106;Química Analítica
+QUI126;Análisis Instrumental (Biología);no;BIO104;Biología Celular
+BIO100;Introducción a la Biología;no;;
+BIO101;Biología General I;no;;
+BIO102;Biología General II;no;BIO101;Biología General I
+BIO103;Ambiente y Vida;no;;
+BIO104;Biología Celular;no;;
+BIO105;Bioinorgánica;no;BIO104 QUI102;Biología Celular + Química General II
+BIO106;Diversidad Vegetal I;no;BIO101;Biología General I
+BIO107;Diversidad Vegetal II;no;BIO106;Diversidad Vegetal I
+BIO108;Diversidad Vegetal III;no;BIO107;Diversidad Vegetal II
+BIO109;Diversidad Animal I;no;BIO101;Biología General I
+BIO110;Diversidad Animal II;no;BIO109;Diversidad Animal I
+BIO111;Diversidad Animal III;no;BIO110;Diversidad Animal II
+BIO112;Bioestadística I;no;MAT135;Probabilidad y Estadística
+BIO113;Bioestadística II;no;BIO112;Bioestadística I
+BIO114;Bioquímica;no;BIO104 QUI103;Biología Celular + Química Orgánica I
+BIO115;Biodiversidad;no;BIO103;Ambiente y Vida
+BIO116;Genética;no;BIO104;Biología Celular
+BIO117;Genoma;si;BIO116;Genética
+BIO118;Evolución;si;BIO116;Genética
+BIO119;Microbiología General;no;BIO104;Biología Celular
+BIO120;Biología Molecular;si;BIO114 BIO116;Bioquímica + Genética
+BIO121;Fundamentos de Geociencias;no;;
+BIO122;Ecología;no;BIO103;Ambiente y Vida
+BIO123;Fisiología Vegetal;no;BIO106;Diversidad Vegetal I
+BIO124;Fisiología Animal;no;BIO109;Diversidad Animal I
+BIO125;Biogeografía;no;BIO122;Ecología
+BIO126;Conservación de Recursos Naturales;no;BIO122;Ecología
+BIO127;Impacto Ambiental;si;BIO122;Ecología
+BIO128;Biología Marina;si;BIO102;Biología General II
+BIO129;Biodiversidad Marina;si;BIO128;Biología Marina
+BIO130;Botánica;no;BIO106;Diversidad Vegetal I
+BIO131;Botánica Marina;si;BIO128;Biología Marina
+BIO132;Zoología;no;BIO101;Biología General I
+BIO133;Zoología Marina;si;BIO128 BIO132;Biología Marina + Zoología
+BIO134;Biología de Recursos;si;BIO122;Ecología
+BIO135;Oceanografía General;si;BIO121;Fundamentos de Geociencias
+BIO136;Oceanografía Biológica;si;BIO135;Oceanografía General
+BIO137;Biología Pesquera;si;BIO134;Biología de Recursos
+BIO138;Ecología Marina;si;BIO122 BIO128;Ecología + Biología Marina
+BIO139;Conservación Marina;si;BIO138;Ecología Marina
+BIO140;Microbiología Marina;si;BIO119 BIO128;Microbiología General + Biología Marina
+BIO141;Genética de Organismos Marinos;si;BIO116 BIO128;Genética + Biología Marina
+BIO142;Acuicultura;si;BIO128;Biología Marina
+BIO143;Biofísica;si;BIO104 FIS101;Biología Celular + Física Mecánica
+BIO144;Inmunología;si;BIO119;Microbiología General
+BIO145;Hematología;si;BIO144;Inmunología
+BIO146;Biometría;si;BIO113;Bioestadística II
+AST100;Introducción a la Astronomía;no;;
+AST101;Astronomía I;no;;
+AST102;Astronomía II;no;AST101;Astronomía I
+AST103;Fronteras de la Astronomía;si;AST102;Astronomía II
+AST104;Astronomía Practica I;no;AST101;Astronomía I
+AST105;Astronomía Practica II;no;AST104;Astronomía Practica I
+AST106;Astrofísica General;no;AST102;Astronomía II
+AST107;Astrofísica Estelar;no;AST106;Astrofísica General
+AST108;Astrofísica Galáctica;no;AST107;Astrofísica Estelar
+AST109;Astrofísica Extragaláctica;no;AST108;Astrofísica Galáctica
+AST110;Astronomía Teórica Computacional;si;AST106;Astrofísica General
+AST111;Radioastronomía;si;AST106;Astrofísica General
+AST112;Cosmología;si;AST109;Astrofísica Extragaláctica
+CBC100;Introducción a las Ciencias;no;;
+CBC101;Laboratorio I;no;;
+CBC102;Laboratorio II;no;CBC101;Laboratorio I
+CBC103;Laboratorio III;no;CBC102;Laboratorio II
+CBC104;Laboratorio IV;no;CBC103;Laboratorio III
+CBC105;Laboratorio V;no;CBC104;Laboratorio IV
+CBC106;Laboratorio VI;no;CBC105;Laboratorio V
+CBC107;Laboratorio VII;no;CBC106;Laboratorio VI
+CBC108;Metodología de la Investigación;no;;
+CBC109;Investigación Científica;no;CBC108;Metodología de la Investigación
+INF100;Introducción a la Programación;no;;
+INF101;Programación;no;INF100;Introducción a la Programación
+INF102;Programación Avanzada;no;INF101;Programación
+INF103;Base de Datos;no;INF101;Programación
+INF104;Estructura de Datos;no;INF102;Programación Avanzada
+INF105;Lógica para Ciencia de la Computación;no;INF101;Programación
+INF106;Arquitectura de Computadores;no;INF101;Programación
+INF107;Estructuras Discretas;no;INF101;Programación
+INF108;Teoría de la Computación;si;INF107;Estructuras Discretas
+INF109;Sistemas Operativos;no;INF106;Arquitectura de Computadores
+INF110;Diseño y Análisis de Algoritmos;no;INF104 INF107;Estructura de Datos + Estructuras Discretas
+INF111;Sistemas de Información;no;INF103;Base de Datos
+INF112;Ingeniería de Software I;no;INF102;Programación Avanzada
+INF113;Ingeniería de Software II;si;INF112;Ingeniería de Software I
+INF114;Inteligencia Artificial;si;INF110;Diseño y Análisis de Algoritmos
+INF115;Redes;no;INF106;Arquitectura de Computadores
+INF116;Redes Avanzadas;si;INF115;Redes
+INF117;Sistemas Distribuidos;si;INF109 INF115;Sistemas Operativos + Redes
+INF118;Gestión de la Información I;no;INF103;Base de Datos
+INF119;Gestión de la Información II;no;INF118;Gestión de la Información I
+INF120;Data Science;si;INF119 MAT135;Gestión de la Información II + Probabilidad y Estadística
+INF121;Data Engineer;si;INF119;Gestión de la Información II
+INF122;Data Mining;si;INF120;Data Science
+INF123;Ciber Seguridad;si;INF115;Redes
+IND100;Tecnologías de la información;no;;
+IND101;Investigación de Operaciones I;no;MAT116;Algebra Lineal
+IND102;Investigación de Operaciones II;no;IND101;Investigación de Operaciones I
+IND103;Gestión de Operaciones I;no;IND100;Tecnologías de la información
+IND104;Gestión de Operaciones II;si;IND103;Gestión de Operaciones I
+IND105;Control de Calidad;no;MAT135;Probabilidad y Estadística
+IND106;Simulación y Optimización;no;IND102;Investigación de Operaciones II
+IND107;Control de Gestión;si;IND104;Gestión de Operaciones II
+IND108;Business Intelligence;si;IND100;Tecnologías de la información
+IND109;Marketing;no;;
+IND110;Propiedad Intelectual;si;;
+IND111;Inteligencia Competitiva;si;IND108;Business Intelligence
+IND112;Teoría Organizacional;no;;
+IND113;Maquinas Eléctricas;no;FIS101;Física Mecánica
+IND114;Emprendimiento;si;CIC101;Introducción a la Innovación
+IND115;Fundamentos de Administración;no;;
+IND116;Consultoría de Empresas;si;IND112;Teoría Organizacional
+IND117;Taller de Aplicación Industrial;no;IND104;Gestión de Operaciones II
+IND118;Optimización;no;IND102;Investigación de Operaciones II
+IND119;Ecommerce & E Business;si;IND109;Marketing
+IND120;Gestión Estratégica;si;IND115;Fundamentos de Administración
+ICV100;Estática;no;FIS101;Física Mecánica
+ICV101;Dinámica;no;ICV100;Estática
+ICV102;Geomática;no;;
+ICV103;Materiales de Construcción;no;;
+ICV104;Resistencia de Materiales;no;ICV100;Estática
+ICV105;Análisis Estructural;no;ICV104;Resistencia de Materiales
+ICV106;Geotecnia;no;ICV111;Mecánica de Suelos
+ICV107;Hidráulica;no;ICV101;Dinámica
+ICV108;Ingeniería del Hormigón;no;ICV103;Materiales de Construcción
+ICV109;Sistemas de Transporte;no;;
+ICV110;Hormigón Armado;no;ICV104 ICV108;Resistencia de Materiales + Ingeniería del Hormigón
+ICV111;Mecánica de Suelos;no;ICV103;Materiales de Construcción
+ICV112;Hidrología;no;ICV107;Hidráulica
+ICV113;Infraestructura de Transporte;no;ICV109;Sistemas de Transporte
+ICV114;Ingeniería Antisísmica;si;ICV105;Análisis Estructural
+ICV115;Fundaciones;si;ICV106;Geotecnia
+ICV116;Ingeniería Ambiental;si;ICV112;Hidrología
+ICV117;Dibujo Industrial;no;;
+ICV118;BIM;si;ICV117;Dibujo Industrial
+IEL100;Electrónica;no;;
+IEL101;Teoría de Circuitos I;no;IEL100;Electrónica
+IEL102;Teoría de Circuitos II;no;IEL101;Teoría de Circuitos I
+IEL103;Electrónica de Potencia;si;IEL102;Teoría de Circuitos II
+IEL104;Semi Conductores;no;IEL100;Electrónica
+IEL105;Circuitos Digitales;no;;
+IEL106;Sistemas Lineales Dinámicos;no;IEL101;Teoría de Circuitos I
+IEL107;Sistemas de Control I;no;IEL106;Sistemas Lineales Dinámicos
+IEL108;Sistemas de Control II;no;IEL107;Sistemas de Control I
+IEL109;Networking I;si;IEL105;Circuitos Digitales
+IEL110;Networking II;no;IEL109;Networking I
+IEL111;Redes de Corriente Alterna;no;IEL102;Teoría de Circuitos II
+IEL112;Taller de Sistemas Electrónicos;no;IEL104 IEL105;Semi Conductores + Circuitos Digitales
+IEL113;Redes de Datos;si;IEL110;Networking II
+PRI100;Balance de Materia y Energía;no;;
+PRI101;Operaciones Unitarias;si;PRI100;Balance de Materia y Energía
+PRI102;Procesos Industriales;si;;
+PRI103;Transferencia de Calor;si;PRI100;Balance de Materia y Energía
+PRI104;Transferencia de Masa;si;PRI103;Transferencia de Calor
+PRI105;Fenómenos de Transporte;si;PRI103;Transferencia de Calor
+MEC100;Procesos de Fabricación;no;;
+MEC101;Procesos de Manufacturas;no;MEC100;Procesos de Fabricación
+MEC102;Materiales para Ingeniería;no;;
+MEC103;Sistemas Modernos de Manufactura;si;MEC101;Procesos de Manufacturas
+MEC104;Electromecánica;no;MEC116;Electrotecnia
+MEC105;Mecánica Computacional;si;MEC115;Análisis de Sistemas Dinámicos
+MEC106;Dinámica de Maquinas;no;MEC110;Elementos de Maquinas
+MEC107;Desarrollo de Productos;si;MEC102;Materiales para Ingeniería
+MEC108;Maquinas Termina;no;FIS110;Termodinámica
+MEC109;Maquinas Hidráulicas;si;FIS119;Mecánica de Fluidos
+MEC110;Elementos de Maquinas;no;MEC102;Materiales para Ingeniería
+MEC111;Modelamiento para Mantenimiento;si;MEC106;Dinámica de Maquinas
+MEC112;Diseño de Equipos de Procesos;si;MEC110;Elementos de Maquinas
+MEC113;Automatización Industrial;si;MEC104;Electromecánica
+MEC114;Sistemas Mecánicos;si;MEC110;Elementos de Maquinas
+MEC115;Análisis de Sistemas Dinámicos;no;MAT133;Ecuaciones Diferenciales Ordinarias II
+MEC116;Electrotecnia;no;FIS106;Electromagnetismo I
+CIC100;Introducción a la Ingeniería;no;;
+CIC101;Introducción a la Innovación;no;;
+CIC102;Práctica Profesional;no;;
+CIC103;Recursos Humanos;no;;
+CIC104;Seminario de Titulación;no;;
+CIC105;Proyecto de Título;no;CIC104;Seminario de Titulación
+CIC106;Examen de Título;no;CIC104;Seminario de Titulación
+FEN100;Economía I;no;;
+FEN101;Economía II;no;FEN100;Economía I
+FEN102;Economía III;no;FEN101;Economía II
+FEN103;Microeconomía I;no;FEN100;Economía I
+FEN104;Microeconomía II;no;FEN103;Microeconomía I
+FEN105;Microeconomía III;no;FEN104;Microeconomía II
+FEN106;Macroeconomía I;no;FEN100;Economía I
+FEN107;Macroeconomía II;no;FEN106;Macroeconomía I
+FEN108;Macroeconomía III;no;FEN107;Macroeconomía II
+FEN109;Econometría;si;FEN103 FEN106;Microeconomía I + Macroeconomía I
+FEN110;Evaluación de Proyectos;si;FEN116;Finanzas I
+FEN111;Evaluación de Proyectos Sociales;no;FEN110;Evaluación de Proyectos
+FEN112;Contabilidad y Finanzas;no;FEN113;Contabilidad I
+FEN113;Contabilidad I;no;;
+FEN114;Contabilidad II;no;FEN113;Contabilidad I
+FEN115;Costos;no;FEN114;Contabilidad II
+FEN116;Finanzas I;si;FEN113;Contabilidad I
+FEN117;Finanzas II;si;FEN116;Finanzas I
+FEN118;Finanzas III;si;FEN117;Finanzas II
+FEN119;Ingeniería Económica;si;FEN116;Finanzas I
+FEN120;Economía Matemática;no;FEN105;Microeconomía III
+FEN121;Control Optimo;si;FEN120;Economía Matemática
+FEN122;Práctica Profesional en Economía y Negocios;no;;
+FEN123;Metodología de la Investigación en Economía y Negocios;no;;
+FEN124;Investigación Aplicada en Economía y Negocios;no;FEN123;Metodología de la Investigación en Economía y Negocios
+FEN125;Seminario de Titulación en Economía y Negocios;no;;
+FEN126;Proyecto de Título en Economía y Negocios;no;FEN125;Seminario de Titulación en Economía y Negocios
+FEN127;Examen de Título en Economía y Negocios;no;FEN125;Seminario de Titulación en Economía y Negocios
+AVI100;Dibujo I;no;;
+AVI101;Dibujo II;no;AVI100;Dibujo I
+AVI102;Dibujo III;no;AVI101;Dibujo II
+AVI103;Dibujo IV;no;AVI102;Dibujo III
+AVI104;Dibujo V;no;AVI103;Dibujo IV
+AVI105;Dibujo VI;no;AVI104;Dibujo V
+AVI106;Color I;no;;
+AVI107;Color II;no;AVI106;Color I
+AVI108;Volumen I;no;;
+AVI109;Volumen II;no;AVI108;Volumen I
+AVI110;Arte Digital I;si;;
+AVI111;Arte Digital II;si;AVI110;Arte Digital I
+AVI112;Arte Digital III;no;AVI111;Arte Digital II
+AVI113;Forma y Espacio I;no;;
+AVI114;Forma y Espacio II;no;AVI113;Forma y Espacio I
+AVI115;Grafica I;no;;
+AVI116;Grafica II;no;AVI115;Grafica I
+AVI117;Historia del Arte I;no;;
+AVI118;Historia del Arte II;no;AVI117;Historia del Arte I
+AVI119;Historia del Arte III;no;AVI118;Historia del Arte II
+AVI120;Historia del Arte IV;no;AVI119;Historia del Arte III
+AVI121;Historia del Arte V;no;AVI120;Historia del Arte IV
+AVI122;Historia del Arte VI;no;AVI121;Historia del Arte V
+AVI123;Teoría del Arte;no;AVI117;Historia del Arte I
+AVI124;Taller de Croquis;no;;
+AVI125;Noción Proyectual;no;;
+AVI126;Recursos Proyectuales;no;;
+AVI127;Teorías del Análisis Visual;no;;
+AVI128;Arte Moderno;no;AVI119;Historia del Arte III
+AVI129;Arte Chileno y Latinoamericano;no;;
+AVI130;Arte Chileno Contemporáneo;no;AVI129;Arte Chileno y Latinoamericano
+AVI131;Taller de Proyectos de Aplicación;no;AVI125;Noción Proyectual
+AVI132;Arte Contemporáneo;si;AVI130;Arte Chileno Contemporáneo
+AVI133;Taller Producción Visual I;no;;
+AVI134;Taller Producción Visual II;no;AVI133;Taller Producción Visual I
+AVI135;Teoría de la Producción Visual;no;;
+AVI136;Museología y Mediación;no;;
+AVI137;Pensamiento Estético I;no;;
+AVI138;Pensamiento Estético II;no;AVI137;Pensamiento Estético I
+AVI139;Pensamiento Estético III;no;AVI138;Pensamiento Estético II
+AVI140;Pensamiento Estético IV;si;AVI139;Pensamiento Estético III
+AVI141;Teorías de la Imagen;si;;
+AVI142;Textos de Arte;no;;
+AVI143;Taller Central;no;AVI131;Taller de Proyectos de Aplicación
+AMU100;Introducción a la Audición Musical;si;;
+AMU101;Historia de la Música I;si;;
+AMU102;Historia de la Música II;no;AMU101;Historia de la Música I
+AMU103;Historia de la Música III;no;AMU102;Historia de la Música II
+AMU104;Historia de la Música IV;no;AMU103;Historia de la Música III
+AMU105;Armonía I;no;;
+AMU106;Armonía II;no;AMU105;Armonía I
+AMU107;Armonía III;no;AMU106;Armonía II
+AMU108;Armonía IV;no;AMU107;Armonía III
+AMU109;Taller de Teclado I;no;;
+AMU110;Taller de Teclado II;no;AMU109;Taller de Teclado I
+AMU111;Taller de Teclado III;no;AMU110;Taller de Teclado II
+AMU112;Taller de Teclado IV;no;AMU111;Taller de Teclado III
+AMU113;Taller de Guitarra I;no;;
+AMU114;Taller de Guitarra II;no;AMU113;Taller de Guitarra I
+AMU115;Taller de Guitarra III;no;AMU114;Taller de Guitarra II
+AMU116;Taller de Guitarra IV;no;AMU115;Taller de Guitarra III
+AMU117;Taller Vocal I;no;;
+AMU118;Taller Vocal II;no;AMU117;Taller Vocal I
+AMU119;Taller Vocal III;no;AMU118;Taller Vocal II
+AMU120;Lenguaje Musical I;no;;
+AMU121;Lenguaje Musical II;no;AMU120;Lenguaje Musical I
+AMU122;Lenguaje Musical III;no;AMU121;Lenguaje Musical II
+AMU123;Lenguaje Musical IV;no;AMU122;Lenguaje Musical III
+AMU124;Lenguaje Musical V;si;AMU123;Lenguaje Musical IV
+AMU125;Lenguaje Musical VI;si;AMU124;Lenguaje Musical V
+AMU126;Investigación Musical;si;AMU102;Historia de la Música II
+AMU127;Culturas Musicales;no;;
+AMU128;Polifonía I;no;AMU107;Armonía III
+AMU129;Polifonía II;si;AMU128;Polifonía I
+AMU130;Docencia Musical I;si;;
+AMU131;Docencia Musical II;si;AMU130;Docencia Musical I
+ALI100;Introduccion a la Teoria Literaria;no;;
+ALI101;Introducción a la Literatura;si;;
+ALI102;Taller de Lectura y Escritura Academica;no;;
+ALI103;Poesia I;no;;
+ALI104;Poesia II;no;ALI103;Poesia I
+ALI105;Poesia III;no;ALI104;Poesia II
+ALI106;Poesia IV;no;ALI105;Poesia III
+ALI107;Cuentos I;no;;
+ALI108;Cuentos II;no;ALI107;Cuentos I
+ALI109;Cuentos III;no;ALI108;Cuentos II
+ALI110;Cuentos IV;no;ALI109;Cuentos III
+ALI111;Obras Dramatúrgicas I;no;;
+ALI112;Obras Dramatúrgicas II;no;ALI111;Obras Dramatúrgicas I
+ALI113;Obras Dramatúrgicas III;no;ALI112;Obras Dramatúrgicas II
+ALI114;Obras Dramatúrgicas IV;no;ALI113;Obras Dramatúrgicas III
+ALI115;Novelas I;no;;
+ALI116;Novelas II;no;ALI115;Novelas I
+ALI117;Novelas III;no;ALI116;Novelas II
+ALI118;Novelas IV;no;ALI117;Novelas III
+ALI119;Comedia I;no;;
+ALI120;Comedia II;no;ALI119;Comedia I
+ALI121;Comedia III;no;ALI120;Comedia II
+ALI122;Comedia IV;si;ALI121;Comedia III
+ALI123;Ensayos I;no;;
+ALI124;Ensayos II;no;ALI123;Ensayos I
+ALI125;Ensayos III;no;ALI124;Ensayos II
+ALI126;Ensayos IV;si;ALI125;Ensayos III
+ALI127;Biografias I;no;;
+ALI128;Biografias II;no;ALI127;Biografias I
+ATE100;Acción y Teatralidad;no;;
+ATE101;Actuación I: Improvisación Teatral;si;;
+ATE102;Actuación II: Acción y Relato;no;ATE101;Actuación I: Improvisación Teatral
+ATE103;Actuación III: Realismo;no;ATE102;Actuación II: Acción y Relato
+ATE104;Actuación IV: Teatro Épico;no;ATE103;Actuación III: Realismo
+ATE105;Actuación V: Poéticas Contemporáneas;no;ATE104;Actuación IV: Teatro Épico
+ATE106;Actuación VI: Territorios y Espacios Públicos;no;ATE105;Actuación V: Poéticas Contemporáneas
+ATE107;Actuación VII: Medios Audiovisuales;no;ATE106;Actuación VI: Territorios y Espacios Públicos
+ATE108;Movimiento I: Preparación Corporal;no;;
+ATE109;Movimiento II: Acción y Espacio;no;ATE108;Movimiento I: Preparación Corporal
+ATE110;Movimiento III: Investigación de Lenguajes Corporales;no;ATE109;Movimiento II: Acción y Espacio
+ATE111;Movimiento IV: Danza Contemporánea;no;ATE110;Movimiento III: Investigación de Lenguajes Corporales
+ATE112;Movimiento V: Técnica Circense;no;ATE111;Movimiento IV: Danza Contemporánea
+ATE113;Voz I: Percepción Vocal;no;;
+ATE114;Voz II: Acción y Palabra;no;ATE113;Voz I: Percepción Vocal
+ATE115;Voz III: Interpretación Vocal;no;ATE114;Voz II: Acción y Palabra
+ATE116;Voz IV: Canto;no;ATE115;Voz III: Interpretación Vocal
+ATE117;Voz V: Poéticas Vocales;no;ATE116;Voz IV: Canto
+ATE118;Doblaje I;no;;
+ATE119;Doblaje II;no;ATE118;Doblaje I
+ATE120;Doblaje III;si;ATE119;Doblaje II
+ATE121;Teoría de la Representación;no;;
+ATE122;Análisis Dramatúrgico I;no;;
+ATE123;Análisis Dramatúrgico II;no;ATE122;Análisis Dramatúrgico I
+ATE124;Teoría del Teatro I;no;;
+ATE125;Teoría del Teatro II;no;ATE124;Teoría del Teatro I
+ATE126;Taller de Dirección;si;ATE103;Actuación III: Realismo
+ATE127;Taller de Dramaturgia;no;;
+ATE128;Análisis Escénico;no;;
+ATE129;Puesta en Escena;si;ATE126;Taller de Dirección
+ATE130;Didáctica del Teatro I;no;;
+ATE131;Didáctica del Teatro II;si;ATE130;Didáctica del Teatro I
+ATE132;Investigación Teatral;si;;
+ATE133;Investigación en Artes Escénicas;si;;
+ATE134;Creación Actoral I;no;;
+ATE135;Creación Actoral II;no;ATE134;Creación Actoral I
+ATE136;Creación Actoral III;si;ATE135;Creación Actoral II
+ATE137;Creación Actoral IV;si;ATE136;Creación Actoral III
+ATE138;Taller de Baile;no;;
+ATE139;Historia del Teatro I;no;;
+ATE140;Historia del Teatro II;no;ATE139;Historia del Teatro I
+ATE141;Historia del Teatro III;no;ATE140;Historia del Teatro II
+ATE142;Dramaturgia;no;;
+ATE143;Apreciación y Teorías del Arte;no;;
+ATE144;Taller de Escenotécnica;no;;
+ATE145;Taller de Maquillaje y Caracterización;no;;
+ATE146;Teatro Chileno y Latinoamericano;no;;
+ATE147;Diseño Teatral: Escenografía, Iluminación y Vestuario;no;;
+ATE148;Teatro y Educación;si;;
+ATE149;Teoría y Estética Teatral;no;;
+ATE150;Taller de Música y Sonoridad Escénica;no;;
+ATE151;Taller de Radio, Doblaje y Locución;si;;
+ATE152;Dirección Teatral;si;ATE126;Taller de Dirección
+ATE153;Taller de Montaje Teatral;si;ATE129;Puesta en Escena
+ATE154;Taller Diseño Escénico;no;;
+ATE155;Taller Gestión y Producción;si;;
+ENG100;Ingles I;si;;
+ENG101;Ingles II;si;ENG100;Ingles I
+ENG102;Ingles III;si;ENG101;Ingles II
+ENG103;Ingles IV;si;ENG102;Ingles III
+ENG104;Ingles V;si;ENG103;Ingles IV
+ENG105;Ingles VI;si;ENG104;Ingles V
+FRA100;Frances I;si;;
+FRA101;Frances II;si;FRA100;Frances I
+FRA102;Frances III;si;FRA101;Frances II
+FRA103;Frances IV;si;FRA102;Frances III
+FRA104;Frances V;si;FRA103;Frances IV
+FRA105;Frances VI;si;FRA104;Frances V
+ITA100;Italiano I;si;;
+ITA101;Italiano II;si;ITA100;Italiano I
+ITA102;Italiano III;si;ITA101;Italiano II
+ITA103;Italiano IV;si;ITA102;Italiano III
+ITA104;Italiano V;si;ITA103;Italiano IV
+ITA105;Italiano VI;si;ITA104;Italiano V
+CHI100;Chino I;si;;
+CHI101;Chino II;si;CHI100;Chino I
+CHI102;Chino III;si;CHI101;Chino II
+CHI103;Chino IV;si;CHI102;Chino III
+CHI104;Chino V;si;CHI103;Chino IV
+CHI105;Chino VI;si;CHI104;Chino V
+JAP100;Japones I;si;;
+JAP101;Japones II;si;JAP100;Japones I
+JAP102;Japones III;si;JAP101;Japones II
+JAP103;Japones IV;si;JAP102;Japones III
+JAP104;Japones V;si;JAP103;Japones IV
+JAP105;Japones VI;si;JAP104;Japones V
+GER100;Alemán I;si;;
+GER101;Alemán II;si;GER100;Alemán I
+GER102;Alemán III;si;GER101;Alemán II
+GER103;Alemán IV;si;GER102;Alemán III
+GER104;Alemán V;si;GER103;Alemán IV
+GER105;Alemán VI;si;GER104;Alemán V
+PEM100;Introducción a la Enseñanza de la Matemáticas;no;;
+PEM101;Aprendizaje de las Ciencias;no;;
+PEM102;Teoría del Aprendizaje;no;;
+PEM103;Liderazgo Educativo;no;;
+PEM104;Didáctica de la Matemática;no;;
+PEM105;Didáctica de la Geometría;no;PEM104;Didáctica de la Matemática
+PEM106;Didáctica del Algebra;no;PEM104;Didáctica de la Matemática
+PEM107;Didáctica de la Estadística y las Probabilidades;no;PEM104;Didáctica de la Matemática
+PEL100;Literatura Universal: Letras Clásicas y Medievales;no;;
+PEL101;Taller de Competencias Comunicativas I;no;;
+PEL102;Taller de Competencias Comunicativas II;no;PEL101;Taller de Competencias Comunicativas I
+PEL103;Historia de la Educación en Chile y Políticas Publicas;no;;
+PEL104;Fonología y Morfología del Español;no;;
+PEL105;Literatura Española: Medioevo y Siglo de Oro;no;;
+PEL106;Literatura Universal Moderna y Contemporánea;no;;
+PEL107;Literatura Española: Moderna y Contemporánea;no;;
+PEL108;Psicología del Desarrollo Humano;no;;
+PEL109;Gramática Española I;no;;
+PEL110;Gramática Española II;no;PEL109;Gramática Española I
+PEL111;Evolución de los Estudios Literarios;no;;
+PEL112;Literatura Latinoamericana I;no;;
+PEL113;Literatura Latinoamericana II;no;PEL112;Literatura Latinoamericana I
+PEL114;Literatura Latinoamericana III;no;PEL113;Literatura Latinoamericana II
+PEL115;Literatura Infantil y Juvenil;si;;
+PEL116;Teorías del Aprendizaje y su Relación con el Desarrollo Humano;no;;
+PEL117;Didáctica de la Literatura;no;PEL115;Literatura Infantil y Juvenil
+PEL118;Semántica y Pragmática;no;;
+PEL119;Orientación Educacional;no;;
+PEL120;Historia de la Lengua Española;no;;
+PEL121;Lingüística del Texto;no;;
+PEL122;Didáctica de la Comprensión del Discurso;no;PEL121;Lingüística del Texto
+PEL123;Diseño y Planificación Curricular para la Educación Media;no;;
+PEL124;Dialectología y Sociolingüística;no;;
+PEL125;Literatura Chilena I;no;;
+PEL126;Literatura Chilena II;no;PEL125;Literatura Chilena I
+PEL127;Literatura Chilena III;si;PEL126;Literatura Chilena II
+PEL128;Didáctica de la Producción del Discurso Escrito;si;PEL104;Fonología y Morfología del Español
+PEL129;Desarrollo de la Expresión Teatral;si;;
+PEL130;Didáctica de la Producción del Discurso Oral;si;PEL122;Didáctica de la Comprensión del Discurso
+PEL131;Didáctica Multicultural;si;;
+PEL132;Español Académico para la Pedagogía;no;;
+PEL133;Introducción al Comentario de Textos Liricos;no;;
+PEL134;Introducción al Comentario de Textos Dramáticos-Teatrales;no;;
+PEL135;Latín;no;;
+PEL136;Literatura Hispanoamericana Contemporánea;no;;
+PEL137;Lingüística General;no;;
+PEL138;Lingüística Cultural;no;;
+PEL139;Literatura Griega y Latina;si;;
+PEF100;Bases Biológicas de la Actividad Física;no;;
+PEF101;Epistemología de la Educación Física;no;;
+PEF102;Expresión y Creatividad Corporal;no;;
+PEF103;Fundamentos de la Motricidad Humana;no;;
+PEF104;Evolución de la Educación Física;no;;
+PEF105;Expresión Corporal;no;;
+PEF106;Anatomía Humana Funcional;no;;
+PEF107;Teoría y Práctica de la Motricidad Humana;no;;
+PEF108;Aprendizaje de la Motricidad Humana;no;;
+PEF109;Danza Tradicional Chilena;no;;
+PEF110;Gimnasia Rítmica;no;;
+PEF111;Gimnasia Artística;no;;
+PEF112;Atletismo;no;;
+PEF113;Natación;no;;
+PEF114;Futbol;no;;
+PEF115;Handbol;no;;
+PEF116;Voleibol;no;;
+PEF117;Basquetbol;no;;
+PEF118;Tenis;no;;
+PEF119;Biomecánica del Movimiento Humano;no;;
+PEF120;Fisiología General y Bioenergética de la actividad Física;no;;
+PEF121;Fisiología en la actividad Física;no;;
+PEF122;Desarrollo de las Capacidades Físicas;no;;
+PEF123;Nutrición para la Actividad Física y la Salud;si;;
+PEF124;Motricidad en la infancia;no;;
+PEF125;Didáctica de la Educación Física;no;PEF103;Fundamentos de la Motricidad Humana
+PEF126;Didáctica de la Gimnasia;no;PEF111;Gimnasia Artística
+PEF127;Didáctica del Atletismo;no;PEF112;Atletismo
+PEF128;Didáctica del Handbol;no;PEF115;Handbol
+PEF129;Didáctica del basquetbol;no;PEF117;Basquetbol
+PEF130;Didáctica de la natación;si;PEF113;Natación
+PEF131;Didáctica del Futbol;si;PEF114;Futbol
+PEF132;Didáctica de la Gimnasia Rítmica;si;PEF110;Gimnasia Rítmica
+PEF133;Didáctica del Voleibol;si;PEF116;Voleibol
+PEF134;Didáctica de las actividades motrices emergentes;si;;
+PEF135;Pedagogía del deporte;si;PEF125;Didáctica de la Educación Física
+PIN100;Fonética Inglesa I;no;;
+PIN101;Fonética Inglesa II;no;PIN100;Fonética Inglesa I
+PIN102;Fonética Inglesa III;no;PIN101;Fonética Inglesa II
+PIN103;Taller de Vocabulario;no;;
+PIN104;Gramática Inglesa I;no;;
+PIN105;Gramática Inglesa II;no;PIN104;Gramática Inglesa I
+PIN106;Escritura Académica;no;;
+PIN107;Análisis de la Gramática;no;;
+PIN108;Morfosintaxis I;no;;
+PIN109;Morfosintaxis II;no;PIN108;Morfosintaxis I
+PIN110;Introducción a la Didáctica del Idioma Inglés;no;;
+PIN111;Literatura Contemporánea en Lengua Inglesa;si;;
+PIN112;Didáctica del Idioma Inglés I;no;PIN110;Introducción a la Didáctica del Idioma Inglés
+PIN113;Didáctica del Idioma Inglés II;no;PIN112;Didáctica del Idioma Inglés I
+PIN114;Didáctica del Idioma Inglés III;no;PIN113;Didáctica del Idioma Inglés II
+PIN115;Didáctica del Idioma Inglés IV;no;PIN114;Didáctica del Idioma Inglés III
+PIN116;Taller de Pronunciación;no;;
+PIN117;Sistema Fonémico de la Lengua Inglesa;no;;
+PIN118;Entonación de la Lengua Inglesa;no;;
+PIN119;Orientación Educacional;no;;
+PIN120;Lingüística Aplicada I;no;;
+PIN121;Lingüística Aplicada II;no;PIN120;Lingüística Aplicada I
+PED100;Gestión Escolar;si;;
+PED101;Taller Pedagógico I;no;;
+PED102;Taller Pedagógico II;no;PED101;Taller Pedagógico I
+PED103;Taller Pedagógico III;no;PED102;Taller Pedagógico II
+PED104;Taller Pedagógico IV;no;PED103;Taller Pedagógico III
+PED105;Psicología Educativa;si;;
+PED106;Educación, Sociedad y Desarrollo Humano;no;;
+PED107;Identidad Profesional Docente;no;;
+PED108;Construcción del Ser Docente y rol Pedagogico;no;;
+PED109;Evaluación de los Aprendizajes;no;;
+PED110;Investigación Acción en la Escuela;no;;
+PED111;Teorías y Diseños Curriculares;no;PED106;Educación, Sociedad y Desarrollo Humano
+PED112;Práctica Profesional Docente;no;;
+PED113;Metodología de la Investigación Educativa;no;;
+PED114;Seminario de Titulación Docente;no;;
+PED115;Proyecto de Título Docente;no;PED114;Seminario de Titulación Docente
+PED116;Examen de Título Docente;no;PED114;Seminario de Titulación Docente
+PED117;Investigación Educativa;no;PED113;Metodología de la Investigación Educativa
+FIL100;Ética;si;;
+CBA100;Práctica Profesional Artística;no;;
+CBA101;Metodología de la Investigación Artística;no;;
+CBA102;Investigación Artística;no;CBA101;Metodología de la Investigación Artística
+CBA103;Seminario de Titulación Artístico;no;;
+CBA104;Proyecto de Título Artístico;no;CBA103;Seminario de Titulación Artístico
+CBA105;Examen de Título Artístico;no;CBA103;Seminario de Titulación Artístico

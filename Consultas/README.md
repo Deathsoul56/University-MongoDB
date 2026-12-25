@@ -25,9 +25,8 @@ Los niveles 1 al 5 son **solo lectura**. A partir del nivel 6 hay archivos que e
 | 8 | `08_Cargas_Incrementales.js` | Pendiente | Pipelines idempotentes con `$merge`, snapshots, tablas derivadas |
 | 9 | `09_Migraciones_CICD.js` | Pendiente | Migraciones versionadas con verificación previa/posterior y rollback, checks para pipelines de CI/CD |
 
-Las 10 agregaciones de `Base Datos/Consultas.js` ya están cubiertas por los niveles 3 al 5: siete en el nivel 4 (cada una lleva la marca
+Las 10 agregaciones del antiguo `Base Datos/Consultas.js` (ya eliminado) están cubiertas por los niveles 3 al 5: siete en el nivel 4 (cada una lleva la marca
 `[antes: Consultas.js n.X]`), la 7 (`$facet`) es la `5.1`, y la 4 (fraternidades) y la 8 (funcionarios) quedaron en `3.10` y `3.37`.
-Ese archivo ya se puede eliminar.
 
 `$graphLookup` no se incluyó: el modelo actual no tiene relaciones jerárquicas (prerrequisitos entre cursos, jefaturas) que lo justifiquen.
 Si se agregan, tendría su sección en el nivel 5.

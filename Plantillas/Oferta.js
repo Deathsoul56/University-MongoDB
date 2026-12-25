@@ -1,7 +1,7 @@
 // Plantilla de UNA oferta (seccion de un curso dictado), en el estandar de
 // Documentacion/ESTANDARES.md. id_oferta = codigo_curso-anio-semestre-seccion.
 // El esquema de evaluacion lo define el docente y sus ponderaciones deben sumar 1.
-// OJO: termina con deleteMany({}). Borra esa linea si solo quieres insertar.
+// Solo inserta: no vacia la coleccion (a diferencia de Alumnos.js, Docentes.js, etc.).
 
 show dbs
 
@@ -9,7 +9,7 @@ use university
 
 show collections
 
-db.ofertas.insertMany([
+db.offerings.insertMany([
     {
         "id_oferta": "MAT103-2022-1-1",
         "codigo_curso": "MAT103",

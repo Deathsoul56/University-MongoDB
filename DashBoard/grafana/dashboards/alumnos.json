@@ -519,7 +519,7 @@
           },
           "collection": "students",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"departamentos\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_departamento\",\n      \"as\": \"d\"\n    }\n  },\n  {\n    \"$unwind\": \"$d\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$d.facultad\",\n      \"alumnos\": {\n        \"$sum\": \"$alumnos\"\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"facultad\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"departments\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_departamento\",\n      \"as\": \"d\"\n    }\n  },\n  {\n    \"$unwind\": \"$d\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$d.facultad\",\n      \"alumnos\": {\n        \"$sum\": \"$alumnos\"\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"facultad\": \"$_id\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
         }
       ],
       "fieldConfig": {
@@ -959,7 +959,7 @@
           },
           "collection": "students",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$sort\": {\n      \"datos_academicos.pga\": -1,\n      \"datos_academicos.creditos_aprobados\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"datos_academicos.codigo_carrera\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"alumno\": \"$datos_personales.nombre\",\n      \"carrera\": \"$c.nombre\",\n      \"pga\": \"$datos_academicos.pga\",\n      \"creditos_aprobados\": \"$datos_academicos.creditos_aprobados\"\n    }\n  }\n]"
+          "queryText": "[\n  {\n    \"$sort\": {\n      \"datos_academicos.pga\": -1,\n      \"datos_academicos.creditos_aprobados\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"programs\",\n      \"localField\": \"datos_academicos.codigo_carrera\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"alumno\": \"$datos_personales.nombre\",\n      \"carrera\": \"$c.nombre\",\n      \"pga\": \"$datos_academicos.pga\",\n      \"creditos_aprobados\": \"$datos_academicos.creditos_aprobados\"\n    }\n  }\n]"
         }
       ],
       "fieldConfig": {
@@ -1077,7 +1077,7 @@
           },
           "collection": "students",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$match\": {\n      \"financiamiento.cuotas_impagas\": {\n        \"$gt\": 0\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"datos_academicos.codigo_carrera\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"alumno\": \"$datos_personales.nombre\",\n      \"carrera\": \"$c.nombre\",\n      \"cuotas_impagas\": \"$financiamiento.cuotas_impagas\"\n    }\n  },\n  {\n    \"$sort\": {\n      \"cuotas_impagas\": -1\n    }\n  }\n]"
+          "queryText": "[\n  {\n    \"$match\": {\n      \"financiamiento.cuotas_impagas\": {\n        \"$gt\": 0\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"programs\",\n      \"localField\": \"datos_academicos.codigo_carrera\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"alumno\": \"$datos_personales.nombre\",\n      \"carrera\": \"$c.nombre\",\n      \"cuotas_impagas\": \"$financiamiento.cuotas_impagas\"\n    }\n  },\n  {\n    \"$sort\": {\n      \"cuotas_impagas\": -1\n    }\n  }\n]"
         }
       ],
       "fieldConfig": {

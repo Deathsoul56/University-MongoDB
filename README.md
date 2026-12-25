@@ -5,19 +5,21 @@ con datos ficticios temáticos (Bob Esponja, Marvel, DC, científicos famosos, e
 
 ## Colecciones
 
-- **`students`** (200): perfil del alumno (datos personales, académicos, financiamiento, extracurriculares).
-- **`docentes`** (36): perfil del docente y su trayectoria.
-- **`courses`** (618): catálogo de asignaturas con `codigo_curso`, departamento y créditos.
-- **`funcionarios`** (4): personal administrativo (esquema propuesto).
-- **`departamentos`** (30): departamentos con su facultad embebida.
-- **`carreras`** (19): carreras con su malla curricular de 10 semestres.
-- **`ofertas`** (1.385): una por sección de cada curso dictado, con docente, modalidad,
+- **`students`** (230): perfil del alumno (datos personales, académicos, financiamiento, extracurriculares).
+- **`teachers`** (51): perfil del docente y su trayectoria.
+- **`courses`** (639): catálogo de asignaturas con `codigo_curso`, departamento, créditos, `electivo` y `pre_requisito`.
+- **`staff`** (4): personal administrativo (esquema propuesto).
+- **`departments`** (31): departamentos con su facultad embebida.
+- **`programs`** (19): carreras con su malla curricular de 10 semestres (cursos y cupos de idioma y electivo).
+- **`offerings`** (1.535): una por sección de cada curso dictado, con docente, modalidad,
   esquema de evaluación y horarios. Su `id_oferta` es `codigo_curso-anio-semestre-seccion`.
-- **`inscripciones`** (3.569): una por alumno y oferta, con notas, promedio y estado.
+- **`enrollments`** (4.094): una por alumno y oferta, con notas, promedio y estado.
+
+(Conteos de los `.js` de `Base Datos/`; la base `university` debe cargarse con `CargarDatos.py`.)
 
 Alumnos y docentes no tienen cursos embebidos: el join es directo por `id_oferta`. Los nombres,
-créditos, facultad, carrera y malla se obtienen con `$lookup` desde `courses`, `departamentos` y
-`carreras`. Las ponderaciones de cada oferta suman 1, y el promedio y el PGA se calculan a partir
+créditos, facultad, carrera y malla se obtienen con `$lookup` desde `courses`, `departments` y
+`programs`. Las ponderaciones de cada oferta suman 1, y el promedio y el PGA se calculan a partir
 de las notas (ponderado por créditos).
 
 ## Estructura
@@ -25,7 +27,6 @@ de las notas (ponderado por créditos).
 ```
 Base Datos/       Datos de ejemplo en scripts de mongosh (respaldo de lo que hay en MongoDB)
   University.js     Consultas basicas
-  Consultas.js      10 agregaciones ($group, $lookup, $unwind, $facet)
 Consultas/        Ejercicios por niveles, de find() basico a ingenieria de datos (ver Consultas/README.md)
 Catalogos/        CSV con los valores permitidos y los pools de nombres tematicos
 Plantillas/       Plantillas de un documento para agregar datos a mano
@@ -57,6 +58,9 @@ MongoDB debe estar corriendo en `127.0.0.1:27017` con la base `university` carga
 [`DashBoard/README.md`](DashBoard/README.md).
 
 ## Uso rapido
+
+Todos los scripts que usan MongoDB aceptan `--db` y `--uri`. Sus valores por defecto salen de las variables
+de entorno `MONGO_URI` (por defecto `mongodb://localhost:27017`) y `MONGO_DB` (por defecto `university`).
 
 ```powershell
 # Cargar todos los datos en una base de prueba y validar

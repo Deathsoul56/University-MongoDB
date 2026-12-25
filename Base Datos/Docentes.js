@@ -4,7 +4,7 @@ use university
 
 show collections
 
-db.docentes.insertMany([
+db.teachers.insertMany([
     // Isaac Newton
     {
         "rut": "9157739-9",
@@ -1556,4 +1556,4 @@ db.docentes.insertMany([
 
 /*-------------------------------------------------------------------------------*/
 
-db.docentes.deleteMany({})
+db.teachers.deleteMany({})

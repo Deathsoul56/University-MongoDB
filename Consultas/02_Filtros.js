@@ -6,8 +6,8 @@
 //            logicos ($and $or $nor $not), existencia y nulos ($exists $type),
 //            campos anidados (notacion con punto), arrays ($all $size $elemMatch),
 //            texto ($regex), fechas (ISODate), $expr, paginacion (skip/limit)
-// Colecciones: students, docentes, courses, carreras, ofertas, inscripciones,
-//              funcionarios
+// Colecciones: students, teachers, courses, programs, offerings, enrollments,
+//              staff
 //
 // SOLO LECTURA. No modifica ningun dato.
 // Ejecutar: mongosh < "Consultas/02_Filtros.js"
@@ -32,7 +32,7 @@ db.students.find({ "datos_academicos.codigo_carrera": "INF" }, { _id: 0, "datos_
 db.students.countDocuments({ "datos_academicos.anio_ingreso": 2021 })
 
 // 2.4 - Ofertas del primer semestre de 2022 (varias condiciones = AND implicito)
-db.ofertas.find({ anio: 2022, semestre: 1 }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
+db.offerings.find({ anio: 2022, semestre: 1 }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
 
 // 2.5 - Cursos del departamento de Matematicas
 db.courses.find({ departamento: "MAT" }, { _id: 0, codigo_curso: 1, nombre: 1 })
@@ -60,10 +60,10 @@ db.students.find({ "datos_academicos.codigo_carrera": { $in: ["INF", "IEL", "ICV
 db.students.countDocuments({ "datos_academicos.codigo_carrera": { $nin: ["INF", "IEL", "ICV"] } })
 
 // 2.12 - Docentes contratados antes del 2000
-db.docentes.find({ "datos_academicos.anio_contratacion": { $lt: 2000 } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.anio_contratacion": 1 })
+db.teachers.find({ "datos_academicos.anio_contratacion": { $lt: 2000 } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.anio_contratacion": 1 })
 
 // 2.13 - Carreras con mas de 1800 creditos totales
-db.carreras.find({ creditos_totales: { $gt: 1800 } }, { _id: 0, nombre: 1, creditos_totales: 1 })
+db.programs.find({ creditos_totales: { $gt: 1800 } }, { _id: 0, nombre: 1, creditos_totales: 1 })
 
 // ============================================================
 // C. OPERADORES LOGICOS: $and $or $nor $not
@@ -104,7 +104,7 @@ db.students.find({ "datos_academicos.cambios_universidad": { $ne: null } }, { _i
 db.students.countDocuments({ "datos_extracurriculares.fraternidad": null })
 
 // 2.24 - $exists: documentos que TIENEN el campo "premios" (solo algunos docentes lo traen)
-db.docentes.find({ premios: { $exists: true } }, { _id: 0, "datos_personales.nombre": 1, premios: 1 })
+db.teachers.find({ premios: { $exists: true } }, { _id: 0, "datos_personales.nombre": 1, premios: 1 })
 
 // 2.25 - $type: alumnos cuyo PGA es de tipo numerico decimal (double)
 db.students.countDocuments({ "datos_academicos.pga": { $type: "double" } })
@@ -126,20 +126,20 @@ db.students.countDocuments({ "financiamiento.porcentaje_pago_directo": 1 })
 db.students.find({ "datos_extracurriculares.fraternidad": "Los Texanos" }, { _id: 0, "datos_personales.nombre": 1 })
 
 // 2.30 - Funcionarios con jornada completa y sueldo sobre 900.000
-db.funcionarios.find({ "datos_laborales.jornada": "Tiempo completo", "datos_laborales.sueldo": { $gt: 900000 } }, { _id: 0, "datos_personales.nombre": 1, "datos_laborales.cargo": 1, "datos_laborales.sueldo": 1 })
+db.staff.find({ "datos_laborales.jornada": "Tiempo completo", "datos_laborales.sueldo": { $gt: 900000 } }, { _id: 0, "datos_personales.nombre": 1, "datos_laborales.cargo": 1, "datos_laborales.sueldo": 1 })
 
 // ============================================================
 // F. ARRAYS: $all $size $elemMatch
 // ============================================================
 
 // 2.31 - Docentes que tienen el cargo "Rector" (un valor dentro de un array)
-db.docentes.find({ "datos_academicos.cargo": "Rector" }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.cargo": 1 })
+db.teachers.find({ "datos_academicos.cargo": "Rector" }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.cargo": 1 })
 
 // 2.32 - Docentes especializados en Fisica Y Matematicas a la vez ($all)
-db.docentes.find({ "datos_academicos.areas_de_especializacion": { $all: ["Física", "Matemáticas"] } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.areas_de_especializacion": 1 })
+db.teachers.find({ "datos_academicos.areas_de_especializacion": { $all: ["Física", "Matemáticas"] } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.areas_de_especializacion": 1 })
 
 // 2.33 - Docentes con exactamente tres cargos ($size)
-db.docentes.find({ "datos_academicos.cargo": { $size: 3 } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.cargo": 1 })
+db.teachers.find({ "datos_academicos.cargo": { $size: 3 } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.cargo": 1 })
 
 // 2.34 - Alumnos que practican karate (array de subdocumentos: se consulta con punto)
 db.students.find({ "datos_extracurriculares.deportes.nombre": "karate" }, { _id: 0, "datos_personales.nombre": 1 })
@@ -148,16 +148,16 @@ db.students.find({ "datos_extracurriculares.deportes.nombre": "karate" }, { _id:
 db.students.find({ "datos_extracurriculares.deportes": { $elemMatch: { nombre: "golf", periodos: "2022-1" } } }, { _id: 0, "datos_personales.nombre": 1 })
 
 // 2.36 - Docentes con publicaciones de tipo "Libro" anteriores a 1800
-db.docentes.find({ publicaciones: { $elemMatch: { tipo_publicacion: "Libro", anio: { $lt: 1800 } } } }, { _id: 0, "datos_personales.nombre": 1 })
+db.teachers.find({ publicaciones: { $elemMatch: { tipo_publicacion: "Libro", anio: { $lt: 1800 } } } }, { _id: 0, "datos_personales.nombre": 1 })
 
 // 2.37 - Alumnos con asignaturas convalidadas
 db.students.find({ "datos_academicos.asignaturas_convalidadas": { $ne: null } }, { _id: 0, "datos_personales.nombre": 1, "datos_academicos.asignaturas_convalidadas": 1 })
 
 // 2.38 - Carreras que tienen la Practica Profesional (CIC102) en el semestre 9 de su malla
-db.carreras.find({ malla: { $elemMatch: { semestre: 9, cursos: "CIC102" } } }, { _id: 0, codigo_carrera: 1, nombre: 1 })
+db.programs.find({ malla: { $elemMatch: { semestre: 9, cursos: "CIC102" } } }, { _id: 0, codigo_carrera: 1, nombre: 1 })
 
 // 2.39 - Ofertas dictadas por un docente (rut_docentes es un array: basta nombrar el valor)
-db.ofertas.find({ rut_docentes: "9157739-9" }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
+db.offerings.find({ rut_docentes: "9157739-9" }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
 
 // ============================================================
 // G. TEXTO: $regex
@@ -189,7 +189,7 @@ db.students.find({ "datos_personales.fecha_nacimiento": { $lt: ISODate("1996-01-
 db.students.find({ "datos_personales.fecha_nacimiento": { $gte: ISODate("2001-01-01"), $lt: ISODate("2002-01-01") } }, { _id: 0, "datos_personales.nombre": 1, "datos_personales.fecha_nacimiento": 1 })
 
 // 2.47 - Docentes nacidos antes de 1700 (fechas historicas tambien funcionan)
-db.docentes.find({ "datos_personales.fecha_nacimiento": { $lt: ISODate("1700-01-01") } }, { _id: 0, "datos_personales.nombre": 1, "datos_personales.fecha_nacimiento": 1 })
+db.teachers.find({ "datos_personales.fecha_nacimiento": { $lt: ISODate("1700-01-01") } }, { _id: 0, "datos_personales.nombre": 1, "datos_personales.fecha_nacimiento": 1 })
 
 // ============================================================
 // I. COMPARAR DOS CAMPOS DEL MISMO DOCUMENTO: $expr
@@ -206,19 +206,19 @@ db.students.find({ $expr: { $and: [{ $eq: ["$datos_academicos.anio_ingreso", 202
 // ============================================================
 
 // 2.50 - Ofertas virtuales del 2023
-db.ofertas.find({ anio: 2023, modalidad: "Virtual" }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
+db.offerings.find({ anio: 2023, modalidad: "Virtual" }, { _id: 0, id_oferta: 1, modalidad: 1 }).limit(10)
 
 // 2.51 - Inscripciones reprobadas
-db.inscripciones.find({ estado: "Reprobado" }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 }).limit(10)
+db.enrollments.find({ estado: "Reprobado" }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 }).limit(10)
 
 // 2.52 - Inscripciones en curso con promedio parcial bajo 4.0 (alumnos en riesgo)
-db.inscripciones.find({ estado: "Cursando", promedio: { $lt: 4.0 } }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 })
+db.enrollments.find({ estado: "Cursando", promedio: { $lt: 4.0 } }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 })
 
 // 2.53 - Inscripciones de un alumno (por RUT)
-db.inscripciones.find({ rut_alumno: "16483921-4" }, { _id: 0, id_oferta: 1, promedio: 1, estado: 1 })
+db.enrollments.find({ rut_alumno: "16483921-4" }, { _id: 0, id_oferta: 1, promedio: 1, estado: 1 })
 
 // 2.54 - Inscripciones donde alguna nota individual es un 7.0 ($elemMatch sobre las notas)
-db.inscripciones.find({ notas: { $elemMatch: { nota: 7.0 } } }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 }).limit(10)
+db.enrollments.find({ notas: { $elemMatch: { nota: 7.0 } } }, { _id: 0, rut_alumno: 1, id_oferta: 1, promedio: 1 }).limit(10)
 
 // ============================================================
 // K. PAGINACION Y CONTEO CON FILTRO

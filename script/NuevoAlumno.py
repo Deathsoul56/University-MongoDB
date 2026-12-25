@@ -20,11 +20,11 @@ Después de aplicar conviene validar: py "script/Validaciones.py".
 import argparse
 import random
 import sys
-import unicodedata
 from collections import defaultdict
 from datetime import date, timedelta
 
 import Comun as C
+import GenerarInscripciones as G
 
 DIRECCIONES = {
     "Bob Esponja": "Fondo de Bikini",
@@ -34,21 +34,17 @@ DIRECCIONES = {
 DOMINIO_CORREO = "gmail.com"
 
 
-def slug(nombre):
-    s = unicodedata.normalize("NFD", nombre).encode("ascii", "ignore").decode().lower()
-    return "_".join("".join(ch for ch in s if ch.isalnum() or ch == " ").split())
-
-
 class Generador:
     def __init__(self, args):
         self.rnd = random.Random(args.seed)
         self.args = args
-        self.alumnos, self.pre, self.post = C.leer_js(C.DIR_JS / "Alumnos.js")
-        docentes, _, _ = C.leer_js(C.DIR_JS / "Docentes.js")
-        funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
+        self.alumnos, self.pre, self.post = C.leer_coleccion("students")
+        docentes = C.leer_coleccion("teachers")[0]
+        funcionarios = C.leer_coleccion("staff")[0]
         self.ruts_usados = ({a["rut"] for a in self.alumnos} | {d["rut"] for d in docentes}
                             | {f["rut"] for f in funcionarios})
-        self.ofertas = {o["id_oferta"]: o for o in C.leer_js(C.DIR_JS / "Ofertas.js")[0]}
+        ofertas, self.pre_o, self.post_o = C.leer_coleccion("offerings")
+        self.ofertas = {o["id_oferta"]: o for o in ofertas}
         self.ofertas_nuevas = []
         self.carga_docentes = defaultdict(int)
         for o in self.ofertas.values():
@@ -57,10 +53,10 @@ class Generador:
         self.docentes_por_departamento = defaultdict(list)
         for d in docentes:
             self.docentes_por_departamento[d["datos_academicos"]["departamento"]].append(d["rut"])
-        self.inscripciones, self.pre_i, self.post_i = C.leer_js(C.DIR_JS / "Inscripciones.js")
+        self.inscripciones, self.pre_i, self.post_i = C.leer_coleccion("enrollments")
         self.nombres_usados = {a["datos_personales"]["nombre"] for a in self.alumnos}
-        self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-        self.carreras = {c["codigo_carrera"]: c for c in C.leer_js(C.DIR_JS / "Carreras.js")[0]}
+        self.cursos = C.leer_coleccion("courses")[0]
+        self.carreras = {c["codigo_carrera"]: c for c in C.leer_coleccion("programs")[0]}
         self.becas = C.catalogo("becas")
         self.fraternidades = C.catalogo("fraternidades")
         self.deportes = C.catalogo("deportes")
@@ -105,16 +101,42 @@ class Generador:
         return oferta
 
     def generar_cursos(self, codigo_carrera, anio_ingreso, semestres):
-        """Cursos según la malla de la carrera (colección carreras), semestre a semestre."""
+        """Cursos según la malla de la carrera (colección programs), semestre a semestre.
+
+        Los cupos IDIOMA-n se reemplazan por el idioma que elige el alumno y los ELECTIVO por
+        cursos con electivo = "si" que no estén en su malla. Un curso solo se reprueba si ningún
+        curso posterior del alumno depende de él (pre_requisito).
+        """
         malla = self.carreras[codigo_carrera]["malla"]
-        cursos = []
+        idiomas = G.elegir_idiomas(self.rnd, codigo_carrera)
+        en_malla = {c for s in malla for c in s["cursos"]}
+        electivos = [c["codigo_curso"] for c in self.cursos
+                     if c.get("electivo") == "si" and c["codigo_curso"] not in en_malla
+                     and c["departamento"] not in C.DEPARTAMENTOS_IDIOMA]
+        dependientes = defaultdict(set)
+        for c in self.cursos:
+            for p in c.get("pre_requisito") or []:
+                dependientes[p].add(c["codigo_curso"])
+        plan = []
         for s in malla[:semestres]:
-            n = s["semestre"]
+            codigos = []
             for codigo in s["cursos"]:
+                if codigo.startswith("IDIOMA-"):
+                    codigo = idiomas[int(codigo.split("-")[1])]
+                elif codigo == "ELECTIVO":
+                    codigo = self.rnd.choice([e for e in electivos if e not in codigos])
+                codigos.append(codigo)
+            plan.append((s["semestre"], codigos))
+        cursos = []
+        for i, (n, codigos) in enumerate(plan):
+            posteriores = {c for _, cs in plan[i + 1:] for c in cs}
+            for codigo in codigos:
                 if n == semestres:
                     estado = "Cursando"
+                elif not (dependientes[codigo] & posteriores) and self.rnd.random() < 0.1:
+                    estado = "Reprobado"
                 else:
-                    estado = "Reprobado" if self.rnd.random() < 0.1 else "Aprobado"
+                    estado = "Aprobado"
                 anio = anio_ingreso + (n - 1) // 2
                 semestre = (n - 1) % 2 + 1
                 oferta = self.asegurar_oferta(codigo, anio, semestre)
@@ -167,7 +189,7 @@ class Generador:
                 "fecha_nacimiento": C.ISODate(nacimiento.isoformat()),
                 "genero": self.rnd.choice(self.generos),
                 "direccion": f"{DIRECCIONES.get(persona['franquicia'], 'Fondo de Bikini')}",
-                "correo": f"{slug(nombre)}@{DOMINIO_CORREO}",
+                "correo": f"{C.slug(nombre)}@{DOMINIO_CORREO}",
                 "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
             },
             "datos_academicos": {
@@ -197,7 +219,7 @@ class Generador:
 
 
 def main():
-    sys.stdout.reconfigure(encoding="utf-8")
+    C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--n", type=int, default=1, help="Cantidad de alumnos a generar. Por defecto: 1.")
     ap.add_argument("--carrera", help="Código de carrera (INF, BIO, ...). Por defecto: aleatoria.")
@@ -207,7 +229,7 @@ def main():
     ap.add_argument("--seed", type=int, help="Semilla aleatoria, para reproducir el mismo resultado.")
     ap.add_argument("--aplicar", action="store_true", help="Escribe los alumnos en Alumnos.js.")
     ap.add_argument("--cargar", action="store_true", help="Además inserta los alumnos en MongoDB (requiere --aplicar).")
-    ap.add_argument("--db", default="university", help="Base de destino si usas --cargar.")
+    C.agregar_args_db(ap)
     args = ap.parse_args()
 
     gen = Generador(args)
@@ -233,27 +255,23 @@ def main():
         print("\n[SIMULACIÓN] No se escribió nada. Usa --aplicar para guardar en Alumnos.js.")
         return
 
-    C.escribir_js(C.DIR_JS / "Alumnos.js", gen.alumnos + nuevos, gen.pre, gen.post,
+    C.escribir_coleccion("students", gen.alumnos + nuevos, gen.pre, gen.post,
                   lambda d: d["datos_personales"]["nombre"])
-    C.escribir_js(C.DIR_JS / "Inscripciones.js", gen.inscripciones + inscripciones_nuevas,
+    C.escribir_coleccion("enrollments", gen.inscripciones + inscripciones_nuevas,
                   gen.pre_i, gen.post_i, lambda i: f"{i['rut_alumno']} - {i['id_oferta']}")
     if gen.ofertas_nuevas:
-        pre_o, post_o = "show dbs\n\nuse university\n\nshow collections\n\ndb.ofertas.insertMany(", ")\n"
-        C.escribir_js(C.DIR_JS / "Ofertas.js", list(gen.ofertas.values()), pre_o, post_o,
+        C.escribir_coleccion("offerings", list(gen.ofertas.values()), gen.pre_o, gen.post_o,
                       lambda o: o["id_oferta"])
     print(f"\nAlumnos.js actualizado: {len(gen.alumnos) + len(nuevos)} alumnos.")
     print(f"Inscripciones.js actualizado: {len(gen.inscripciones) + len(inscripciones_nuevas)} inscripciones.")
 
     if args.cargar:
-        from CargarDatos import a_bson
-        from pymongo import MongoClient
-        db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
-        db.students.insert_many([a_bson(a) for a in nuevos])
-        db.inscripciones.insert_many([a_bson(i) for i in inscripciones_nuevas])
-        if gen.ofertas_nuevas:
-            db.ofertas.insert_many([a_bson(o) for o in gen.ofertas_nuevas])
+        db = C.conectar(args.db, args.uri)
+        C.insertar(db, "students", nuevos)
+        C.insertar(db, "enrollments", inscripciones_nuevas)
+        C.insertar(db, "offerings", gen.ofertas_nuevas)
         print(f"{args.db}.students: {len(nuevos)} alumnos insertados.")
-        print(f"{args.db}.inscripciones: {len(inscripciones_nuevas)} inscripciones insertadas.")
+        print(f"{args.db}.enrollments: {len(inscripciones_nuevas)} inscripciones insertadas.")
 
 
 if __name__ == "__main__":

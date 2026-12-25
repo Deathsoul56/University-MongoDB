@@ -19,26 +19,14 @@ from collections import defaultdict
 from pathlib import Path
 
 import openpyxl
-from pymongo import MongoClient
 
 import Comun as C
 
-MONGO_URI = "mongodb://localhost:27017"
-DB_NAME = "university"
 EXCEL_DEFAULT = Path(__file__).resolve().parent.parent / "Documentacion" / "Universidad.xlsx"
-CURSOS_JS_DEFAULT = Path(__file__).resolve().parent.parent / "Base Datos" / "Cursos.js"
+CURSOS_JS_DEFAULT = C.ruta_js("courses")
 SHEET_NAME = "Facultades"
+DEPARTAMENTOS_IDIOMA = {"CHI", "ENG", "FRA", "GER", "ITA", "JAP"}
 
-
-def conectar_db():
-    try:
-        client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
-        client.admin.command("ping")
-        return client[DB_NAME]
-    except Exception as e:
-        print(f"ERROR: No se pudo conectar a MongoDB en {MONGO_URI}")
-        print(f"Detalle: {e}")
-        sys.exit(1)
 
 
 def cargar_cursos_desde_excel(ruta_excel):
@@ -70,7 +58,7 @@ def cargar_cursos_desde_excel(ruta_excel):
 
     cursos = []
     # El prefijo del código de curso ES el código del departamento (ver ESTANDARES.md).
-    dept = {d["codigo_departamento"]: d["nombre"] for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
+    dept = {d["codigo_departamento"]: d["nombre"] for d in C.leer_coleccion("departments")[0]}
     avisos = set()
     for col in range(1, max_col):
         header = ws.cell(row=5, column=col).value
@@ -119,62 +107,43 @@ def detectar_duplicados_excel(cursos):
 
 
 def detectar_referencias_rotas(db, codigos):
-    """Devuelve códigos que están referenciados en students o docentes."""
+    """Devuelve códigos que siguen referenciados en ofertas o en alguna malla de carreras."""
     rotas = []
     for codigo in sorted(codigos):
-        en_students = db.students.count_documents({"cursos.codigo": codigo})
-        en_docentes = db.docentes.count_documents({"cursos.codigo": codigo})
-        if en_students or en_docentes:
-            rotas.append((codigo, en_students, en_docentes))
+        en_ofertas = db.offerings.count_documents({"codigo_curso": codigo})
+        en_mallas = db.programs.count_documents({"malla.cursos": codigo})
+        if en_ofertas or en_mallas:
+            rotas.append((codigo, en_ofertas, en_mallas))
     return rotas
 
 
 def construir_cursos_finales(cursos_excel, actuales, default_credits=30):
-    """Combina los datos del Excel con los créditos actuales de MongoDB."""
+    """Combina los datos del Excel con los campos que el Excel no guarda (créditos,
+    electivo y pre_requisito), que se conservan desde MongoDB."""
     cursos_finales = []
     for curso_excel in cursos_excel:
         codigo = curso_excel["codigo_curso"]
+        actual = actuales.get(codigo, {})
         curso_final = dict(curso_excel)
-        if codigo in actuales and isinstance(actuales[codigo].get("creditos"), (int, float)):
-            curso_final["creditos"] = actuales[codigo]["creditos"]
-        else:
-            curso_final["creditos"] = default_credits
+        creditos = actual.get("creditos")
+        curso_final["creditos"] = creditos if isinstance(creditos, (int, float)) else default_credits
+        curso_final["electivo"] = actual.get("electivo", electivo_por_defecto(curso_excel))
+        curso_final["pre_requisito"] = actual.get("pre_requisito")
         cursos_finales.append(curso_final)
     return cursos_finales
 
 
+def electivo_por_defecto(curso):
+    """Los cursos de idioma son electivos; el resto no hasta que se marquen."""
+    return "si" if curso["departamento"] in DEPARTAMENTOS_IDIOMA else "no"
+
+
 def escribir_cursos_js(cursos, ruta_salida):
-    """Genera un archivo .js con insertMany para recrear la colección courses."""
-    ruta_salida = Path(ruta_salida)
-
-    def escapar(s):
-        return str(s).replace('\\', '\\\\').replace('"', '\\"')
-
-    lineas = [
-        "show dbs",
-        "",
-        "use university",
-        "",
-        "show collections",
-        "",
-        "db.courses.insertMany([",
-    ]
-
-    for i, c in enumerate(cursos):
-        sufijo = "," if i < len(cursos) - 1 else ""
-        lineas.append("{")
-        lineas.append(f'  "codigo_curso": "{escapar(c["codigo_curso"])}",')
-        lineas.append(f'  "nombre": "{escapar(c["nombre"])}",')
-        lineas.append(f'  "departamento": "{escapar(c["departamento"])}",')
-        lineas.append(f'  "creditos": {c["creditos"]}')
-        lineas.append("}" + sufijo)
-
-    lineas.extend([
-        "])",
-        "",
-    ])
-
-    ruta_salida.write_text("\n".join(lineas) + "\n", encoding="utf-8")
+    """Reescribe Cursos.js (insertMany de la colección courses) con el formato estándar."""
+    _, prefijo, sufijo = C.leer_js(ruta_salida)
+    campos = ("codigo_curso", "nombre", "departamento", "creditos", "electivo", "pre_requisito")
+    docs = [{k: c[k] for k in campos} for c in cursos]
+    C.escribir_js(ruta_salida, docs, prefijo, sufijo, comentar=lambda d: d["nombre"])
     print(f"Archivo JS generado: {ruta_salida}")
 
 
@@ -190,6 +159,8 @@ def preparar_cambios(db, cursos_excel, delete_missing=False, default_credits=30)
         if codigo not in actuales:
             curso_nuevo = dict(curso_excel)
             curso_nuevo["creditos"] = default_credits
+            curso_nuevo["electivo"] = electivo_por_defecto(curso_excel)
+            curso_nuevo["pre_requisito"] = None
             a_insertar.append(curso_nuevo)
         else:
             actual = actuales[codigo]
@@ -240,9 +211,9 @@ def mostrar_reporte(a_insertar, a_actualizar, a_eliminar, solo_mongodb, actuales
         rotas = detectar_referencias_rotas(db, a_eliminar)
         if rotas:
             print("\n⚠️  ADVERTENCIA: Los siguientes códigos a eliminar tienen referencias en otras colecciones:")
-            for codigo, en_students, en_docentes in rotas:
-                print(f"  {codigo}: {en_students} estudiante(s), {en_docentes} docente(s)")
-            print("Eliminarlos dejará referencias rotas en students/docentes.")
+            for codigo, en_ofertas, en_mallas in rotas:
+                print(f"  {codigo}: {en_ofertas} oferta(s), {en_mallas} malla(s) de carrera")
+            print("Eliminarlos dejará referencias rotas en ofertas/carreras.")
 
     if solo_mongodb:
         print("\n--- Cursos solo en MongoDB (no están en el Excel) ---")
@@ -355,7 +326,7 @@ def main():
     cursos_excel = cargar_cursos_desde_excel(args.excel)
     print(f"Se leyeron {len(cursos_excel)} cursos del Excel.")
 
-    db = conectar_db()
+    db = C.conectar()
 
     if args.mongo_only:
         excel_by_code = {c["codigo_curso"]: c for c in cursos_excel}

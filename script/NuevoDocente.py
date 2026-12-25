@@ -22,7 +22,6 @@ import random
 import sys
 
 import Comun as C
-from NuevoAlumno import slug
 
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
 BLOQUES = [[1, 2], [3, 4], [5, 6], [7, 8]]
@@ -32,16 +31,16 @@ class Generador:
     def __init__(self, args):
         self.rnd = random.Random(args.seed)
         self.args = args
-        self.docentes, self.pre, self.post = C.leer_js(C.DIR_JS / "Docentes.js")
-        self.ofertas_existentes, self.pre_o, self.post_o = C.leer_js(C.DIR_JS / "Ofertas.js")
+        self.docentes, self.pre, self.post = C.leer_coleccion("teachers")
+        self.ofertas_existentes, self.pre_o, self.post_o = C.leer_coleccion("offerings")
         self.ofertas_por_docente = {}
-        alumnos, _, _ = C.leer_js(C.DIR_JS / "Alumnos.js")
-        funcionarios, _, _ = C.leer_js(C.DIR_JS / "Funcionarios.js")
+        alumnos, _, _ = C.leer_coleccion("students")
+        funcionarios, _, _ = C.leer_coleccion("staff")
         self.ruts_usados = ({d["rut"] for d in self.docentes} | {a["rut"] for a in alumnos}
                             | {f["rut"] for f in funcionarios})
         self.nombres_usados = {d["datos_personales"]["nombre"] for d in self.docentes}
-        self.cursos = C.leer_js(C.DIR_JS / "Cursos.js")[0]
-        self.departamentos = {d["codigo_departamento"]: d["nombre"] for d in C.leer_js(C.DIR_JS / "Departamentos.js")[0]}
+        self.cursos = C.leer_coleccion("courses")[0]
+        self.departamentos = {d["codigo_departamento"]: d["nombre"] for d in C.leer_coleccion("departments")[0]}
         self.categorias = C.catalogo("categorias_docente")
         self.dedicaciones = C.catalogo("dedicaciones")
         self.modalidades = C.catalogo("modalidades")
@@ -63,7 +62,7 @@ class Generador:
                 "nombre": nombre,
                 "fecha_nacimiento": C.ISODate(f"{self.rnd.randint(1950, 1985)}-"
                                               f"{self.rnd.randint(1, 12):02d}-{self.rnd.randint(1, 28):02d}"),
-                "correo": f"{slug(nombre)}@universidad.cl",
+                "correo": f"{C.slug(nombre)}@universidad.cl",
                 "telefono": f"9{self.rnd.randint(10000000, 99999999)}",
                 "direccion": f"Departamento de {nombre_departamento}",
             },
@@ -167,7 +166,7 @@ class Generador:
 
 
 def main():
-    sys.stdout.reconfigure(encoding="utf-8")
+    C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--n", type=int, default=1, help="Cantidad de docentes. Por defecto: 1.")
     ap.add_argument("--tipo", choices=["cientifico", "ficticio"], help="Filtra el pool de nombres.")
@@ -179,7 +178,7 @@ def main():
     ap.add_argument("--seed", type=int, help="Semilla aleatoria.")
     ap.add_argument("--aplicar", action="store_true", help="Escribe los docentes en Docentes.js.")
     ap.add_argument("--cargar", action="store_true", help="Además inserta en MongoDB (requiere --aplicar).")
-    ap.add_argument("--db", default="university", help="Base de destino si usas --cargar.")
+    C.agregar_args_db(ap)
     args = ap.parse_args()
 
     gen = Generador(args)
@@ -196,21 +195,19 @@ def main():
         return
 
     ofertas_nuevas = [o for d in nuevos for o in gen.ofertas_por_docente[d["rut"]]]
-    C.escribir_js(C.DIR_JS / "Docentes.js", gen.docentes + nuevos, gen.pre, gen.post,
+    C.escribir_coleccion("teachers", gen.docentes + nuevos, gen.pre, gen.post,
                   lambda d: d["datos_personales"]["nombre"])
-    C.escribir_js(C.DIR_JS / "Ofertas.js", gen.ofertas_existentes + ofertas_nuevas,
+    C.escribir_coleccion("offerings", gen.ofertas_existentes + ofertas_nuevas,
                   gen.pre_o, gen.post_o, lambda o: o["id_oferta"])
     print(f"\nDocentes.js actualizado: {len(gen.docentes) + len(nuevos)} docentes.")
     print(f"Ofertas.js actualizado: {len(gen.ofertas_existentes) + len(ofertas_nuevas)} ofertas.")
 
     if args.cargar:
-        from CargarDatos import a_bson
-        from pymongo import MongoClient
-        db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
-        db.docentes.insert_many([a_bson(d) for d in nuevos])
-        db.ofertas.insert_many([a_bson(o) for o in ofertas_nuevas])
-        print(f"{args.db}.docentes: {len(nuevos)} docentes insertados.")
-        print(f"{args.db}.ofertas: {len(ofertas_nuevas)} ofertas insertadas.")
+        db = C.conectar(args.db, args.uri)
+        C.insertar(db, "teachers", nuevos)
+        C.insertar(db, "offerings", ofertas_nuevas)
+        print(f"{args.db}.teachers: {len(nuevos)} docentes insertados.")
+        print(f"{args.db}.offerings: {len(ofertas_nuevas)} ofertas insertadas.")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 // Plantilla de UNA inscripcion (alumno + oferta), en el estandar de
 // Documentacion/ESTANDARES.md. Las notas referencian las evaluaciones de la oferta.
 // promedio y estado son derivados: se recalculan con RecalcularPromedios.py --rut RUT.
-// OJO: termina con deleteMany({}). Borra esa linea si solo quieres insertar.
+// Solo inserta: no vacia la coleccion (a diferencia de Alumnos.js, Docentes.js, etc.).
 
 show dbs
 
@@ -9,7 +9,7 @@ use university
 
 show collections
 
-db.inscripciones.insertMany([
+db.enrollments.insertMany([
     {
         "rut_alumno": "16483921-4",
         "id_oferta": "MAT103-2022-1-3",

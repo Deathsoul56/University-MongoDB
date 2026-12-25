@@ -1,7 +1,7 @@
 """
 Recalcula el promedio ponderado de las inscripciones y los datos derivados de los alumnos.
 
-Para cada inscripción usa el esquema de evaluación de su oferta (`ofertas.evaluacion`, cuyas
+Para cada inscripción usa el esquema de evaluación de su oferta (`offerings.evaluacion`, cuyas
 ponderaciones suman 1), calcula el promedio y deriva el estado: Cursando si faltan notas,
 Aprobado si el promedio es >= 4.0 y Reprobado si no.
 
@@ -18,7 +18,6 @@ Es idempotente e incremental: con --rut solo procesa ese alumno. Úsalo después
 """
 
 import argparse
-import sys
 
 import Comun as C
 
@@ -61,19 +60,19 @@ def recalcular(alumnos, inscripciones, ofertas, creditos, rut=None):
 
 
 def main():
-    sys.stdout.reconfigure(encoding="utf-8")
+    C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--rut", help="Solo recalcula este alumno (incremental).")
     ap.add_argument("--aplicar", action="store_true", help="Escribe los cambios en los .js.")
     ap.add_argument("--cargar", action="store_true", help="Además actualiza MongoDB (requiere --aplicar).")
-    ap.add_argument("--db", default="university")
+    C.agregar_args_db(ap)
     ap.add_argument("--detalle", action="store_true")
     args = ap.parse_args()
 
-    alumnos, pre_a, post_a = C.leer_js(C.DIR_JS / "Alumnos.js")
-    inscripciones, pre_i, post_i = C.leer_js(C.DIR_JS / "Inscripciones.js")
-    ofertas = {o["id_oferta"]: o for o in C.leer_js(C.DIR_JS / "Ofertas.js")[0]}
-    creditos = {c["codigo_curso"]: c["creditos"] for c in C.leer_js(C.DIR_JS / "Cursos.js")[0]}
+    alumnos, pre_a, post_a = C.leer_coleccion("students")
+    inscripciones, pre_i, post_i = C.leer_coleccion("enrollments")
+    ofertas = {o["id_oferta"]: o for o in C.leer_coleccion("offerings")[0]}
+    creditos = {c["codigo_curso"]: c["creditos"] for c in C.leer_coleccion("courses")[0]}
 
     cambios = recalcular(alumnos, inscripciones, ofertas, creditos, rut=args.rut)
     print(f"{len(cambios)} cambios" + (f" para el RUT {args.rut}" if args.rut else
@@ -91,21 +90,22 @@ def main():
         print("\nNo había nada que actualizar.")
         return
 
-    C.escribir_js(C.DIR_JS / "Inscripciones.js", inscripciones, pre_i, post_i,
+    C.escribir_coleccion("enrollments", inscripciones, pre_i, post_i,
                   lambda i: f"{i['rut_alumno']} - {i['id_oferta']}")
-    C.escribir_js(C.DIR_JS / "Alumnos.js", alumnos, pre_a, post_a, lambda d: d["datos_personales"]["nombre"])
+    C.escribir_coleccion("students", alumnos, pre_a, post_a, lambda d: d["datos_personales"]["nombre"])
     print("\nInscripciones.js y Alumnos.js actualizados.")
 
     if args.cargar:
-        from pymongo import MongoClient
-        db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
+        db = C.conectar(args.db, args.uri)
+        cambiadas = {(c["rut"], c["id_oferta"]) for c in cambios}
+        ruts_cambiados = {c["rut"] for c in cambios}
         for i in inscripciones:
-            if any(c["rut"] == i["rut_alumno"] and c["id_oferta"] == i["id_oferta"] for c in cambios):
-                db.inscripciones.update_one(
+            if (i["rut_alumno"], i["id_oferta"]) in cambiadas:
+                db.enrollments.update_one(
                     {"rut_alumno": i["rut_alumno"], "id_oferta": i["id_oferta"]},
                     {"$set": {"promedio": i["promedio"], "estado": i["estado"]}})
         for a in alumnos:
-            if any(c["rut"] == a["rut"] for c in cambios):
+            if a["rut"] in ruts_cambiados:
                 db.students.update_one({"rut": a["rut"]}, {"$set": {
                     "datos_academicos.pga": a["datos_academicos"]["pga"],
                     "datos_academicos.creditos_aprobados": a["datos_academicos"]["creditos_aprobados"]}})

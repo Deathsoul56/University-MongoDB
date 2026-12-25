@@ -14,9 +14,6 @@ Es idempotente: se puede ejecutar varias veces.
 """
 
 import argparse
-import sys
-
-from pymongo import MongoClient
 
 import Comun as C
 
@@ -86,7 +83,7 @@ def esquemas(cat):
                 "fraternidad": enum("fraternidades"),
             }),
         }, con_id=True),
-        "docentes": obj({
+        "teachers": obj({
             "rut": {"bsonType": "string", "pattern": RUT},
             "datos_personales": personas_academicas(cat, genero_requerido=False),
             "datos_academicos": obj({
@@ -113,13 +110,16 @@ def esquemas(cat):
             "nombre": {"bsonType": "string"},
             "departamento": {"bsonType": "string"},
             "creditos": {"bsonType": "number", "minimum": 1},
+            "electivo": {"enum": ["si", "no"]},
+            "pre_requisito": {"bsonType": ["null", "array"],
+                              "items": {"bsonType": "string", "pattern": "^[A-Z]+[0-9]{3,}$"}},
         }, con_id=True),
-        "departamentos": obj({
+        "departments": obj({
             "codigo_departamento": {"bsonType": "string"},
             "nombre": {"bsonType": "string"},
             "facultad": {"bsonType": "string"},
         }, con_id=True),
-        "carreras": obj({
+        "programs": obj({
             "codigo_carrera": {"bsonType": "string"},
             "nombre": {"bsonType": "string"},
             "duracion_semestres": {"bsonType": "int", "minimum": 1},
@@ -130,7 +130,7 @@ def esquemas(cat):
             })},
             "fuente_malla": {"bsonType": "string"},
         }, requeridos=["codigo_carrera", "nombre", "duracion_semestres", "creditos_totales", "malla"], con_id=True),
-        "ofertas": obj({
+        "offerings": obj({
             "id_oferta": {"bsonType": "string"},
             "codigo_curso": {"bsonType": "string"},
             "anio": {"bsonType": "int"},
@@ -147,7 +147,7 @@ def esquemas(cat):
                 "bloque_horario": {"bsonType": "array", "items": {"bsonType": "int"}},
             })},
         }, con_id=True),
-        "inscripciones": obj({
+        "enrollments": obj({
             "rut_alumno": {"bsonType": "string", "pattern": RUT},
             "id_oferta": {"bsonType": "string"},
             "notas": {"bsonType": ["null", "array"], "items": obj({
@@ -157,7 +157,7 @@ def esquemas(cat):
             "promedio": {"bsonType": ["null", "number"], "minimum": 1.0, "maximum": 7.0},
             "estado": enum("estados_curso", nulo=False),
         }, con_id=True),
-        "funcionarios": obj({
+        "staff": obj({
             "rut": {"bsonType": "string", "pattern": RUT},
             "datos_personales": personas_academicas(cat),
             "datos_laborales": obj({
@@ -180,31 +180,28 @@ def esquemas(cat):
 
 INDICES = {
     "students": [([("rut", 1)], {"unique": True}), ([("datos_academicos.codigo_carrera", 1)], {})],
-    "docentes": [([("rut", 1)], {"unique": True})],
+    "teachers": [([("rut", 1)], {"unique": True})],
     "courses": [([("codigo_curso", 1)], {"unique": True}), ([("departamento", 1)], {})],
-    "departamentos": [([("codigo_departamento", 1)], {"unique": True})],
-    "carreras": [([("codigo_carrera", 1)], {"unique": True})],
-    "ofertas": [([("id_oferta", 1)], {"unique": True}), ([("codigo_curso", 1)], {}),
+    "departments": [([("codigo_departamento", 1)], {"unique": True})],
+    "programs": [([("codigo_carrera", 1)], {"unique": True})],
+    "offerings": [([("id_oferta", 1)], {"unique": True}), ([("codigo_curso", 1)], {}),
                 ([("rut_docentes", 1)], {}), ([("codigo_curso", 1), ("anio", 1), ("semestre", 1)], {})],
-    "inscripciones": [([("rut_alumno", 1), ("id_oferta", 1)], {"unique": True}),
+    "enrollments": [([("rut_alumno", 1), ("id_oferta", 1)], {"unique": True}),
                       ([("id_oferta", 1)], {}), ([("rut_alumno", 1)], {}), ([("estado", 1)], {})],
-    "funcionarios": [([("rut", 1)], {"unique": True})],
+    "staff": [([("rut", 1)], {"unique": True})],
 }
 
 
 def main():
-    sys.stdout.reconfigure(encoding="utf-8")
+    C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--db", default="university_test")
+    C.agregar_args_db(ap, db_por_defecto="university_test")
     ap.add_argument("--yes", action="store_true", help="Confirma aplicar sobre la base `university`.")
     args = ap.parse_args()
-    if args.db == "university" and not args.yes:
-        sys.exit("Para aplicar sobre `university` repite con --yes. Por defecto usa university_test.")
+    C.exigir_confirmacion(args.db, args.yes, "aplica validadores e índices sobre")
 
-    db = MongoClient("mongodb://localhost:27017", serverSelectionTimeoutMS=5000)[args.db]
-    cat = {n: C.catalogo(n) for n in ("generos", "estados_alumno", "estados_curso", "becas", "fraternidades",
-                                      "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias",
-                                      "cargos_funcionario", "tipos_contrato")}
+    db = C.conectar(args.db, args.uri)
+    cat = C.cargar_catalogos()
     esquemas_definicion = esquemas(cat)
     for col, esquema in esquemas_definicion.items():
         db.command({"collMod": col, "validator": {"$jsonSchema": esquema},

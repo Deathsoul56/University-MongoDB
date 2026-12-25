@@ -2,7 +2,7 @@
 // Uso: copia este archivo, edita los datos y ejecutalo con mongosh.
 //   - RUT: toma uno libre de rut.csv (formato 12345678-K, digito verificador valido).
 //   - Valores (genero, estado, beca, fraternidad, deportes): solo los de Catalogos/*.csv.
-//   - cursos: solo codigo + anio, semestre, seccion, estado. Nada de nombre ni creditos.
+//   - Los cursos del alumno NO van aqui: se agregan como documentos en `enrollments` (ver Plantillas/Inscripcion.js).
 // OJO: al igual que Alumnos.js, termina con db.students.deleteMany({}), que vacia la coleccion.
 // Si solo quieres agregar este alumno, borra esa ultima linea antes de ejecutar.
 

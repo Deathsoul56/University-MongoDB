@@ -2,7 +2,7 @@
 // NIVEL 4 - JOINS CON $lookup
 // ============================================================
 // Objetivo: combinar colecciones. En este modelo las entidades estan separadas
-// (students, docentes, courses, ofertas, inscripciones, carreras, departamentos)
+// (students, teachers, courses, offerings, enrollments, programs, departments)
 // y se relacionan por codigos, no por datos copiados.
 // Conceptos: $lookup (localField/foreignField), $lookup con let + pipeline,
 //            $unwind y $arrayElemAt sobre el resultado, joins encadenados,
@@ -14,14 +14,14 @@
 // Ejecutar: mongosh < "Consultas/04_Joins.js"
 //
 // Mapa de relaciones (clave -> clave):
-//   students.datos_academicos.codigo_carrera -> carreras.codigo_carrera
-//   carreras.codigo_carrera                  -> departamentos.codigo_departamento
-//   courses.departamento                     -> departamentos.codigo_departamento
-//   docentes.datos_academicos.departamento   -> departamentos.codigo_departamento
-//   ofertas.codigo_curso                     -> courses.codigo_curso
-//   ofertas.rut_docentes (array)             -> docentes.rut
-//   inscripciones.id_oferta                  -> ofertas.id_oferta
-//   inscripciones.rut_alumno                 -> students.rut
+//   students.datos_academicos.codigo_carrera -> programs.codigo_carrera
+//   programs.codigo_carrera                  -> departments.codigo_departamento
+//   courses.departamento                     -> departments.codigo_departamento
+//   teachers.datos_academicos.departamento   -> departments.codigo_departamento
+//   offerings.codigo_curso                   -> courses.codigo_curso
+//   offerings.rut_docentes (array)           -> teachers.rut
+//   enrollments.id_oferta                    -> offerings.id_oferta
+//   enrollments.rut_alumno                   -> students.rut
 //
 // Buenas practicas:
 //  - $lookup siempre devuelve un ARRAY en el campo "as" (vacio si no hay coincidencia).
@@ -41,7 +41,7 @@ use university
 
 // 4.1 - Cada alumno con el nombre de su carrera ($lookup + $unwind)
 db.students.aggregate([
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
   { $project: { _id: 0, alumno: "$datos_personales.nombre", carrera: "$carrera.nombre" } },
   { $limit: 10 }
@@ -49,14 +49,14 @@ db.students.aggregate([
 
 // 4.2 - Lo que devuelve $lookup sin $unwind: "carrera" es un ARRAY con los documentos que coinciden
 db.students.aggregate([
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $project: { _id: 0, alumno: "$datos_personales.nombre", carrera: { codigo_carrera: 1, nombre: 1 } } },
   { $limit: 3 }
 ])
 
 // 4.3 - Alternativa a $unwind: tomar el primer elemento con $arrayElemAt (no elimina alumnos sin coincidencia)
 db.students.aggregate([
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $set: { carrera: { $arrayElemAt: ["$carrera", 0] } } },
   { $project: { _id: 0, alumno: "$datos_personales.nombre", carrera: "$carrera.nombre", duracion: "$carrera.duracion_semestres" } },
   { $limit: 10 }
@@ -64,22 +64,22 @@ db.students.aggregate([
 
 // 4.4 - Cada curso con su departamento y su facultad
 db.courses.aggregate([
-  { $lookup: { from: "departamentos", localField: "departamento", foreignField: "codigo_departamento", as: "dep" } },
+  { $lookup: { from: "departments", localField: "departamento", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
   { $project: { _id: 0, codigo_curso: 1, curso: "$nombre", departamento: "$dep.nombre", facultad: "$dep.facultad" } },
   { $limit: 10 }
 ])
 
 // 4.5 - Cada docente con su departamento y su facultad
-db.docentes.aggregate([
-  { $lookup: { from: "departamentos", localField: "datos_academicos.departamento", foreignField: "codigo_departamento", as: "dep" } },
+db.teachers.aggregate([
+  { $lookup: { from: "departments", localField: "datos_academicos.departamento", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
   { $project: { _id: 0, docente: "$datos_personales.nombre", departamento: "$dep.nombre", facultad: "$dep.facultad" } },
   { $limit: 10 }
 ])
 
 // 4.6 - Cada oferta con el nombre del curso que dicta
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $lookup: { from: "courses", localField: "codigo_curso", foreignField: "codigo_curso", as: "curso" } },
   { $unwind: "$curso" },
   { $project: { _id: 0, id_oferta: 1, curso: "$curso.nombre", creditos: "$curso.creditos", modalidad: 1 } },
@@ -87,8 +87,8 @@ db.ofertas.aggregate([
 ])
 
 // 4.7 - Cada inscripcion con los datos de su oferta
-db.inscripciones.aggregate([
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+db.enrollments.aggregate([
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $project: { _id: 0, rut_alumno: 1, id_oferta: 1, anio: "$oferta.anio", semestre: "$oferta.semestre", modalidad: "$oferta.modalidad", promedio: 1, estado: 1 } },
   { $limit: 5 }
@@ -96,8 +96,8 @@ db.inscripciones.aggregate([
 
 // 4.8 - Ofertas con los nombres de sus docentes: localField es un ARRAY (rut_docentes) y
 //       $lookup trae todos los docentes cuyo rut este en esa lista
-db.ofertas.aggregate([
-  { $lookup: { from: "docentes", localField: "rut_docentes", foreignField: "rut", as: "docentes" } },
+db.offerings.aggregate([
+  { $lookup: { from: "teachers", localField: "rut_docentes", foreignField: "rut", as: "docentes" } },
   { $project: { _id: 0, id_oferta: 1, docentes: "$docentes.datos_personales.nombre" } },
   { $limit: 5 }
 ])
@@ -112,7 +112,7 @@ db.ofertas.aggregate([
 db.students.aggregate([
   { $group: { _id: "$datos_academicos.codigo_carrera", alumnos: { $sum: 1 }, creditos_promedio: { $avg: "$datos_academicos.creditos_aprobados" }, pga_promedio: { $avg: "$datos_academicos.pga" } } },
   { $sort: { alumnos: -1 } },
-  { $lookup: { from: "carreras", localField: "_id", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "_id", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
   { $project: { _id: 0, codigo_carrera: "$_id", carrera: "$carrera.nombre", alumnos: 1, creditos_promedio: { $round: ["$creditos_promedio", 1] }, pga_promedio: { $round: ["$pga_promedio", 2] } } }
 ])
@@ -121,7 +121,7 @@ db.students.aggregate([
 //        (la facultad vive en otra coleccion)
 db.students.aggregate([
   { $group: { _id: "$datos_academicos.codigo_carrera", alumnos: { $sum: 1 } } },
-  { $lookup: { from: "departamentos", localField: "_id", foreignField: "codigo_departamento", as: "dep" } },
+  { $lookup: { from: "departments", localField: "_id", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
   { $group: { _id: "$dep.facultad", alumnos: { $sum: "$alumnos" } } },
   { $sort: { alumnos: -1 } }
@@ -130,16 +130,16 @@ db.students.aggregate([
 // 4.11 - Cursos por facultad: aqui se UNE PRIMERO porque la clave de agrupacion (facultad)
 //        solo existe en la otra coleccion
 db.courses.aggregate([
-  { $lookup: { from: "departamentos", localField: "departamento", foreignField: "codigo_departamento", as: "dep" } },
+  { $lookup: { from: "departments", localField: "departamento", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
   { $group: { _id: "$dep.facultad", cursos: { $sum: 1 } } },
   { $sort: { cursos: -1 } }
 ])
 
 // 4.12 - Cursos con mayor tasa de reprobacion (al menos 10 notas finales).   [antes: Consultas.js n.2]
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: "$oferta.codigo_curso", aprobados: { $sum: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } }, reprobados: { $sum: { $cond: [{ $eq: ["$estado", "Reprobado"] }, 1, 0] } } } },
   { $match: { reprobados: { $gt: 0 }, $expr: { $gte: [{ $add: ["$aprobados", "$reprobados"] }, 10] } } },
@@ -151,9 +151,9 @@ db.inscripciones.aggregate([
 ])
 
 // 4.13 - Aprobacion segun la modalidad de la oferta (Presencial, Virtual, Hibrida...)
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: "$oferta.modalidad", cerradas: { $sum: 1 }, aprobadas: { $sum: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } } } },
   { $project: { cerradas: 1, tasa_aprobacion: { $round: [{ $divide: ["$aprobadas", "$cerradas"] }, 3] } } },
@@ -161,14 +161,14 @@ db.inscripciones.aggregate([
 ])
 
 // 4.14 - Promedio de notas por facultad del curso: cuatro colecciones encadenadas
-//        inscripciones -> ofertas -> courses -> departamentos
-db.inscripciones.aggregate([
+//        enrollments -> offerings -> courses -> departments
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $lookup: { from: "courses", localField: "oferta.codigo_curso", foreignField: "codigo_curso", as: "curso" } },
   { $unwind: "$curso" },
-  { $lookup: { from: "departamentos", localField: "curso.departamento", foreignField: "codigo_departamento", as: "dep" } },
+  { $lookup: { from: "departments", localField: "curso.departamento", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
   { $group: { _id: "$dep.facultad", inscripciones: { $sum: 1 }, promedio: { $avg: "$promedio" } } },
   { $project: { inscripciones: 1, promedio: { $round: ["$promedio", 2] } } },
@@ -176,8 +176,8 @@ db.inscripciones.aggregate([
 ])
 
 // 4.15 - Resultados por periodo (anio-semestre): aprobados, reprobados y en curso
-db.inscripciones.aggregate([
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+db.enrollments.aggregate([
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: { anio: "$oferta.anio", semestre: "$oferta.semestre" },
       aprobadas: { $sum: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } },
@@ -191,35 +191,35 @@ db.inscripciones.aggregate([
 // ============================================================
 
 // 4.16 - Historial de un alumno con curso, docente(s), nota y estado.   [antes: Consultas.js n.6]
-//        inscripciones -> ofertas -> courses y ofertas -> docentes
-db.inscripciones.aggregate([
+//        enrollments -> offerings -> courses y offerings -> teachers
+db.enrollments.aggregate([
   { $match: { rut_alumno: "16483921-4" } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $lookup: { from: "courses", localField: "oferta.codigo_curso", foreignField: "codigo_curso", as: "curso" } },
   { $unwind: "$curso" },
-  { $lookup: { from: "docentes", localField: "oferta.rut_docentes", foreignField: "rut", as: "docentes" } },
+  { $lookup: { from: "teachers", localField: "oferta.rut_docentes", foreignField: "rut", as: "docentes" } },
   { $sort: { "oferta.anio": 1, "oferta.semestre": 1, "oferta.codigo_curso": 1 } },
   { $project: { _id: 0, periodo: { $concat: [{ $toString: "$oferta.anio" }, "-", { $toString: "$oferta.semestre" }] }, curso: "$curso.nombre", seccion: "$oferta.seccion", docentes: "$docentes.datos_personales.nombre", promedio: 1, estado: 1 } }
 ])
 
 // 4.17 - Que docentes le hicieron clase a un alumno y en cuantos cursos
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { rut_alumno: "16483921-4" } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $unwind: "$oferta.rut_docentes" },
   { $group: { _id: "$oferta.rut_docentes", cursos: { $sum: 1 } } },
-  { $lookup: { from: "docentes", localField: "_id", foreignField: "rut", as: "docente" } },
+  { $lookup: { from: "teachers", localField: "_id", foreignField: "rut", as: "docente" } },
   { $unwind: "$docente" },
   { $project: { _id: 0, docente: "$docente.datos_personales.nombre", cursos: 1 } },
   { $sort: { cursos: -1 } }
 ])
 
 // 4.18 - A que alumnos les hizo clase un docente (los 10 que mas cursos tomaron con el)
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $match: { rut_docentes: "9157739-9" } },
-  { $lookup: { from: "inscripciones", localField: "id_oferta", foreignField: "id_oferta", as: "inscripcion" } },
+  { $lookup: { from: "enrollments", localField: "id_oferta", foreignField: "id_oferta", as: "inscripcion" } },
   { $unwind: "$inscripcion" },
   { $group: { _id: "$inscripcion.rut_alumno", cursos_con_el_docente: { $sum: 1 } } },
   { $sort: { cursos_con_el_docente: -1, _id: 1 } },
@@ -230,7 +230,7 @@ db.ofertas.aggregate([
 ])
 
 // 4.19 - Acta de notas de una oferta: los alumnos inscritos, con su detalle de notas
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { id_oferta: "MAT103-2022-1-3" } },
   { $lookup: { from: "students", localField: "rut_alumno", foreignField: "rut", as: "alumno" } },
   { $unwind: "$alumno" },
@@ -239,11 +239,11 @@ db.inscripciones.aggregate([
 ])
 
 // 4.20 - Resumen de una oferta en un solo documento: curso, docentes, inscritos, aprobados y promedio
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $match: { id_oferta: "MAT103-2022-1-3" } },
   { $lookup: { from: "courses", localField: "codigo_curso", foreignField: "codigo_curso", as: "curso" } },
-  { $lookup: { from: "docentes", localField: "rut_docentes", foreignField: "rut", as: "docentes" } },
-  { $lookup: { from: "inscripciones", localField: "id_oferta", foreignField: "id_oferta", as: "inscripciones" } },
+  { $lookup: { from: "teachers", localField: "rut_docentes", foreignField: "rut", as: "docentes" } },
+  { $lookup: { from: "enrollments", localField: "id_oferta", foreignField: "id_oferta", as: "inscripciones" } },
   { $project: { _id: 0, id_oferta: 1, curso: { $arrayElemAt: ["$curso.nombre", 0] }, docentes: "$docentes.datos_personales.nombre", modalidad: 1,
       inscritos: { $size: "$inscripciones" },
       aprobados: { $size: { $filter: { input: "$inscripciones", as: "i", cond: { $eq: ["$$i.estado", "Aprobado"] } } } },
@@ -258,16 +258,16 @@ db.ofertas.aggregate([
 // Con $expr + $eq sobre un campo indexado el join sigue usando el indice.
 
 // 4.21 - Docentes con su cantidad de ofertas: localField contra un foreignField que es array
-db.docentes.aggregate([
-  { $lookup: { from: "ofertas", localField: "rut", foreignField: "rut_docentes", as: "ofertas" } },
+db.teachers.aggregate([
+  { $lookup: { from: "offerings", localField: "rut", foreignField: "rut_docentes", as: "ofertas" } },
   { $project: { _id: 0, docente: "$datos_personales.nombre", ofertas: { $size: "$ofertas" } } },
   { $sort: { ofertas: -1 } },
   { $limit: 5 }
 ])
 
 // 4.22 - Lo mismo con let + pipeline: el conteo se hace dentro del join y no se traen las ofertas
-db.docentes.aggregate([
-  { $lookup: { from: "ofertas", let: { rut_docente: "$rut" }, pipeline: [
+db.teachers.aggregate([
+  { $lookup: { from: "offerings", let: { rut_docente: "$rut" }, pipeline: [
       { $match: { $expr: { $in: ["$$rut_docente", "$rut_docentes"] } } },
       { $count: "total" }
   ], as: "carga" } },
@@ -278,7 +278,7 @@ db.docentes.aggregate([
 
 // 4.23 - Los 5 alumnos con mas cursos aprobados (solo se cuentan las inscripciones aprobadas)
 db.students.aggregate([
-  { $lookup: { from: "inscripciones", let: { rut_alumno: "$rut" }, pipeline: [
+  { $lookup: { from: "enrollments", let: { rut_alumno: "$rut" }, pipeline: [
       { $match: { $expr: { $and: [{ $eq: ["$rut_alumno", "$$rut_alumno"] }, { $eq: ["$estado", "Aprobado"] }] } } },
       { $count: "total" }
   ], as: "aprobadas" } },
@@ -289,7 +289,7 @@ db.students.aggregate([
 
 // 4.24 - La mejor nota final de cada alumno (sort + limit DENTRO del join); se muestran las 5 mas altas
 db.students.aggregate([
-  { $lookup: { from: "inscripciones", let: { rut_alumno: "$rut" }, pipeline: [
+  { $lookup: { from: "enrollments", let: { rut_alumno: "$rut" }, pipeline: [
       { $match: { $expr: { $and: [{ $eq: ["$rut_alumno", "$$rut_alumno"] }, { $eq: ["$estado", "Aprobado"] }] } } },
       { $sort: { promedio: -1 } },
       { $limit: 1 },
@@ -302,7 +302,7 @@ db.students.aggregate([
 ])
 
 // 4.25 - Join con una condicion extra: cada carrera con sus alumnos de PGA 5.0 o mas
-db.carreras.aggregate([
+db.programs.aggregate([
   { $lookup: { from: "students", let: { codigo: "$codigo_carrera" }, pipeline: [
       { $match: { $expr: { $and: [{ $eq: ["$datos_academicos.codigo_carrera", "$$codigo"] }, { $gte: ["$datos_academicos.pga", 5.0] }] } } },
       { $project: { _id: 0, nombre: "$datos_personales.nombre", pga: "$datos_academicos.pga" } }
@@ -313,8 +313,8 @@ db.carreras.aggregate([
 ])
 
 // 4.26 - Self-join: una coleccion unida consigo misma. Cuantos colegas tiene cada docente en su departamento
-db.docentes.aggregate([
-  { $lookup: { from: "docentes", localField: "datos_academicos.departamento", foreignField: "datos_academicos.departamento", as: "mismo_departamento" } },
+db.teachers.aggregate([
+  { $lookup: { from: "teachers", localField: "datos_academicos.departamento", foreignField: "datos_academicos.departamento", as: "mismo_departamento" } },
   { $project: { _id: 0, docente: "$datos_personales.nombre", departamento: "$datos_academicos.departamento", colegas: { $subtract: [{ $size: "$mismo_departamento" }, 1] } } },
   { $sort: { colegas: -1, docente: 1 } },
   { $limit: 5 }
@@ -323,10 +323,10 @@ db.docentes.aggregate([
 // ============================================================
 // E. LA MALLA CURRICULAR: ARRAYS ANIDADOS + JOIN
 // ============================================================
-// carreras.malla es un array de semestres y cada semestre tiene un array de codigos de curso.
+// programs.malla es un array de semestres y cada semestre tiene un array de codigos de curso.
 
 // 4.27 - La malla de Ingenieria Civil Informatica con el nombre de cada curso, por semestre
-db.carreras.aggregate([
+db.programs.aggregate([
   { $match: { codigo_carrera: "INF" } },
   { $unwind: "$malla" },
   { $unwind: "$malla.cursos" },
@@ -337,7 +337,7 @@ db.carreras.aggregate([
 ])
 
 // 4.28 - Cursos y creditos de cada semestre de esa misma malla (carga academica semestral)
-db.carreras.aggregate([
+db.programs.aggregate([
   { $match: { codigo_carrera: "INF" } },
   { $unwind: "$malla" },
   { $unwind: "$malla.cursos" },
@@ -349,7 +349,7 @@ db.carreras.aggregate([
 
 // 4.29 - Los 5 alumnos con mayor avance en su carrera (creditos aprobados / creditos de la carrera).   [antes: Consultas.js n.9]
 db.students.aggregate([
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
   { $project: { _id: 0, alumno: "$datos_personales.nombre", carrera: "$carrera.nombre", creditos_aprobados: "$datos_academicos.creditos_aprobados", creditos_totales: "$carrera.creditos_totales",
       avance: { $round: [{ $divide: ["$datos_academicos.creditos_aprobados", "$carrera.creditos_totales"] }, 3] } } },
@@ -358,14 +358,14 @@ db.students.aggregate([
 ])
 
 // 4.30 - Que cursos de su malla le faltan por aprobar a un alumno (diferencia de conjuntos).
-//        Une students -> carreras (la malla) y students -> inscripciones -> ofertas (lo aprobado)
+//        Une students -> programs (la malla) y students -> enrollments -> offerings (lo aprobado)
 db.students.aggregate([
   { $match: { rut: "16483921-4" } },
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
-  { $lookup: { from: "inscripciones", let: { rut_alumno: "$rut" }, pipeline: [
+  { $lookup: { from: "enrollments", let: { rut_alumno: "$rut" }, pipeline: [
       { $match: { $expr: { $and: [{ $eq: ["$rut_alumno", "$$rut_alumno"] }, { $eq: ["$estado", "Aprobado"] }] } } },
-      { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+      { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
       { $unwind: "$oferta" },
       { $project: { _id: 0, codigo_curso: "$oferta.codigo_curso" } }
   ], as: "aprobadas" } },
@@ -383,17 +383,17 @@ db.students.aggregate([
 
 // 4.31 - Cuantos cursos del catalogo nunca se han ofrecido
 db.courses.aggregate([
-  { $lookup: { from: "ofertas", localField: "codigo_curso", foreignField: "codigo_curso", as: "ofertas" } },
+  { $lookup: { from: "offerings", localField: "codigo_curso", foreignField: "codigo_curso", as: "ofertas" } },
   { $match: { ofertas: { $eq: [] } } },
   { $count: "cursos_sin_ofertas" }
 ])
 
 // 4.32 - Esos cursos sin ofertas, por departamento y facultad, con tres ejemplos.   [antes: Consultas.js n.3]
 db.courses.aggregate([
-  { $lookup: { from: "ofertas", localField: "codigo_curso", foreignField: "codigo_curso", as: "ofertas" } },
+  { $lookup: { from: "offerings", localField: "codigo_curso", foreignField: "codigo_curso", as: "ofertas" } },
   { $match: { ofertas: { $eq: [] } } },
   { $group: { _id: "$departamento", cursos_sin_ofertas: { $sum: 1 }, ejemplos: { $push: { codigo_curso: "$codigo_curso", nombre: "$nombre" } } } },
-  { $lookup: { from: "departamentos", localField: "_id", foreignField: "codigo_departamento", as: "departamento" } },
+  { $lookup: { from: "departments", localField: "_id", foreignField: "codigo_departamento", as: "departamento" } },
   { $unwind: "$departamento" },
   { $project: { _id: 0, departamento: "$departamento.nombre", facultad: "$departamento.facultad", cursos_sin_ofertas: 1, ejemplos: { $slice: ["$ejemplos", 3] } } },
   { $sort: { cursos_sin_ofertas: -1 } }
@@ -401,7 +401,7 @@ db.courses.aggregate([
 
 // 4.33 - Cuantos alumnos nunca han reprobado un curso (anti-join con pipeline: busca una reprobacion y corta en 1)
 db.students.aggregate([
-  { $lookup: { from: "inscripciones", let: { rut_alumno: "$rut" }, pipeline: [
+  { $lookup: { from: "enrollments", let: { rut_alumno: "$rut" }, pipeline: [
       { $match: { $expr: { $and: [{ $eq: ["$rut_alumno", "$$rut_alumno"] }, { $eq: ["$estado", "Reprobado"] }] } } },
       { $limit: 1 }
   ], as: "reprobaciones" } },
@@ -410,15 +410,15 @@ db.students.aggregate([
 ])
 
 // 4.34 - Departamentos que no tienen ningun docente asignado (anti-join)
-db.departamentos.aggregate([
-  { $lookup: { from: "docentes", localField: "codigo_departamento", foreignField: "datos_academicos.departamento", as: "docentes" } },
+db.departments.aggregate([
+  { $lookup: { from: "teachers", localField: "codigo_departamento", foreignField: "datos_academicos.departamento", as: "docentes" } },
   { $match: { docentes: { $eq: [] } } },
   { $project: { _id: 0, codigo_departamento: 1, nombre: 1, facultad: 1 } }
 ])
 
 // 4.35 - Left join: TODOS los departamentos con su cantidad de docentes, incluidos los que tienen cero
-db.departamentos.aggregate([
-  { $lookup: { from: "docentes", localField: "codigo_departamento", foreignField: "datos_academicos.departamento", as: "docentes" } },
+db.departments.aggregate([
+  { $lookup: { from: "teachers", localField: "codigo_departamento", foreignField: "datos_academicos.departamento", as: "docentes" } },
   { $project: { _id: 0, codigo_departamento: 1, nombre: 1, docentes: { $size: "$docentes" } } },
   { $sort: { docentes: 1, nombre: 1 } }
 ])
@@ -428,10 +428,10 @@ db.departamentos.aggregate([
 // ============================================================
 
 // 4.36 - Carga docente: ofertas, cursos distintos y bloques horarios por docente (top 10).   [antes: Consultas.js n.5]
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $unwind: "$rut_docentes" },
   { $group: { _id: "$rut_docentes", ofertas: { $sum: 1 }, cursos_distintos: { $addToSet: "$codigo_curso" }, bloques_semanales: { $sum: { $size: { $ifNull: ["$horarios", []] } } } } },
-  { $lookup: { from: "docentes", localField: "_id", foreignField: "rut", as: "docente" } },
+  { $lookup: { from: "teachers", localField: "_id", foreignField: "rut", as: "docente" } },
   { $unwind: "$docente" },
   { $project: { _id: 0, rut: "$_id", nombre: "$docente.datos_personales.nombre", departamento: "$docente.datos_academicos.departamento", ofertas: 1, cursos_distintos: { $size: "$cursos_distintos" }, bloques_semanales: 1 } },
   { $sort: { ofertas: -1 } },
@@ -439,9 +439,9 @@ db.ofertas.aggregate([
 ])
 
 // 4.37 - Alumnos en riesgo: cursos en progreso con promedio parcial bajo 4.0.   [antes: Consultas.js n.10]
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: "Cursando", promedio: { $lt: 4.0 } } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $lookup: { from: "courses", localField: "oferta.codigo_curso", foreignField: "codigo_curso", as: "curso" } },
   { $unwind: "$curso" },
@@ -453,14 +453,14 @@ db.inscripciones.aggregate([
 ])
 
 // 4.38 - Ranking de docentes por tasa de aprobacion de sus alumnos (con al menos 20 notas finales)
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $unwind: "$rut_docentes" },
-  { $lookup: { from: "inscripciones", localField: "id_oferta", foreignField: "id_oferta", as: "i" } },
+  { $lookup: { from: "enrollments", localField: "id_oferta", foreignField: "id_oferta", as: "i" } },
   { $unwind: "$i" },
   { $match: { "i.estado": { $in: ["Aprobado", "Reprobado"] } } },
   { $group: { _id: "$rut_docentes", cerradas: { $sum: 1 }, aprobadas: { $sum: { $cond: [{ $eq: ["$i.estado", "Aprobado"] }, 1, 0] } } } },
   { $match: { cerradas: { $gte: 20 } } },
-  { $lookup: { from: "docentes", localField: "_id", foreignField: "rut", as: "docente" } },
+  { $lookup: { from: "teachers", localField: "_id", foreignField: "rut", as: "docente" } },
   { $unwind: "$docente" },
   { $project: { _id: 0, docente: "$docente.datos_personales.nombre", cerradas: 1, tasa_aprobacion: { $round: [{ $divide: ["$aprobadas", "$cerradas"] }, 3] } } },
   { $sort: { tasa_aprobacion: -1, cerradas: -1 } }
@@ -470,11 +470,11 @@ db.ofertas.aggregate([
 //        Es la consulta que alimenta la "Ficha de alumno" del dashboard de Grafana.
 db.students.aggregate([
   { $match: { rut: "16483921-4" } },
-  { $lookup: { from: "carreras", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
-  { $lookup: { from: "departamentos", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_departamento", as: "dep" } },
+  { $lookup: { from: "departments", localField: "datos_academicos.codigo_carrera", foreignField: "codigo_departamento", as: "dep" } },
   { $unwind: "$dep" },
-  { $lookup: { from: "inscripciones", let: { rut_alumno: "$rut" }, pipeline: [
+  { $lookup: { from: "enrollments", let: { rut_alumno: "$rut" }, pipeline: [
       { $match: { $expr: { $eq: ["$rut_alumno", "$$rut_alumno"] } } },
       { $group: { _id: null,
           aprobados: { $sum: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } },

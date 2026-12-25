@@ -1,16 +1,23 @@
 """
 Utilidades compartidas por los scripts del proyecto University-MongoDB.
 
+- Conexión a MongoDB, mapa colección <-> archivo `.js` y conversión a BSON.
 - Lectura y escritura de los archivos `Base Datos/*.js` (bloque `insertMany([...])`).
 - RUT chileno (dígito verificador módulo 11).
 - Catálogos CSV (carpeta `Catalogos/`).
 
+La conexión se configura con las variables de entorno `MONGO_URI` y `MONGO_DB`
+(por defecto `mongodb://localhost:27017` y `university`) o con `--uri`/`--db` en cada script.
 Los estándares que aplica este módulo están en `Documentacion/ESTANDARES.md`.
 """
 
 import csv
 import json
+import os
 import re
+import sys
+import unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -18,6 +25,90 @@ DIR_JS = RAIZ / "Base Datos"
 DIR_CATALOGOS = RAIZ / "Catalogos"
 
 SEPARADOR = "/*" + "-" * 98 + "*/"
+
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
+DB_NAME = os.environ.get("MONGO_DB", "university")
+
+# Colección (en inglés) -> archivo de respaldo en `Base Datos/` (nombre sin extensión, en español).
+COLECCIONES = {
+    "students": "Alumnos",
+    "teachers": "Docentes",
+    "courses": "Cursos",
+    "staff": "Funcionarios",
+    "departments": "Departamentos",
+    "programs": "Carreras",
+    "offerings": "Ofertas",
+    "enrollments": "Inscripciones",
+}
+
+# Catálogos de valores permitidos (Catalogos/<nombre>.csv) que usan los validadores.
+CATALOGOS_VALIDACION = ("generos", "estados_alumno", "estados_curso", "becas", "fraternidades",
+                        "deportes", "modalidades", "dedicaciones", "categorias_docente", "dias",
+                        "cargos_funcionario", "tipos_contrato")
+
+# Estándar de mallas (ESTANDARES.md, sección 11.3).
+# Carreras STEM (7 ramos por semestre) y cantidad de laboratorios CBC101-107 desde el semestre 3.
+LABS_POR_CARRERA = {"IEL": 7, "MEC": 7, "ICV": 6, "INF": 4, "IND": 4,
+                    "FIS": 7, "QUI": 7, "BIO": 7, "AST": 7, "MAT": 7}
+DEPARTAMENTOS_IDIOMA = ("CHI", "ENG", "FRA", "GER", "ITA", "JAP")
+# Cursos exclusivos de una carrera (Análisis Instrumental) y semestre mínimo en que se dan.
+EXCLUSIVOS_CARRERA = {"QUI124": "FIS", "QUI125": "QUI", "QUI126": "BIO"}
+SEMESTRE_MIN_EXCLUSIVO = 5
+
+
+# ============================================================
+# Consola y MongoDB
+# ============================================================
+
+def configurar_salida():
+    """Fuerza UTF-8 en la consola (en Windows los acentos salen rotos si no)."""
+    sys.stdout.reconfigure(encoding="utf-8")
+
+
+def agregar_args_db(ap, db_por_defecto=DB_NAME):
+    """Agrega --db y --uri al parser de argumentos."""
+    ap.add_argument("--db", default=db_por_defecto, help=f"Base de datos. Por defecto: {db_por_defecto}.")
+    ap.add_argument("--uri", default=MONGO_URI, help="URI de MongoDB. Por defecto: MONGO_URI o localhost.")
+
+
+def exigir_confirmacion(db_nombre, yes, accion="modifica"):
+    """Protege la base `university`: las operaciones que la modifican piden --yes."""
+    if db_nombre == "university" and not yes:
+        sys.exit(f"Esto {accion} `university`. Repite el comando con --yes para confirmar "
+                 f"(o usa --db university_test).")
+
+
+def conectar(db_nombre=DB_NAME, uri=MONGO_URI, ping=True):
+    """Devuelve la base `db_nombre`. Con `ping` verifica la conexión y termina con un
+    mensaje claro si MongoDB no responde. pymongo se importa aquí para que los scripts
+    que no usan Mongo no lo necesiten."""
+    from pymongo import MongoClient
+    client = MongoClient(uri, serverSelectionTimeoutMS=5000)
+    if ping:
+        try:
+            client.admin.command("ping")
+        except Exception as e:
+            sys.exit(f"ERROR: No se pudo conectar a MongoDB en {uri}\nDetalle: {e}")
+    return client[db_nombre]
+
+
+def a_bson(o):
+    """Estructura leída de un `.js` (con ISODate) -> documento insertable con pymongo."""
+    if isinstance(o, dict):
+        return {k: a_bson(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [a_bson(v) for v in o]
+    if isinstance(o, ISODate):
+        fmt = "%Y-%m-%dT%H:%M:%SZ" if "T" in o else "%Y-%m-%d"
+        return datetime.strptime(str(o), fmt).replace(tzinfo=timezone.utc)
+    return o
+
+
+def insertar(db, coleccion, docs):
+    """Inserta documentos (con ISODate) en una colección; no hace nada con una lista vacía."""
+    if docs:
+        db[coleccion].insert_many([a_bson(d) for d in docs])
+    return len(docs)
 
 
 # ============================================================
@@ -44,6 +135,12 @@ def corregir_rut(rut):
     return f"{cuerpo}-{digito_verificador(cuerpo)}"
 
 
+def slug(nombre):
+    """`Árbol Ñandú` -> `arbol_nandu`: minúsculas, sin tildes, separado por guion bajo (para correos)."""
+    s = unicodedata.normalize("NFD", nombre).encode("ascii", "ignore").decode().lower()
+    return "_".join("".join(ch for ch in s if ch.isalnum() or ch == " ").split())
+
+
 # ============================================================
 # Catálogos
 # ============================================================
@@ -56,6 +153,11 @@ def leer_csv(ruta, **kw):
 def catalogo(nombre, columna="valor"):
     """Lista de valores de Catalogos/<nombre>.csv (columna `valor` por defecto)."""
     return [fila[columna] for fila in leer_csv(DIR_CATALOGOS / f"{nombre}.csv")]
+
+
+def cargar_catalogos(nombres=CATALOGOS_VALIDACION):
+    """Mapa {nombre: [valores]} con los catálogos que usan Validaciones y EsquemasMongo."""
+    return {n: catalogo(n) for n in nombres}
 
 
 # ============================================================
@@ -192,7 +294,7 @@ def desde_bson(o):
 # Evaluación y calificaciones
 # ============================================================
 
-# El esquema de evaluación vive en docentes.cursos[].evaluacion (por codigo+anio+semestre)
+# El esquema de evaluación vive en ofertas.evaluacion (una oferta = curso + anio + semestre + seccion)
 # y es transversal a todos los alumnos de esa oferta. Los alumnos solo tienen notas.
 ESQUEMAS = [
     [{"nombre": "Certamen 1", "ponderacion": 0.3},
@@ -318,3 +420,18 @@ def serializar_array(docs, comentar=None):
 def escribir_js(ruta, docs, prefijo, sufijo, comentar=None):
     """Reescribe el array de insertMany conservando lo que hay antes y después."""
     Path(ruta).write_text(prefijo + serializar_array(docs, comentar) + sufijo, encoding="utf-8")
+
+
+def ruta_js(coleccion):
+    """Ruta del archivo de respaldo de una colección (ej. `offerings` -> Base Datos/Ofertas.js)."""
+    return DIR_JS / f"{COLECCIONES[coleccion]}.js"
+
+
+def leer_coleccion(coleccion):
+    """Devuelve (documentos, prefijo, sufijo) del `.js` de una colección."""
+    return leer_js(ruta_js(coleccion))
+
+
+def escribir_coleccion(coleccion, docs, prefijo, sufijo, comentar=None):
+    """Reescribe el `.js` de una colección conservando prefijo y sufijo."""
+    escribir_js(ruta_js(coleccion), docs, prefijo, sufijo, comentar)

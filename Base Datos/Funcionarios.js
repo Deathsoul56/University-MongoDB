@@ -4,7 +4,7 @@ use university
 
 show collections
 
-db.funcionarios.insertMany([
+db.staff.insertMany([
     // Perch Perkins
     {
         "rut": "19430768-3",
@@ -117,4 +117,4 @@ db.funcionarios.insertMany([
     }
 ])
 
-db.funcionarios.deleteMany({})
+db.staff.deleteMany({})

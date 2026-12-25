@@ -1,12 +1,12 @@
 // Plantilla de UN solo docente, en el estandar de Documentacion/ESTANDARES.md.
 // Uso: copia este archivo, edita los datos y ejecutalo con mongosh.
 //   - RUT: uno libre de rut.csv, unico tambien frente a los alumnos.
-//   - categoria, dedicacion, modalidad, dia: solo valores de Catalogos/*.csv.
-//   - cursos: codigo + anio, semestre, secciones (lista) y modalidad. Sin nombre.
-//   - Cada horario debe corresponder a un curso (mismo codigo, anio, semestre y seccion).
+//   - categoria y dedicacion: solo valores de Catalogos/*.csv.
+//   - Los cursos que dicta NO van aqui: se agregan como documentos en `offerings`
+//     (ver Plantillas/Oferta.js), con rut_docentes, modalidad, evaluacion y horarios.
 //   - Secciones de trayectoria (publicaciones, proyectos_investigacion, obras, ...) son
 //     opcionales: agregalas solo si el docente las tiene.
-// OJO: termina con db.docentes.deleteMany({}). Borra esa linea si solo quieres insertar.
+// OJO: termina con db.teachers.deleteMany({}). Borra esa linea si solo quieres insertar.
 
 show dbs
 
@@ -14,7 +14,7 @@ use university
 
 show collections
 
-db.docentes.insertMany([
+db.teachers.insertMany([
     {
         "rut": "9157739-9",
         "datos_personales": {
@@ -50,4 +50,4 @@ db.docentes.insertMany([
 
 /*-------------------------------------------------------------------------------*/
 
-db.docentes.deleteMany({})
+db.teachers.deleteMany({})

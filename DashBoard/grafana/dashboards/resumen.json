@@ -92,7 +92,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "docentes",
+          "collection": "teachers",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
         }
@@ -194,7 +194,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "ofertas",
+          "collection": "offerings",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
         }
@@ -245,7 +245,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "inscripciones",
+          "collection": "enrollments",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$count\": \"valor\"\n  }\n]"
         }
@@ -347,7 +347,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "inscripciones",
+          "collection": "enrollments",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"total\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$divide\": [\n          \"$aprobados\",\n          \"$total\"\n        ]\n      }\n    }\n  }\n]"
         }
@@ -398,7 +398,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "inscripciones",
+          "collection": "enrollments",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$group\": {\n      \"_id\": null,\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"total\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"valor\": {\n        \"$divide\": [\n          {\n            \"$subtract\": [\n              \"$total\",\n              \"$aprobados\"\n            ]\n          },\n          \"$total\"\n        ]\n      }\n    }\n  }\n]"
         }
@@ -451,7 +451,7 @@
           },
           "collection": "students",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"alumnos\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"programs\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"alumnos\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"alumnos\": -1\n    }\n  }\n]"
         }
       ],
       "fieldConfig": {
@@ -505,7 +505,7 @@
           },
           "collection": "students",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"pga\": {\n        \"$avg\": \"$datos_academicos.pga\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"carreras\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"pga\": {\n        \"$round\": [\n          \"$pga\",\n          2\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"pga\": -1\n    }\n  }\n]"
+          "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$datos_academicos.codigo_carrera\",\n      \"pga\": {\n        \"$avg\": \"$datos_academicos.pga\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"programs\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_carrera\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"carrera\": \"$c.nombre\",\n      \"pga\": {\n        \"$round\": [\n          \"$pga\",\n          2\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"pga\": -1\n    }\n  }\n]"
         }
       ],
       "fieldConfig": {
@@ -663,7 +663,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "inscripciones",
+          "collection": "enrollments",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": \"$estado\",\n      \"inscripciones\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"estado\": \"$_id\",\n      \"inscripciones\": 1\n    }\n  },\n  {\n    \"$sort\": {\n      \"inscripciones\": -1\n    }\n  }\n]"
         }
@@ -769,7 +769,7 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "ofertas",
+          "collection": "offerings",
           "queryLanguage": "json",
           "queryText": "[\n  {\n    \"$group\": {\n      \"_id\": {\n        \"anio\": \"$anio\",\n        \"semestre\": \"$semestre\"\n      },\n      \"ofertas\": {\n        \"$sum\": 1\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"_id.anio\": 1,\n      \"_id.semestre\": 1\n    }\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"periodo\": {\n        \"$concat\": [\n          {\n            \"$toString\": \"$_id.anio\"\n          },\n          \"-\",\n          {\n            \"$toString\": \"$_id.semestre\"\n          }\n        ]\n      },\n      \"ofertas\": 1\n    }\n  }\n]"
         }
@@ -823,9 +823,9 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "inscripciones",
+          "collection": "enrollments",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"ofertas\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"o\"\n    }\n  },\n  {\n    \"$unwind\": \"$o\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$o.codigo_curso\",\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"reprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Reprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      }\n    }\n  },\n  {\n    \"$match\": {\n      \"reprobados\": {\n        \"$gt\": 0\n      },\n      \"$expr\": {\n        \"$gte\": [\n          {\n            \"$add\": [\n              \"$aprobados\",\n              \"$reprobados\"\n            ]\n          },\n          10\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"courses\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_curso\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"codigo_curso\": \"$_id\",\n      \"curso\": \"$c.nombre\",\n      \"aprobados\": 1,\n      \"reprobados\": 1,\n      \"tasa_reprobacion\": {\n        \"$round\": [\n          {\n            \"$divide\": [\n              \"$reprobados\",\n              {\n                \"$add\": [\n                  \"$aprobados\",\n                  \"$reprobados\"\n                ]\n              }\n            ]\n          },\n          3\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"tasa_reprobacion\": -1,\n      \"reprobados\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
+          "queryText": "[\n  {\n    \"$match\": {\n      \"estado\": {\n        \"$in\": [\n          \"Aprobado\",\n          \"Reprobado\"\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"offerings\",\n      \"localField\": \"id_oferta\",\n      \"foreignField\": \"id_oferta\",\n      \"as\": \"o\"\n    }\n  },\n  {\n    \"$unwind\": \"$o\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$o.codigo_curso\",\n      \"aprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Aprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      },\n      \"reprobados\": {\n        \"$sum\": {\n          \"$cond\": [\n            {\n              \"$eq\": [\n                \"$estado\",\n                \"Reprobado\"\n              ]\n            },\n            1,\n            0\n          ]\n        }\n      }\n    }\n  },\n  {\n    \"$match\": {\n      \"reprobados\": {\n        \"$gt\": 0\n      },\n      \"$expr\": {\n        \"$gte\": [\n          {\n            \"$add\": [\n              \"$aprobados\",\n              \"$reprobados\"\n            ]\n          },\n          10\n        ]\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"courses\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"codigo_curso\",\n      \"as\": \"c\"\n    }\n  },\n  {\n    \"$unwind\": \"$c\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"codigo_curso\": \"$_id\",\n      \"curso\": \"$c.nombre\",\n      \"aprobados\": 1,\n      \"reprobados\": 1,\n      \"tasa_reprobacion\": {\n        \"$round\": [\n          {\n            \"$divide\": [\n              \"$reprobados\",\n              {\n                \"$add\": [\n                  \"$aprobados\",\n                  \"$reprobados\"\n                ]\n              }\n            ]\n          },\n          3\n        ]\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"tasa_reprobacion\": -1,\n      \"reprobados\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
         }
       ],
       "fieldConfig": {
@@ -904,9 +904,9 @@
             "type": "haohanyang-mongodb-datasource",
             "uid": "mongodb-university"
           },
-          "collection": "ofertas",
+          "collection": "offerings",
           "queryLanguage": "json",
-          "queryText": "[\n  {\n    \"$unwind\": \"$rut_docentes\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$rut_docentes\",\n      \"ofertas\": {\n        \"$sum\": 1\n      },\n      \"cursos\": {\n        \"$addToSet\": \"$codigo_curso\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"docentes\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"rut\",\n      \"as\": \"d\"\n    }\n  },\n  {\n    \"$unwind\": \"$d\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"docente\": \"$d.datos_personales.nombre\",\n      \"departamento\": \"$d.datos_academicos.departamento\",\n      \"ofertas\": 1,\n      \"cursos_distintos\": {\n        \"$size\": \"$cursos\"\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"ofertas\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
+          "queryText": "[\n  {\n    \"$unwind\": \"$rut_docentes\"\n  },\n  {\n    \"$group\": {\n      \"_id\": \"$rut_docentes\",\n      \"ofertas\": {\n        \"$sum\": 1\n      },\n      \"cursos\": {\n        \"$addToSet\": \"$codigo_curso\"\n      }\n    }\n  },\n  {\n    \"$lookup\": {\n      \"from\": \"teachers\",\n      \"localField\": \"_id\",\n      \"foreignField\": \"rut\",\n      \"as\": \"d\"\n    }\n  },\n  {\n    \"$unwind\": \"$d\"\n  },\n  {\n    \"$project\": {\n      \"_id\": 0,\n      \"docente\": \"$d.datos_personales.nombre\",\n      \"departamento\": \"$d.datos_academicos.departamento\",\n      \"ofertas\": 1,\n      \"cursos_distintos\": {\n        \"$size\": \"$cursos\"\n      }\n    }\n  },\n  {\n    \"$sort\": {\n      \"ofertas\": -1\n    }\n  },\n  {\n    \"$limit\": 10\n  }\n]"
         }
       ],
       "fieldConfig": {

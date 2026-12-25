@@ -4,7 +4,7 @@ use university
 
 show collections
 
-db.departamentos.insertMany([
+db.departments.insertMany([
     // Artes Literarias
     {
         "codigo_departamento": "ALI",
@@ -242,5 +242,13 @@ db.departamentos.insertMany([
         "codigo_departamento": "QUI",
         "nombre": "Química",
         "facultad": "Ciencias Básicas"
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // Común
+    {
+        "codigo_departamento": "CBA",
+        "nombre": "Común",
+        "facultad": "Bellas Artes"
     }
 ])

@@ -5,6 +5,11 @@ description: Use when the user asks to create, modify, or extend curriculum grid
 
 # Curriculum Grid Skill
 
+> Las mallas se generan desde `Base Datos/Carreras.js` (colección `programs`): no se editan a mano en el `.tex`.
+> Cambia la malla con `script/ConstruirMallas.py` (estándar en `ESTANDARES.md` sección 11.3) y regenera el
+> documento con `py "script/GenerarMallasTex.py" --aplicar`. Los cupos `IDIOMA-n` y `ELECTIVO` se imprimen como
+> "Idioma" y "Electivo". Lo que sigue describe el formato visual del `.tex`.
+
 ## Purpose
 
 Help maintain the curriculum grids (`mallas curriculares`) in `Documentacion/Universidad.tex`. The document now styles undergraduate degrees as 10-semester programs (5 years) using a visual grid of colored semester boxes.

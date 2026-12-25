@@ -20,11 +20,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Estatal"
         },
         "financiamiento": {
@@ -63,14 +63,14 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": {
                 "antigua_universidad": "Universidad Stanford",
                 "semestre_ingreso": 1
             },
             "asignaturas_convalidadas": ["ENG100", "ENG101"],
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Estatal"
         },
         "financiamiento": {
@@ -114,7 +114,7 @@ db.students.insertMany([
             },
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 990,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -161,7 +161,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 480,
+            "creditos_aprobados": 510,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -196,14 +196,14 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": null,
             "cambios_carrera": null,
             "cambios_universidad": {
                 "antigua_universidad": "Universidad Oxford",
                 "semestre_ingreso": 1
             },
             "asignaturas_convalidadas": ["ENG100", "ENG101"],
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 0,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -233,11 +233,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 4.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -285,7 +285,7 @@ db.students.insertMany([
             },
             "cambios_universidad": null,
             "asignaturas_convalidadas": ["QUI101", "QUI102"],
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 630,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -304,7 +304,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -324,14 +324,14 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": {
                 "antigua_universidad": "Universidad del Pacífico",
                 "semestre_ingreso": 3
             },
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 960,
+            "creditos_aprobados": 900,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -370,11 +370,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -393,7 +393,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -417,7 +417,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 990,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -452,7 +452,7 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 4.6,
             "cambios_carrera": {
                 "carrera_anterior": "Licenciatura en Astronomía",
                 "carrera_nueva": "Licenciatura en Biología",
@@ -461,7 +461,7 @@ db.students.insertMany([
             },
             "cambios_universidad": null,
             "asignaturas_convalidadas": ["CBC100", "QUI101"],
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 540,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -500,11 +500,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno en Proceso de Matrícula",
-            "pga": 4.4,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 180,
+            "creditos_aprobados": 150,
             "becas": null
         },
         "financiamiento": {
@@ -534,7 +534,7 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -573,7 +573,7 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -616,11 +616,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 5.2,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -650,11 +650,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.2,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 180,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -684,7 +684,7 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -718,11 +718,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 180,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -756,7 +756,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 900,
+            "creditos_aprobados": 870,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -771,7 +771,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2", "2021-1", "2021-2"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -791,11 +791,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -830,11 +830,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 180,
+            "creditos_aprobados": 210,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -869,11 +869,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 180,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -908,7 +908,7 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -942,7 +942,7 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -956,7 +956,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": [],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -976,11 +976,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 480,
+            "creditos_aprobados": 600,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -1015,11 +1015,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 570,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -1054,11 +1054,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 1140,
+            "creditos_aprobados": 1050,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -1093,11 +1093,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -1116,7 +1116,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -1136,11 +1136,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -1179,7 +1179,7 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.3,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -1213,11 +1213,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -1256,11 +1256,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -1275,7 +1275,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2"]
                 }
             ],
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -1295,11 +1295,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.1,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -1338,11 +1338,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -1381,11 +1381,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -1419,7 +1419,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -1454,11 +1454,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -1488,11 +1488,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -1531,11 +1531,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.0,
+            "pga": 5.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 90,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -1565,11 +1565,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 3.8,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 90,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -1608,11 +1608,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.2,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -1655,7 +1655,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -1689,7 +1689,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -1724,11 +1724,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -1771,7 +1771,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -1801,11 +1801,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -1844,11 +1844,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.2,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -1883,11 +1883,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Talento Acuático"
         },
         "financiamiento": {
@@ -1917,11 +1917,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -1960,11 +1960,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.3,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -1994,11 +1994,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -2033,11 +2033,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -2047,7 +2047,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -2067,11 +2067,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -2110,11 +2110,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.1,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -2153,11 +2153,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.2,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2192,11 +2192,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2235,7 +2235,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2270,11 +2270,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.1,
+            "pga": 5.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -2289,7 +2289,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -2309,11 +2309,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2328,7 +2328,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -2348,11 +2348,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.3,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -2362,7 +2362,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -2386,7 +2386,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -2425,11 +2425,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2444,7 +2444,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -2464,11 +2464,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2503,11 +2503,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.4,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2546,11 +2546,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.4,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -2585,11 +2585,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -2628,11 +2628,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.2,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -2662,11 +2662,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.0,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -2705,11 +2705,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -2748,7 +2748,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -2787,11 +2787,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -2821,11 +2821,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -2864,11 +2864,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -2898,11 +2898,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -2932,11 +2932,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.1,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -2966,11 +2966,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -3009,11 +3009,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -3043,11 +3043,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -3086,11 +3086,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -3120,11 +3120,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -3159,11 +3159,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.3,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -3202,11 +3202,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -3221,7 +3221,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -3241,7 +3241,7 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -3284,11 +3284,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -3298,7 +3298,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -3318,11 +3318,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -3357,11 +3357,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -3400,11 +3400,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -3434,11 +3434,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 3.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 120,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -3448,7 +3448,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -3468,7 +3468,7 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.4,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
@@ -3491,7 +3491,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -3511,11 +3511,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -3550,11 +3550,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.0,
+            "pga": 5.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 90,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -3593,7 +3593,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -3628,11 +3628,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -3666,7 +3666,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 510,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -3696,11 +3696,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -3739,11 +3739,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 630,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -3782,11 +3782,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -3825,7 +3825,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -3855,11 +3855,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 450,
+            "creditos_aprobados": 570,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -3894,11 +3894,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -3933,11 +3933,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -3976,11 +3976,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 600,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -4015,11 +4015,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 540,
             "becas": null
         },
         "financiamiento": {
@@ -4058,11 +4058,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 570,
             "becas": null
         },
         "financiamiento": {
@@ -4092,11 +4092,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 450,
+            "creditos_aprobados": 630,
             "becas": "Beca Estatal"
         },
         "financiamiento": {
@@ -4111,7 +4111,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2021-3", "2021-4"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -4131,11 +4131,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 600,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -4178,7 +4178,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -4217,11 +4217,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 540,
             "becas": null
         },
         "financiamiento": {
@@ -4251,11 +4251,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 510,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -4290,11 +4290,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -4333,11 +4333,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.2,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 540,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -4376,11 +4376,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 600,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -4419,11 +4419,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 600,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -4462,11 +4462,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 600,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -4496,11 +4496,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 450,
+            "creditos_aprobados": 630,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -4530,11 +4530,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 540,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -4569,11 +4569,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -4612,11 +4612,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 510,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -4659,7 +4659,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -4678,7 +4678,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2021-3", "2021-4"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -4698,11 +4698,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -4737,11 +4737,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 450,
+            "creditos_aprobados": 540,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -4771,11 +4771,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -4810,11 +4810,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": "Beca Talento Acuático"
         },
         "financiamiento": {
@@ -4853,11 +4853,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 540,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -4896,7 +4896,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -4930,7 +4930,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -4965,11 +4965,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -5008,11 +5008,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -5051,11 +5051,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 630,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -5085,11 +5085,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -5119,11 +5119,11 @@ db.students.insertMany([
             "codigo_carrera": "AST",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -5138,7 +5138,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2021-3", "2021-4"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -5158,11 +5158,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 630,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -5197,11 +5197,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -5240,11 +5240,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -5283,11 +5283,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -5326,11 +5326,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -5364,7 +5364,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 600,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -5399,11 +5399,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -5442,11 +5442,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 540,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -5476,11 +5476,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 420,
+            "creditos_aprobados": 630,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -5495,7 +5495,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2021-3", "2021-4"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -5515,11 +5515,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 390,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -5558,11 +5558,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 450,
+            "creditos_aprobados": 600,
             "becas": null
         },
         "financiamiento": {
@@ -5592,11 +5592,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 630,
             "becas": null
         },
         "financiamiento": {
@@ -5626,11 +5626,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -5669,11 +5669,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1050,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -5712,11 +5712,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1020,
             "becas": null
         },
         "financiamiento": {
@@ -5755,11 +5755,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 810,
             "becas": null
         },
         "financiamiento": {
@@ -5789,11 +5789,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 570,
+            "creditos_aprobados": 990,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -5836,7 +5836,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 1020,
             "becas": null
         },
         "financiamiento": {
@@ -5875,11 +5875,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 840,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -5909,11 +5909,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 5.1,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1020,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -5948,11 +5948,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 960,
             "becas": null
         },
         "financiamiento": {
@@ -5987,11 +5987,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 600,
+            "creditos_aprobados": 1020,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -6030,11 +6030,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 870,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -6068,7 +6068,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6107,11 +6107,11 @@ db.students.insertMany([
             "codigo_carrera": "AMU",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 630,
+            "creditos_aprobados": 900,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -6150,11 +6150,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 600,
+            "creditos_aprobados": 1050,
             "becas": "Beca Talento Acuático"
         },
         "financiamiento": {
@@ -6193,11 +6193,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 630,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6236,11 +6236,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 630,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6255,7 +6255,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2", "2020-3", "2020-4", "2020-5", "2020-6"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -6279,7 +6279,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 840,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -6314,11 +6314,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 570,
+            "creditos_aprobados": 1050,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -6348,11 +6348,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1020,
             "becas": null
         },
         "financiamiento": {
@@ -6387,11 +6387,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 750,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6430,7 +6430,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Mérito Académico"
         },
         "financiamiento": {
@@ -6469,11 +6469,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6512,11 +6512,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 990,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -6551,11 +6551,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1050,
             "becas": null
         },
         "financiamiento": {
@@ -6574,7 +6574,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2", "2020-3", "2020-4", "2020-5", "2020-6"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -6598,7 +6598,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 540,
+            "creditos_aprobados": 960,
             "becas": null
         },
         "financiamiento": {
@@ -6637,11 +6637,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 810,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -6676,11 +6676,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 1050,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -6719,11 +6719,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 570,
+            "creditos_aprobados": 960,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -6757,7 +6757,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 840,
             "becas": null
         },
         "financiamiento": {
@@ -6772,7 +6772,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2", "2020-3", "2020-4", "2020-5", "2020-6"]
                 }
             ],
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -6792,11 +6792,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1020,
             "becas": "Beca Talento Acuático"
         },
         "financiamiento": {
@@ -6831,11 +6831,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 960,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -6865,11 +6865,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 870,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -6908,11 +6908,11 @@ db.students.insertMany([
             "codigo_carrera": "AVI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1020,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -6931,7 +6931,7 @@ db.students.insertMany([
                     "periodos": ["2020-1", "2020-2", "2020-3", "2020-4", "2020-5", "2020-6"]
                 }
             ],
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -6955,7 +6955,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1050,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -6994,11 +6994,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 960,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -7028,11 +7028,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 630,
+            "creditos_aprobados": 1050,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -7071,11 +7071,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 900,
             "becas": null
         },
         "financiamiento": {
@@ -7114,11 +7114,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 690,
+            "creditos_aprobados": 1020,
             "becas": null
         },
         "financiamiento": {
@@ -7157,11 +7157,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 720,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Trabajadora"
         },
         "financiamiento": {
@@ -7191,11 +7191,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 660,
+            "creditos_aprobados": 1050,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -7230,11 +7230,11 @@ db.students.insertMany([
             "codigo_carrera": "PEF",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.2,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 150,
             "becas": null
         },
         "financiamiento": {
@@ -7244,7 +7244,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -7264,11 +7264,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -7307,11 +7307,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -7350,11 +7350,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -7393,11 +7393,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -7440,7 +7440,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -7479,11 +7479,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -7522,11 +7522,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 180,
             "becas": null
         },
         "financiamiento": {
@@ -7565,11 +7565,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -7604,11 +7604,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.2,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -7647,11 +7647,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": null
         },
         "financiamiento": {
@@ -7681,11 +7681,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -7724,11 +7724,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -7767,11 +7767,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca Vocación de Ingeniero"
         },
         "financiamiento": {
@@ -7781,7 +7781,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -7801,11 +7801,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 210,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -7835,11 +7835,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 120,
+            "creditos_aprobados": 180,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -7869,11 +7869,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2023,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 150,
+            "creditos_aprobados": 210,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {
@@ -7883,7 +7883,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -7903,11 +7903,11 @@ db.students.insertMany([
             "codigo_carrera": "FIS",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.4,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 390,
             "becas": null
         },
         "financiamiento": {
@@ -7937,11 +7937,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 360,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -7976,11 +7976,11 @@ db.students.insertMany([
             "codigo_carrera": "PIN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 5.0,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 360,
             "becas": null
         },
         "financiamiento": {
@@ -8015,11 +8015,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 360,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -8062,7 +8062,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 420,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -8101,7 +8101,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 390,
             "becas": "Beca Talento Científico"
         },
         "financiamiento": {
@@ -8111,7 +8111,7 @@ db.students.insertMany([
         },
         "datos_extracurriculares": {
             "deportes": null,
-            "fraternidad": "Las Circuitos Integrados"
+            "fraternidad": "Los Circuitos Integrados"
         }
     },
 
@@ -8135,7 +8135,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 420,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -8170,11 +8170,11 @@ db.students.insertMany([
             "codigo_carrera": "PEL",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 5.0,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 390,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -8217,7 +8217,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 420,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -8247,11 +8247,11 @@ db.students.insertMany([
             "codigo_carrera": "PEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 360,
             "becas": "Beca de Alimentación"
         },
         "financiamiento": {
@@ -8281,11 +8281,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.5,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 420,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -8320,11 +8320,11 @@ db.students.insertMany([
             "codigo_carrera": "ATE",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 390,
             "becas": null
         },
         "financiamiento": {
@@ -8359,11 +8359,11 @@ db.students.insertMany([
             "codigo_carrera": "IND",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 420,
             "becas": null
         },
         "financiamiento": {
@@ -8398,11 +8398,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 390,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -8421,7 +8421,7 @@ db.students.insertMany([
                     "periodos": ["2022-1", "2022-2", "2022-3"]
                 }
             ],
-            "fraternidad": "Valde de Carnada"
+            "fraternidad": "Balde de Carnada"
         }
     },
 
@@ -8441,11 +8441,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 240,
+            "creditos_aprobados": 390,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -8475,11 +8475,11 @@ db.students.insertMany([
             "codigo_carrera": "MAT",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 390,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -8509,11 +8509,11 @@ db.students.insertMany([
             "codigo_carrera": "MEC",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.6,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 390,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -8528,7 +8528,7 @@ db.students.insertMany([
                     "periodos": ["2021-1", "2021-2", "2021-3"]
                 }
             ],
-            "fraternidad": "Los Maestroa"
+            "fraternidad": "Los Maestros"
         }
     },
 
@@ -8548,11 +8548,11 @@ db.students.insertMany([
             "codigo_carrera": "ALI",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 5.1,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 420,
             "becas": null
         },
         "financiamiento": {
@@ -8587,11 +8587,11 @@ db.students.insertMany([
             "codigo_carrera": "MAT",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.4,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 240,
+            "creditos_aprobados": 420,
             "becas": null
         },
         "financiamiento": {
@@ -8621,11 +8621,11 @@ db.students.insertMany([
             "codigo_carrera": "ICV",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 360,
             "becas": null
         },
         "financiamiento": {
@@ -8664,11 +8664,11 @@ db.students.insertMany([
             "codigo_carrera": "FEN",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 360,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -8707,11 +8707,11 @@ db.students.insertMany([
             "codigo_carrera": "INF",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 5.1,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 390,
             "becas": "Beca Vocación de Profesor"
         },
         "financiamiento": {
@@ -8746,11 +8746,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.6,
+            "pga": 4.9,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 420,
             "becas": "Beca Deportiva"
         },
         "financiamiento": {
@@ -8780,11 +8780,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2020,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.5,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 330,
+            "creditos_aprobados": 420,
             "becas": "Beca Artística"
         },
         "financiamiento": {
@@ -8814,11 +8814,11 @@ db.students.insertMany([
             "codigo_carrera": "QUI",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 270,
+            "creditos_aprobados": 420,
             "becas": "Beca de Excelencia Académica"
         },
         "financiamiento": {
@@ -8852,7 +8852,7 @@ db.students.insertMany([
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 360,
             "becas": "Beca Vocación Científica"
         },
         "financiamiento": {
@@ -8891,11 +8891,11 @@ db.students.insertMany([
             "codigo_carrera": "BIO",
             "anio_ingreso": 2022,
             "estado": "Alumno Activo",
-            "pga": 4.3,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 210,
+            "creditos_aprobados": 420,
             "becas": "Beca Científica"
         },
         "financiamiento": {
@@ -8934,11 +8934,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.9,
+            "pga": 4.8,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 360,
+            "creditos_aprobados": 390,
             "becas": null
         },
         "financiamiento": {
@@ -8973,11 +8973,11 @@ db.students.insertMany([
             "codigo_carrera": "PEM",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.7,
+            "pga": 4.4,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 420,
             "becas": "Beca de Pedagogía"
         },
         "financiamiento": {
@@ -9007,11 +9007,11 @@ db.students.insertMany([
             "codigo_carrera": "IEL",
             "anio_ingreso": 2021,
             "estado": "Alumno Activo",
-            "pga": 4.8,
+            "pga": 4.7,
             "cambios_carrera": null,
             "cambios_universidad": null,
             "asignaturas_convalidadas": null,
-            "creditos_aprobados": 300,
+            "creditos_aprobados": 420,
             "becas": "Beca Talento Regional"
         },
         "financiamiento": {

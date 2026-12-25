@@ -1,11 +1,11 @@
-// Plantilla de UN solo funcionario (personal administrativo), coleccion NUEVA: `funcionarios`.
+// Plantilla de UN solo funcionario (personal administrativo), coleccion NUEVA: `staff`.
 // Esquema propuesto, pendiente de tu aprobacion: ver Documentacion/ESTANDARES.md seccion 7.
 // Uso: copia este archivo, edita los datos y ejecutalo con mongosh.
 //   - RUT: uno libre de rut.csv, unico frente a alumnos y docentes.
 //   - cargo y tipo_contrato: solo valores de Catalogos/cargos_funcionario.csv y tipos_contrato.csv.
 //   - jornada: reutiliza Catalogos/dedicaciones.csv.
 //   - facultad/unidad: usa los mismos nombres que en courses (facultad, departamento).
-// OJO: termina con db.funcionarios.deleteMany({}). Borra esa linea si solo quieres insertar.
+// OJO: termina con db.staff.deleteMany({}). Borra esa linea si solo quieres insertar.
 
 show dbs
 
@@ -13,7 +13,7 @@ use university
 
 show collections
 
-db.funcionarios.insertMany([
+db.staff.insertMany([
     {
         "rut": "11111111-1",
         "datos_personales": {
@@ -41,4 +41,4 @@ db.funcionarios.insertMany([
     }
 ])
 
-db.funcionarios.deleteMany({})
+db.staff.deleteMany({})

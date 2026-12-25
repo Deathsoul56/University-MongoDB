@@ -8,7 +8,7 @@
 //            $median $percentile $stdDevPop, $topN $bottomN, z-score,
 //            tablas cruzadas (pivot) con $arrayToObject, cohortes, $unionWith,
 //            co-ocurrencia (pares) y reportes de un solo documento
-// Colecciones: students, docentes, funcionarios, inscripciones, ofertas, courses, carreras
+// Colecciones: students, teachers, staff, enrollments, offerings, courses, programs
 //
 // SOLO LECTURA. No modifica ningun dato.
 // Ejecutar: mongosh < "Consultas/05_Analitica.js"
@@ -64,7 +64,7 @@ db.students.aggregate([
 ])
 
 // 5.4 - Inscripciones: resultado por estado y a la vez un histograma de notas ($bucket DENTRO de un facet)
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $facet: {
       por_estado: [{ $group: { _id: "$estado", inscripciones: { $sum: 1 } } }, { $sort: { inscripciones: -1 } }],
       histograma_notas: [
@@ -103,7 +103,7 @@ db.students.aggregate([
 ])
 
 // 5.9 - Histograma de notas finales de las inscripciones ya cerradas
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
   { $bucket: { groupBy: "$promedio", boundaries: [1, 2, 3, 4, 5, 6, 7.1], default: "otro", output: { inscripciones: { $sum: 1 } } } }
 ])
@@ -151,15 +151,15 @@ db.students.aggregate([
 ])
 
 // 5.14 - Ofertas por periodo con el ACUMULADO historico (ventana desde el inicio hasta el documento actual)
-db.ofertas.aggregate([
+db.offerings.aggregate([
   { $group: { _id: { anio: "$anio", semestre: "$semestre" }, ofertas: { $sum: 1 } } },
   { $setWindowFields: { sortBy: { "_id.anio": 1, "_id.semestre": 1 }, output: { acumulado: { $sum: "$ofertas", window: { documents: ["unbounded", "current"] } } } } },
   { $project: { _id: 0, periodo: { $concat: [{ $toString: "$_id.anio" }, "-", { $toString: "$_id.semestre" }] }, ofertas: 1, acumulado: 1 } }
 ])
 
 // 5.15 - Variacion de las inscripciones respecto del periodo anterior ($shift mira el documento previo)
-db.inscripciones.aggregate([
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+db.enrollments.aggregate([
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: { anio: "$oferta.anio", semestre: "$oferta.semestre" }, inscripciones: { $sum: 1 } } },
   { $setWindowFields: { sortBy: { "_id.anio": 1, "_id.semestre": 1 }, output: { anterior: { $shift: { output: "$inscripciones", by: -1, default: null } } } } },
@@ -168,9 +168,9 @@ db.inscripciones.aggregate([
 ])
 
 // 5.16 - Tasa de aprobacion por periodo y su promedio movil de los ultimos 3 periodos (ventana [-2, 0])
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: { anio: "$oferta.anio", semestre: "$oferta.semestre" }, tasa: { $avg: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } } } },
   { $setWindowFields: { sortBy: { "_id.anio": 1, "_id.semestre": 1 }, output: { tasa_movil_3: { $avg: "$tasa", window: { documents: [-2, 0] } } } } },
@@ -178,9 +178,9 @@ db.inscripciones.aggregate([
 ])
 
 // 5.17 - Avance de un alumno en el tiempo: creditos aprobados por periodo y acumulados
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { rut_alumno: "16483921-4", estado: "Aprobado" } },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $lookup: { from: "courses", localField: "oferta.codigo_curso", foreignField: "codigo_curso", as: "curso" } },
   { $unwind: "$curso" },
@@ -191,8 +191,8 @@ db.inscripciones.aggregate([
 
 // 5.18 - Los 3 cursos con mas inscritos en cada periodo. Segunda forma de hacer "top-N por grupo":
 //        $topN dentro de $group (a diferencia de $documentNumber, admite varios criterios de orden: aqui inscritos y, en empate, codigo)
-db.inscripciones.aggregate([
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+db.enrollments.aggregate([
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: { anio: "$oferta.anio", semestre: "$oferta.semestre", codigo_curso: "$oferta.codigo_curso" }, inscritos: { $sum: 1 } } },
   { $group: { _id: { anio: "$_id.anio", semestre: "$_id.semestre" },
@@ -278,7 +278,7 @@ db.students.aggregate([
 ])
 
 // 5.26 - Cohortes: tasa de aprobacion segun el anio de ingreso del alumno
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
   { $lookup: { from: "students", localField: "rut_alumno", foreignField: "rut", as: "alumno" } },
   { $unwind: "$alumno" },
@@ -288,11 +288,11 @@ db.inscripciones.aggregate([
 ])
 
 // 5.27 - Matriz cohorte x periodo: como evoluciona la aprobacion de cada generacion semestre a semestre
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
   { $lookup: { from: "students", localField: "rut_alumno", foreignField: "rut", as: "alumno" } },
   { $unwind: "$alumno" },
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $group: { _id: { cohorte: "$alumno.datos_academicos.anio_ingreso", anio: "$oferta.anio", semestre: "$oferta.semestre" }, tasa: { $avg: { $cond: [{ $eq: ["$estado", "Aprobado"] }, 1, 0] } } } },
   { $project: { _id: 0, cohorte: "$_id.cohorte", periodo: { $concat: [{ $toString: "$_id.anio" }, "-", { $toString: "$_id.semestre" }] }, tasa: { $round: ["$tasa", 3] } } },
@@ -301,7 +301,7 @@ db.inscripciones.aggregate([
 ])
 
 // 5.28 - Alumnos con beca vs sin beca: tasa de aprobacion y promedio de sus notas finales
-db.inscripciones.aggregate([
+db.enrollments.aggregate([
   { $match: { estado: { $in: ["Aprobado", "Reprobado"] } } },
   { $lookup: { from: "students", localField: "rut_alumno", foreignField: "rut", as: "alumno" } },
   { $unwind: "$alumno" },
@@ -318,8 +318,8 @@ db.inscripciones.aggregate([
 // 5.29 - Directorio unificado de toda la comunidad: alumnos + docentes + funcionarios
 db.students.aggregate([
   { $project: { _id: 0, tipo: { $literal: "Alumno" }, rut: 1, nombre: "$datos_personales.nombre", correo: "$datos_personales.correo" } },
-  { $unionWith: { coll: "docentes", pipeline: [{ $project: { _id: 0, tipo: { $literal: "Docente" }, rut: 1, nombre: "$datos_personales.nombre", correo: "$datos_personales.correo" } }] } },
-  { $unionWith: { coll: "funcionarios", pipeline: [{ $project: { _id: 0, tipo: { $literal: "Funcionario" }, rut: 1, nombre: "$datos_personales.nombre", correo: "$datos_personales.correo" } }] } },
+  { $unionWith: { coll: "teachers", pipeline: [{ $project: { _id: 0, tipo: { $literal: "Docente" }, rut: 1, nombre: "$datos_personales.nombre", correo: "$datos_personales.correo" } }] } },
+  { $unionWith: { coll: "staff", pipeline: [{ $project: { _id: 0, tipo: { $literal: "Funcionario" }, rut: 1, nombre: "$datos_personales.nombre", correo: "$datos_personales.correo" } }] } },
   { $sort: { nombre: 1 } },
   { $limit: 20 }
 ])
@@ -327,8 +327,8 @@ db.students.aggregate([
 // 5.30 - Dominios de correo mas usados en toda la comunidad
 db.students.aggregate([
   { $project: { _id: 0, correo: "$datos_personales.correo" } },
-  { $unionWith: { coll: "docentes", pipeline: [{ $project: { _id: 0, correo: "$datos_personales.correo" } }] } },
-  { $unionWith: { coll: "funcionarios", pipeline: [{ $project: { _id: 0, correo: "$datos_personales.correo" } }] } },
+  { $unionWith: { coll: "teachers", pipeline: [{ $project: { _id: 0, correo: "$datos_personales.correo" } }] } },
+  { $unionWith: { coll: "staff", pipeline: [{ $project: { _id: 0, correo: "$datos_personales.correo" } }] } },
   { $group: { _id: { $arrayElemAt: [{ $split: ["$correo", "@"] }, 1] }, personas: { $sum: 1 } } },
   { $sort: { personas: -1 } },
   { $limit: 5 }
@@ -337,8 +337,8 @@ db.students.aggregate([
 // 5.31 - Cumpleaños por mes en toda la comunidad ($month extrae el mes de una fecha)
 db.students.aggregate([
   { $project: { _id: 0, fecha: "$datos_personales.fecha_nacimiento" } },
-  { $unionWith: { coll: "docentes", pipeline: [{ $project: { _id: 0, fecha: "$datos_personales.fecha_nacimiento" } }] } },
-  { $unionWith: { coll: "funcionarios", pipeline: [{ $project: { _id: 0, fecha: "$datos_personales.fecha_nacimiento" } }] } },
+  { $unionWith: { coll: "teachers", pipeline: [{ $project: { _id: 0, fecha: "$datos_personales.fecha_nacimiento" } }] } },
+  { $unionWith: { coll: "staff", pipeline: [{ $project: { _id: 0, fecha: "$datos_personales.fecha_nacimiento" } }] } },
   { $group: { _id: { $month: "$fecha" }, personas: { $sum: 1 } } },
   { $sort: { _id: 1 } }
 ])
@@ -376,8 +376,8 @@ db.students.aggregate([
 
 // 5.34 - Panel academico: resumen, resultados por modalidad, por periodo y cursos mas inscritos.
 //        Se une primero con ofertas y despues un $facet reparte los mismos documentos en 4 reportes.
-db.inscripciones.aggregate([
-  { $lookup: { from: "ofertas", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
+db.enrollments.aggregate([
+  { $lookup: { from: "offerings", localField: "id_oferta", foreignField: "id_oferta", as: "oferta" } },
   { $unwind: "$oferta" },
   { $facet: {
       resumen: [{ $group: { _id: null, inscripciones: { $sum: 1 },
@@ -396,7 +396,7 @@ db.students.aggregate([
   { $group: { _id: "$datos_academicos.codigo_carrera", alumnos: { $sum: 1 }, pga_promedio: { $avg: "$datos_academicos.pga" } } },
   { $setWindowFields: { sortBy: { alumnos: -1 }, output: { ranking_tamano: { $rank: {} } } } },
   { $setWindowFields: { sortBy: { pga_promedio: -1 }, output: { ranking_pga: { $rank: {} } } } },
-  { $lookup: { from: "carreras", localField: "_id", foreignField: "codigo_carrera", as: "carrera" } },
+  { $lookup: { from: "programs", localField: "_id", foreignField: "codigo_carrera", as: "carrera" } },
   { $unwind: "$carrera" },
   { $project: { _id: 0, carrera: "$carrera.nombre", alumnos: 1, pga_promedio: { $round: ["$pga_promedio", 2] }, ranking_tamano: 1, ranking_pga: 1 } },
   { $sort: { ranking_tamano: 1, carrera: 1 } }

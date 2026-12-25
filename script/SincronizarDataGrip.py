@@ -1,4 +1,4 @@
-"""
+r"""
 Copia los archivos de consola del proyecto hacia la carpeta de consolas de DataGrip.
 
 Esto mantiene los archivos .js de MongoDB que usas en DataGrip actualizados con las
@@ -7,27 +7,47 @@ versiones que están en el repositorio (Base Datos/).
 Uso:
   py "script/SincronizarDataGrip.py" --dry-run
   py "script/SincronizarDataGrip.py" --yes
+  py "script/SincronizarDataGrip.py" --yes --destino "RUTA/consoles/db/<id>"
+
+La carpeta de destino se toma de --destino, de la variable de entorno DATAGRIP_DESTINO o, si no hay
+ninguna, se autodetecta en %APPDATA%\JetBrains\DataGrip*\consoles\db\* cuando hay una sola con
+archivos de este proyecto.
 """
 
 import argparse
 import filecmp
+import os
 import shutil
 import sys
 from datetime import datetime
 from pathlib import Path
 
-ARCHIVOS_DEFAULT = [
-    "Alumnos.js",
-    "Docentes.js",
-    "Cursos.js",
-    "University.js",
-    "console.js",
-]
+import Comun as C
 
-ORIGEN_DEFAULT = Path(__file__).resolve().parent.parent / "Base Datos"
-DESTINO_DEFAULT = Path(
-    r"C:\Users\rafa_\AppData\Roaming\JetBrains\DataGrip2026.1\consoles\db\d673dd66-9560-4124-aa0a-dd4d794b5362"
-)
+ARCHIVOS_DEFAULT = [f"{archivo}.js" for archivo in C.COLECCIONES.values()] + ["University.js", "console.js"]
+
+ORIGEN_DEFAULT = C.DIR_JS
+ENV_DESTINO = "DATAGRIP_DESTINO"
+
+
+def detectar_destino():
+    """Carpeta de consolas de DataGrip: variable de entorno DATAGRIP_DESTINO o, si no está,
+    la única carpeta de consolas de DataGrip que ya contiene archivos de este proyecto."""
+    env = os.environ.get(ENV_DESTINO)
+    if env:
+        return Path(env)
+    appdata = os.environ.get("APPDATA")
+    if not appdata:
+        return None
+    candidatas = [d for d in Path(appdata, "JetBrains").glob("DataGrip*/consoles/db/*")
+                  if (d / "University.js").exists() or (d / "Alumnos.js").exists()]
+    if len(candidatas) == 1:
+        return candidatas[0]
+    if len(candidatas) > 1:
+        print("Hay varias carpetas de consolas de DataGrip con archivos del proyecto:")
+        for d in candidatas:
+            print(f"  {d}")
+    return None
 
 
 def sincronizar(origen, destino, archivos, dry_run=False, backup=False, yes=False):
@@ -116,8 +136,8 @@ def main():
     parser.add_argument(
         "--destino",
         type=Path,
-        default=DESTINO_DEFAULT,
-        help=f"Carpeta de destino en DataGrip. Por defecto: {DESTINO_DEFAULT}",
+        default=None,
+        help=f"Carpeta de destino en DataGrip. Por defecto: variable {ENV_DESTINO} o autodetección.",
     )
     parser.add_argument(
         "--archivos",
@@ -142,8 +162,13 @@ def main():
     )
     args = parser.parse_args()
 
+    destino = args.destino or detectar_destino()
+    if destino is None:
+        sys.exit(f"No se encontró la carpeta de consolas de DataGrip. Usa --destino RUTA o define la "
+                 f"variable de entorno {ENV_DESTINO}.")
+
     exit_code = 0 if sincronizar(
-        args.origen, args.destino, args.archivos, args.dry_run, args.backup, args.yes
+        args.origen, destino, args.archivos, args.dry_run, args.backup, args.yes
     ) else 1
     sys.exit(exit_code)
 
