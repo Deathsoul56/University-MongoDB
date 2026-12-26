@@ -3,8 +3,8 @@ Validaciones de consistencia para la base de datos `university`.
 Los estándares que se comprueban están en Documentacion/ESTANDARES.md.
 
 Uso:
-  py "script/Validaciones.py"                     # valida la base `university`
-  py "script/Validaciones.py" --db university_test
+  py "script/Validaciones.py"                # valida la base oficial `university`
+  py "script/Validaciones.py" --db otra_base # valida otra base
 
 Requisitos: pymongo
   py -m pip install pymongo

@@ -32,33 +32,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI100-2020-1-2
-    {
-        "id_oferta": "ALI100-2020-1-2",
-        "codigo_curso": "ALI100",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ALI100-2020-1-3
     {
         "id_oferta": "ALI100-2020-1-3",
@@ -90,54 +63,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI101-2020-1-2
+    // ALI101-2020-1-1
     {
-        "id_oferta": "ALI101-2020-1-2",
+        "id_oferta": "ALI101-2020-1-1",
         "codigo_curso": "ALI101",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI103-2020-1-1
-    {
-        "id_oferta": "ALI103-2020-1-1",
-        "codigo_curso": "ALI103",
-        "anio": 2020,
-        "semestre": 1,
         "seccion": 1,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -175,31 +125,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI107-2020-1-1
+    // ALI103-2020-1-3
     {
-        "id_oferta": "ALI107-2020-1-1",
-        "codigo_curso": "ALI107",
+        "id_oferta": "ALI103-2020-1-3",
+        "codigo_curso": "ALI103",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
+        "seccion": 3,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -330,33 +276,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI111-2020-1-3
-    {
-        "id_oferta": "ALI111-2020-1-3",
-        "codigo_curso": "ALI111",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ALI115-2020-1-1
     {
         "id_oferta": "ALI115-2020-1-1",
@@ -481,6 +400,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AMU100-2020-1-2
+    {
+        "id_oferta": "AMU100-2020-1-2",
+        "codigo_curso": "AMU100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["13852587-2"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AMU101-2020-1-1
     {
         "id_oferta": "AMU101-2020-1-1",
@@ -502,33 +452,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU101-2020-1-2
-    {
-        "id_oferta": "AMU101-2020-1-2",
-        "codigo_curso": "AMU101",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -593,27 +516,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU105-2020-1-2
+    // AMU105-2020-1-3
     {
-        "id_oferta": "AMU105-2020-1-2",
+        "id_oferta": "AMU105-2020-1-3",
         "codigo_curso": "AMU105",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -651,15 +578,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU109-2020-1-3
+    // AMU109-2020-1-2
     {
-        "id_oferta": "AMU109-2020-1-3",
+        "id_oferta": "AMU109-2020-1-2",
         "codigo_curso": "AMU109",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -678,15 +605,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AST100-2020-1-2
+    // AST100-2020-1-1
     {
-        "id_oferta": "AST100-2020-1-2",
+        "id_oferta": "AST100-2020-1-1",
         "codigo_curso": "AST100",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["19805478-K"],
-        "modalidad": "Taller",
+        "seccion": 1,
+        "rut_docentes": ["7515374-0"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -732,13 +659,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE100-2020-1-1
+    // ATE100-2020-1-2
     {
-        "id_oferta": "ATE100-2020-1-1",
+        "id_oferta": "ATE100-2020-1-2",
         "codigo_curso": "ATE100",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Presencial",
         "evaluacion": [
@@ -786,37 +713,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE101-2020-1-1
-    {
-        "id_oferta": "ATE101-2020-1-1",
-        "codigo_curso": "ATE101",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE101-2020-1-2
     {
         "id_oferta": "ATE101-2020-1-2",
@@ -838,6 +734,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE101-2020-1-3
+    {
+        "id_oferta": "ATE101-2020-1-3",
+        "codigo_curso": "ATE101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -871,6 +798,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE108-2020-1-2
+    {
+        "id_oferta": "ATE108-2020-1-2",
+        "codigo_curso": "ATE108",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE108-2020-1-3
     {
         "id_oferta": "ATE108-2020-1-3",
@@ -880,33 +838,6 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE113-2020-1-1
-    {
-        "id_oferta": "ATE113-2020-1-1",
-        "codigo_curso": "ATE113",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -1010,6 +941,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE121-2020-1-2
+    {
+        "id_oferta": "ATE121-2020-1-2",
+        "codigo_curso": "ATE121",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE139-2020-1-1
     {
         "id_oferta": "ATE139-2020-1-1",
@@ -1031,6 +989,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE139-2020-1-2
+    {
+        "id_oferta": "ATE139-2020-1-2",
+        "codigo_curso": "ATE139",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -1064,37 +1049,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI100-2020-1-1
-    {
-        "id_oferta": "AVI100-2020-1-1",
-        "codigo_curso": "AVI100",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI100-2020-1-2
     {
         "id_oferta": "AVI100-2020-1-2",
@@ -1120,6 +1074,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI100-2020-1-3
+    {
+        "id_oferta": "AVI100-2020-1-3",
+        "codigo_curso": "AVI100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -1269,91 +1250,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI108-2020-1-3
-    {
-        "id_oferta": "AVI108-2020-1-3",
-        "codigo_curso": "AVI108",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI113-2020-1-1
-    {
-        "id_oferta": "AVI113-2020-1-1",
-        "codigo_curso": "AVI113",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI113-2020-1-2
-    {
-        "id_oferta": "AVI113-2020-1-2",
-        "codigo_curso": "AVI113",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI113-2020-1-3
     {
         "id_oferta": "AVI113-2020-1-3",
@@ -1363,6 +1259,33 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI115-2020-1-1
+    {
+        "id_oferta": "AVI115-2020-1-1",
+        "codigo_curso": "AVI115",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -1524,31 +1447,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO100-2020-1-2
+    // BIO100-2020-1-1
     {
-        "id_oferta": "BIO100-2020-1-2",
+        "id_oferta": "BIO100-2020-1-1",
         "codigo_curso": "BIO100",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["14785236-3"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -2036,6 +1955,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIL100-2020-1-2
+    {
+        "id_oferta": "FIL100-2020-1-2",
+        "codigo_curso": "FIL100",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17473475-5"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -2661,6 +2607,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // IND114-2020-1-3
+    {
+        "id_oferta": "IND114-2020-1-3",
+        "codigo_curso": "IND114",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // INF100-2020-1-1
     {
         "id_oferta": "INF100-2020-1-1",
@@ -2935,6 +2908,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MAT101-2020-1-3
+    {
+        "id_oferta": "MAT101-2020-1-3",
+        "codigo_curso": "MAT101",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT103-2020-1-1
     {
         "id_oferta": "MAT103-2020-1-1",
@@ -3151,37 +3155,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT124-2020-1-3
-    {
-        "id_oferta": "MAT124-2020-1-3",
-        "codigo_curso": "MAT124",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["19927431-7"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MEC100-2020-1-2
     {
         "id_oferta": "MEC100-2020-1-2",
@@ -3245,33 +3218,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["22299439-K"],
         "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MEC102-2020-1-2
-    {
-        "id_oferta": "MEC102-2020-1-2",
-        "codigo_curso": "MEC102",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["22299439-K"],
-        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -3742,6 +3688,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEF104-2020-1-1
+    {
+        "id_oferta": "PEF104-2020-1-1",
+        "codigo_curso": "PEF104",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF104-2020-1-2
     {
         "id_oferta": "PEF104-2020-1-2",
@@ -3796,15 +3769,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL100-2020-1-3
+    // PEL100-2020-1-1
     {
-        "id_oferta": "PEL100-2020-1-3",
+        "id_oferta": "PEL100-2020-1-1",
         "codigo_curso": "PEL100",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -3823,27 +3796,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL101-2020-1-1
+    // PEL101-2020-1-2
     {
-        "id_oferta": "PEL101-2020-1-1",
+        "id_oferta": "PEL101-2020-1-2",
         "codigo_curso": "PEL101",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -3881,15 +3854,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL103-2020-1-2
+    // PEL103-2020-1-1
     {
-        "id_oferta": "PEL103-2020-1-2",
+        "id_oferta": "PEL103-2020-1-1",
         "codigo_curso": "PEL103",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -3966,15 +3939,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM100-2020-1-3
+    // PEM100-2020-1-2
     {
-        "id_oferta": "PEM100-2020-1-3",
+        "id_oferta": "PEM100-2020-1-2",
         "codigo_curso": "PEM100",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["12485806-2"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -4014,33 +3987,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN100-2020-1-2
-    {
-        "id_oferta": "PIN100-2020-1-2",
-        "codigo_curso": "PIN100",
-        "anio": 2020,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -4153,6 +4099,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN104-2020-1-1
+    {
+        "id_oferta": "PIN104-2020-1-1",
+        "codigo_curso": "PIN104",
+        "anio": 2020,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -4275,15 +4248,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI100-2020-1-1
+    // PIN116-2020-1-3
     {
-        "id_oferta": "QUI100-2020-1-1",
-        "codigo_curso": "QUI100",
+        "id_oferta": "PIN116-2020-1-3",
+        "codigo_curso": "PIN116",
         "anio": 2020,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Presencial",
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -4404,6 +4377,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI104-2020-2-3
+    {
+        "id_oferta": "ALI104-2020-2-3",
+        "codigo_curso": "ALI104",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -4553,33 +4557,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI112-2020-2-3
-    {
-        "id_oferta": "ALI112-2020-2-3",
-        "codigo_curso": "ALI112",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ALI116-2020-2-2
     {
         "id_oferta": "ALI116-2020-2-2",
@@ -4638,31 +4615,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU102-2020-2-1
+    // AMU102-2020-2-3
     {
-        "id_oferta": "AMU102-2020-2-1",
+        "id_oferta": "AMU102-2020-2-3",
         "codigo_curso": "AMU102",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -4696,77 +4669,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU106-2020-2-3
+    // AMU106-2020-2-2
     {
-        "id_oferta": "AMU106-2020-2-3",
+        "id_oferta": "AMU106-2020-2-2",
         "codigo_curso": "AMU106",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AST100-2020-2-3
+    // AST100-2020-2-1
     {
-        "id_oferta": "AST100-2020-2-3",
+        "id_oferta": "AST100-2020-2-1",
         "codigo_curso": "AST100",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16618863-6"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AST101-2020-2-1
-    {
-        "id_oferta": "AST101-2020-2-1",
-        "codigo_curso": "AST101",
         "anio": 2020,
         "semestre": 2,
         "seccion": 1,
         "rut_docentes": ["7515374-0"],
-        "modalidad": "Seminario",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -4820,6 +4758,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AST101-2020-2-3
+    {
+        "id_oferta": "AST101-2020-2-3",
+        "codigo_curso": "AST101",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["7515374-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE102-2020-2-1
     {
         "id_oferta": "ATE102-2020-2-1",
@@ -4847,27 +4812,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE102-2020-2-3
+    // ATE102-2020-2-2
     {
-        "id_oferta": "ATE102-2020-2-3",
+        "id_oferta": "ATE102-2020-2-2",
         "codigo_curso": "ATE102",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -4990,37 +4955,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE114-2020-2-2
-    {
-        "id_oferta": "ATE114-2020-2-2",
-        "codigo_curso": "ATE114",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE114-2020-2-3
     {
         "id_oferta": "ATE114-2020-2-3",
@@ -5106,6 +5040,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE122-2020-2-3
+    {
+        "id_oferta": "ATE122-2020-2-3",
+        "codigo_curso": "ATE122",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE140-2020-2-1
     {
         "id_oferta": "ATE140-2020-2-1",
@@ -5158,6 +5123,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE140-2020-2-3
+    {
+        "id_oferta": "ATE140-2020-2-3",
+        "codigo_curso": "ATE140",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -5281,6 +5273,33 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI107-2020-2-1
+    {
+        "id_oferta": "AVI107-2020-2-1",
+        "codigo_curso": "AVI107",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -5442,14 +5461,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI114-2020-2-2
+    // AVI114-2020-2-3
     {
-        "id_oferta": "AVI114-2020-2-2",
+        "id_oferta": "AVI114-2020-2-3",
         "codigo_curso": "AVI114",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9854746-0"],
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
@@ -5473,15 +5492,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI117-2020-2-1
+    // AVI117-2020-2-2
     {
-        "id_oferta": "AVI117-2020-2-1",
+        "id_oferta": "AVI117-2020-2-2",
         "codigo_curso": "AVI117",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -5531,6 +5550,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI118-2020-2-1
+    {
+        "id_oferta": "AVI118-2020-2-1",
+        "codigo_curso": "AVI118",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI118-2020-2-2
     {
         "id_oferta": "AVI118-2020-2-2",
@@ -5558,15 +5608,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI118-2020-2-3
+    // AVI123-2020-2-1
     {
-        "id_oferta": "AVI118-2020-2-3",
-        "codigo_curso": "AVI118",
+        "id_oferta": "AVI123-2020-2-1",
+        "codigo_curso": "AVI123",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -5589,15 +5639,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI123-2020-2-1
+    // AVI123-2020-2-2
     {
-        "id_oferta": "AVI123-2020-2-1",
+        "id_oferta": "AVI123-2020-2-2",
         "codigo_curso": "AVI123",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -5701,6 +5751,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // BIO101-2020-2-3
+    {
+        "id_oferta": "BIO101-2020-2-3",
+        "codigo_curso": "BIO101",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["17654321-3"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // BIO103-2020-2-1
     {
         "id_oferta": "BIO103-2020-2-1",
@@ -5753,60 +5834,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO103-2020-2-3
-    {
-        "id_oferta": "BIO103-2020-2-3",
-        "codigo_curso": "BIO103",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["14785236-3"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO104-2020-2-1
-    {
-        "id_oferta": "BIO104-2020-2-1",
-        "codigo_curso": "BIO104",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17587735-5"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -5876,6 +5903,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["26191570-7"],
         "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // CHI101-2020-2-2
+    {
+        "id_oferta": "CHI101-2020-2-2",
+        "codigo_curso": "CHI101",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["26191570-7"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -6077,33 +6131,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN100-2020-2-1
-    {
-        "id_oferta": "FEN100-2020-2-1",
-        "codigo_curso": "FEN100",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -6497,37 +6524,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // GER101-2020-2-3
-    {
-        "id_oferta": "GER101-2020-2-3",
-        "codigo_curso": "GER101",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["10864638-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ICV102-2020-2-1
     {
         "id_oferta": "ICV102-2020-2-1",
@@ -6586,37 +6582,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ICV102-2020-2-3
-    {
-        "id_oferta": "ICV102-2020-2-3",
-        "codigo_curso": "ICV102",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["18393864-9"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // IEL100-2020-2-1
     {
         "id_oferta": "IEL100-2020-2-1",
@@ -6644,46 +6609,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL100-2020-2-3
+    // IEL100-2020-2-2
     {
-        "id_oferta": "IEL100-2020-2-3",
+        "id_oferta": "IEL100-2020-2-2",
         "codigo_curso": "IEL100",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["20968696-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IEL105-2020-2-3
-    {
-        "id_oferta": "IEL105-2020-2-3",
-        "codigo_curso": "IEL105",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20968696-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -6696,6 +6630,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IEL105-2020-2-1
+    {
+        "id_oferta": "IEL105-2020-2-1",
+        "codigo_curso": "IEL105",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["20968696-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -6750,60 +6711,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND100-2020-2-3
-    {
-        "id_oferta": "IND100-2020-2-3",
-        "codigo_curso": "IND100",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["22038728-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND112-2020-2-1
-    {
-        "id_oferta": "IND112-2020-2-1",
-        "codigo_curso": "IND112",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -7260,37 +7167,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT115-2020-2-3
-    {
-        "id_oferta": "MAT115-2020-2-3",
-        "codigo_curso": "MAT115",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -7811,6 +7687,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PED105-2020-2-2
+    {
+        "id_oferta": "PED105-2020-2-2",
+        "codigo_curso": "PED105",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PED107-2020-2-1
     {
         "id_oferta": "PED107-2020-2-1",
@@ -8062,15 +7965,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF107-2020-2-1
+    // PEF107-2020-2-2
     {
-        "id_oferta": "PEF107-2020-2-1",
+        "id_oferta": "PEF107-2020-2-2",
         "codigo_curso": "PEF107",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -8178,27 +8081,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL102-2020-2-3
+    // PEL102-2020-2-2
     {
-        "id_oferta": "PEL102-2020-2-3",
+        "id_oferta": "PEL102-2020-2-2",
         "codigo_curso": "PEL102",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -8263,33 +8166,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL105-2020-2-3
-    {
-        "id_oferta": "PEL105-2020-2-3",
-        "codigo_curso": "PEL105",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["6692662-1"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEL108-2020-2-2
     {
         "id_oferta": "PEL108-2020-2-2",
@@ -8326,33 +8202,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["12485806-2"],
         "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEM101-2020-2-3
-    {
-        "id_oferta": "PEM101-2020-2-3",
-        "codigo_curso": "PEM101",
-        "anio": 2020,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["12485806-2"],
-        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -8560,27 +8409,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN105-2020-2-2
+    // PIN105-2020-2-3
     {
-        "id_oferta": "PIN105-2020-2-2",
+        "id_oferta": "PIN105-2020-2-3",
         "codigo_curso": "PIN105",
         "anio": 2020,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["25874123-4"],
-        "modalidad": "Seminario",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -8612,6 +8461,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN117-2020-2-2
+    {
+        "id_oferta": "PIN117-2020-2-2",
+        "codigo_curso": "PIN117",
+        "anio": 2020,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -8819,27 +8695,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI101-2021-1-1
+    // ALI101-2021-1-3
     {
-        "id_oferta": "ALI101-2021-1-1",
+        "id_oferta": "ALI101-2021-1-3",
         "codigo_curso": "ALI101",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -8931,6 +8807,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ALI105-2021-1-1
+    {
+        "id_oferta": "ALI105-2021-1-1",
+        "codigo_curso": "ALI105",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ALI105-2021-1-2
     {
         "id_oferta": "ALI105-2021-1-2",
@@ -8956,33 +8859,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI105-2021-1-3
-    {
-        "id_oferta": "ALI105-2021-1-3",
-        "codigo_curso": "ALI105",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -9060,6 +8936,37 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["17411599-0"],
         "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI109-2021-1-1
+    {
+        "id_oferta": "ALI109-2021-1-1",
+        "codigo_curso": "ALI109",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -9194,15 +9101,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI111-2021-1-3
+    // ALI113-2021-1-1
     {
-        "id_oferta": "ALI111-2021-1-3",
-        "codigo_curso": "ALI111",
+        "id_oferta": "ALI113-2021-1-1",
+        "codigo_curso": "ALI113",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Presencial",
+        "seccion": 1,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -9242,6 +9149,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI113-2021-1-3
+    {
+        "id_oferta": "ALI113-2021-1-3",
+        "codigo_curso": "ALI113",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -9323,33 +9257,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI117-2021-1-1
-    {
-        "id_oferta": "ALI117-2021-1-1",
-        "codigo_curso": "ALI117",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -9449,33 +9356,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU100-2021-1-2
-    {
-        "id_oferta": "AMU100-2021-1-2",
-        "codigo_curso": "AMU100",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AMU100-2021-1-3
     {
         "id_oferta": "AMU100-2021-1-3",
@@ -9501,33 +9381,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU101-2021-1-1
-    {
-        "id_oferta": "AMU101-2021-1-1",
-        "codigo_curso": "AMU101",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -9592,27 +9445,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU103-2021-1-3
+    // AMU103-2021-1-1
     {
-        "id_oferta": "AMU103-2021-1-3",
+        "id_oferta": "AMU103-2021-1-1",
         "codigo_curso": "AMU103",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Virtual",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -9974,33 +9827,6 @@ db.offerings.insertMany([
         "anio": 2021,
         "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["19805478-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AST102-2021-1-3
-    {
-        "id_oferta": "AST102-2021-1-3",
-        "codigo_curso": "AST102",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
         "rut_docentes": ["19805478-K"],
         "modalidad": "Taller",
         "evaluacion": [
@@ -10415,15 +10241,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE110-2021-1-3
+    // ATE113-2021-1-1
     {
-        "id_oferta": "ATE110-2021-1-3",
-        "codigo_curso": "ATE110",
+        "id_oferta": "ATE113-2021-1-1",
+        "codigo_curso": "ATE113",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -10442,15 +10268,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE113-2021-1-1
+    // ATE113-2021-1-2
     {
-        "id_oferta": "ATE113-2021-1-1",
+        "id_oferta": "ATE113-2021-1-2",
         "codigo_curso": "ATE113",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -10724,6 +10550,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE123-2021-1-3
+    {
+        "id_oferta": "ATE123-2021-1-3",
+        "codigo_curso": "ATE123",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE139-2021-1-1
     {
         "id_oferta": "ATE139-2021-1-1",
@@ -10755,33 +10608,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE139-2021-1-2
-    {
-        "id_oferta": "ATE139-2021-1-2",
-        "codigo_curso": "ATE139",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE139-2021-1-3
     {
         "id_oferta": "ATE139-2021-1-3",
@@ -10803,6 +10629,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE141-2021-1-1
+    {
+        "id_oferta": "ATE141-2021-1-1",
+        "codigo_curso": "ATE141",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -10843,33 +10700,6 @@ db.offerings.insertMany([
         "anio": 2021,
         "semestre": 1,
         "seccion": 3,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE145-2021-1-1
-    {
-        "id_oferta": "ATE145-2021-1-1",
-        "codigo_curso": "ATE145",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -10944,6 +10774,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI100-2021-1-2
+    {
+        "id_oferta": "AVI100-2021-1-2",
+        "codigo_curso": "AVI100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI100-2021-1-3
     {
         "id_oferta": "AVI100-2021-1-3",
@@ -11002,33 +10859,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI102-2021-1-2
-    {
-        "id_oferta": "AVI102-2021-1-2",
-        "codigo_curso": "AVI102",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI102-2021-1-3
     {
         "id_oferta": "AVI102-2021-1-3",
@@ -11060,44 +10890,40 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI106-2021-1-1
+    // AVI106-2021-1-2
     {
-        "id_oferta": "AVI106-2021-1-1",
+        "id_oferta": "AVI106-2021-1-2",
         "codigo_curso": "AVI106",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["9854746-0"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI106-2021-1-3
+    // AVI108-2021-1-2
     {
-        "id_oferta": "AVI106-2021-1-3",
-        "codigo_curso": "AVI106",
+        "id_oferta": "AVI108-2021-1-2",
+        "codigo_curso": "AVI108",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Híbrida",
         "evaluacion": [
@@ -11112,33 +10938,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI108-2021-1-1
-    {
-        "id_oferta": "AVI108-2021-1-1",
-        "codigo_curso": "AVI108",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -11199,6 +10998,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI110-2021-1-2
+    {
+        "id_oferta": "AVI110-2021-1-2",
+        "codigo_curso": "AVI110",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI110-2021-1-3
     {
         "id_oferta": "AVI110-2021-1-3",
@@ -11230,13 +11060,40 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI113-2021-1-2
+    // AVI113-2021-1-1
     {
-        "id_oferta": "AVI113-2021-1-2",
+        "id_oferta": "AVI113-2021-1-1",
         "codigo_curso": "AVI113",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI113-2021-1-3
+    {
+        "id_oferta": "AVI113-2021-1-3",
+        "codigo_curso": "AVI113",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -11284,6 +11141,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI115-2021-1-2
+    {
+        "id_oferta": "AVI115-2021-1-2",
+        "codigo_curso": "AVI115",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI117-2021-1-1
     {
         "id_oferta": "AVI117-2021-1-1",
@@ -11315,14 +11203,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI119-2021-1-2
+    // AVI117-2021-1-2
     {
-        "id_oferta": "AVI119-2021-1-2",
-        "codigo_curso": "AVI119",
+        "id_oferta": "AVI117-2021-1-2",
+        "codigo_curso": "AVI117",
         "anio": 2021,
         "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["9854746-0"],
+        "rut_docentes": ["18594861-7"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -11336,6 +11224,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI119-2021-1-1
+    {
+        "id_oferta": "AVI119-2021-1-1",
+        "codigo_curso": "AVI119",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -11369,33 +11288,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI124-2021-1-1
-    {
-        "id_oferta": "AVI124-2021-1-1",
-        "codigo_curso": "AVI124",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI124-2021-1-2
     {
         "id_oferta": "AVI124-2021-1-2",
@@ -11417,6 +11309,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI124-2021-1-3
+    {
+        "id_oferta": "AVI124-2021-1-3",
+        "codigo_curso": "AVI124",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -11517,6 +11440,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["9854746-0"],
         "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI127-2021-1-2
+    {
+        "id_oferta": "AVI127-2021-1-2",
+        "codigo_curso": "AVI127",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -11755,14 +11705,41 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO105-2021-1-1
+    // BIO102-2021-1-2
     {
-        "id_oferta": "BIO105-2021-1-1",
+        "id_oferta": "BIO102-2021-1-2",
+        "codigo_curso": "BIO102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16387699-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO105-2021-1-2
+    {
+        "id_oferta": "BIO105-2021-1-2",
         "codigo_curso": "BIO105",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["15673890-5"],
+        "seccion": 2,
+        "rut_docentes": ["19853871-K"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
@@ -11843,33 +11820,6 @@ db.offerings.insertMany([
         "anio": 2021,
         "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["14785236-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO112-2021-1-3
-    {
-        "id_oferta": "BIO112-2021-1-3",
-        "codigo_curso": "BIO112",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
         "rut_docentes": ["14785236-3"],
         "modalidad": "Presencial",
         "evaluacion": [
@@ -12149,33 +12099,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CHI102-2021-1-1
-    {
-        "id_oferta": "CHI102-2021-1-1",
-        "codigo_curso": "CHI102",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["26191570-7"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // CHI102-2021-1-2
     {
         "id_oferta": "CHI102-2021-1-2",
@@ -12257,6 +12180,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // CIC100-2021-1-2
+    {
+        "id_oferta": "CIC100-2021-1-2",
+        "codigo_curso": "CIC100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["18336231-3"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // CIC100-2021-1-3
     {
         "id_oferta": "CIC100-2021-1-3",
@@ -12278,37 +12232,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // CIC101-2021-1-1
-    {
-        "id_oferta": "CIC101-2021-1-1",
-        "codigo_curso": "CIC101",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18336231-3"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -12663,6 +12586,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FEN106-2021-1-1
+    {
+        "id_oferta": "FEN106-2021-1-1",
+        "codigo_curso": "FEN106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FEN106-2021-1-2
     {
         "id_oferta": "FEN106-2021-1-2",
@@ -12688,33 +12638,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN106-2021-1-3
-    {
-        "id_oferta": "FEN106-2021-1-3",
-        "codigo_curso": "FEN106",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -13026,15 +12949,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS102-2021-1-2
+    // FIS102-2021-1-3
     {
-        "id_oferta": "FIS102-2021-1-2",
+        "id_oferta": "FIS102-2021-1-3",
         "codigo_curso": "FIS102",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20130684-1"],
+        "seccion": 3,
+        "rut_docentes": ["16393141-9"],
         "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS106-2021-1-1
+    {
+        "id_oferta": "FIS106-2021-1-1",
+        "codigo_curso": "FIS106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["16393141-9"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -13062,33 +13012,6 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["20130684-1"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FIS106-2021-1-3
-    {
-        "id_oferta": "FIS106-2021-1-3",
-        "codigo_curso": "FIS106",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["18934562-3"],
-        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -13424,6 +13347,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // GER102-2021-1-3
+    {
+        "id_oferta": "GER102-2021-1-3",
+        "codigo_curso": "GER102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["10864638-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ICV100-2021-1-1
     {
         "id_oferta": "ICV100-2021-1-1",
@@ -13517,27 +13471,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND100-2021-1-1
+    // IND100-2021-1-2
     {
-        "id_oferta": "IND100-2021-1-1",
+        "id_oferta": "IND100-2021-1-2",
         "codigo_curso": "IND100",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["22038728-3"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["13579246-2"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -13598,27 +13556,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND114-2021-1-3
+    // IND114-2021-1-2
     {
-        "id_oferta": "IND114-2021-1-3",
+        "id_oferta": "IND114-2021-1-2",
         "codigo_curso": "IND114",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["13579246-2"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -13760,33 +13722,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF101-2021-1-3
-    {
-        "id_oferta": "INF101-2021-1-3",
-        "codigo_curso": "INF101",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // INF102-2021-1-1
     {
         "id_oferta": "INF102-2021-1-1",
@@ -13899,31 +13834,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF106-2021-1-3
+    // INF106-2021-1-1
     {
-        "id_oferta": "INF106-2021-1-3",
+        "id_oferta": "INF106-2021-1-1",
         "codigo_curso": "INF106",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["20073348-7"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -14301,15 +14232,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT101-2021-1-3
+    // MAT101-2021-1-2
     {
-        "id_oferta": "MAT101-2021-1-3",
+        "id_oferta": "MAT101-2021-1-2",
         "codigo_curso": "MAT101",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["9157739-9"],
-        "modalidad": "Seminario",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -14583,37 +14514,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT116-2021-1-1
-    {
-        "id_oferta": "MAT116-2021-1-1",
-        "codigo_curso": "MAT116",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT116-2021-1-2
     {
         "id_oferta": "MAT116-2021-1-2",
@@ -14641,6 +14541,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MAT116-2021-1-3
+    {
+        "id_oferta": "MAT116-2021-1-3",
+        "codigo_curso": "MAT116",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT117-2021-1-1
     {
         "id_oferta": "MAT117-2021-1-1",
@@ -14650,6 +14577,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["9157739-9"],
         "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT117-2021-1-2
+    {
+        "id_oferta": "MAT117-2021-1-2",
+        "codigo_curso": "MAT117",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -14708,37 +14662,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["15353897-2"],
         "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT123-2021-1-2
-    {
-        "id_oferta": "MAT123-2021-1-2",
-        "codigo_curso": "MAT123",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -14842,37 +14765,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT124-2021-1-3
-    {
-        "id_oferta": "MAT124-2021-1-3",
-        "codigo_curso": "MAT124",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT135-2021-1-1
     {
         "id_oferta": "MAT135-2021-1-1",
@@ -14965,33 +14857,6 @@ db.offerings.insertMany([
         "anio": 2021,
         "semestre": 1,
         "seccion": 1,
-        "rut_docentes": ["22299439-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MEC100-2021-1-2
-    {
-        "id_oferta": "MEC100-2021-1-2",
-        "codigo_curso": "MEC100",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
         "rut_docentes": ["22299439-K"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -15114,37 +14979,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MEC103-2021-1-1
-    {
-        "id_oferta": "MEC103-2021-1-1",
-        "codigo_curso": "MEC103",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["22299439-K"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -15549,54 +15383,58 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF100-2021-1-1
+    // PEF100-2021-1-2
     {
-        "id_oferta": "PEF100-2021-1-1",
+        "id_oferta": "PEF100-2021-1-2",
         "codigo_curso": "PEF100",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Seminario",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF101-2021-1-1
+    // PEF100-2021-1-3
     {
-        "id_oferta": "PEF101-2021-1-1",
-        "codigo_curso": "PEF101",
+        "id_oferta": "PEF100-2021-1-3",
+        "codigo_curso": "PEF100",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -15630,15 +15468,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF102-2021-1-1
+    // PEF101-2021-1-3
     {
-        "id_oferta": "PEF102-2021-1-1",
+        "id_oferta": "PEF101-2021-1-3",
+        "codigo_curso": "PEF101",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEF102-2021-1-2
+    {
+        "id_oferta": "PEF102-2021-1-2",
         "codigo_curso": "PEF102",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -15715,27 +15580,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF103-2021-1-2
+    // PEF103-2021-1-3
     {
-        "id_oferta": "PEF103-2021-1-2",
+        "id_oferta": "PEF103-2021-1-3",
         "codigo_curso": "PEF103",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -15848,33 +15717,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF108-2021-1-3
-    {
-        "id_oferta": "PEF108-2021-1-3",
-        "codigo_curso": "PEF108",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -16020,33 +15862,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF110-2021-1-3
-    {
-        "id_oferta": "PEF110-2021-1-3",
-        "codigo_curso": "PEF110",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF111-2021-1-1
     {
         "id_oferta": "PEF111-2021-1-1",
@@ -16132,31 +15947,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL100-2021-1-3
+    // PEL100-2021-1-2
     {
-        "id_oferta": "PEL100-2021-1-3",
+        "id_oferta": "PEL100-2021-1-2",
         "codigo_curso": "PEL100",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -16271,27 +16082,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL104-2021-1-2
+    // PEL104-2021-1-3
     {
-        "id_oferta": "PEL104-2021-1-2",
+        "id_oferta": "PEL104-2021-1-3",
         "codigo_curso": "PEL104",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["6692662-1"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -16307,6 +16118,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["6692662-1"],
         "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL106-2021-1-2
+    {
+        "id_oferta": "PEL106-2021-1-2",
+        "codigo_curso": "PEL106",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -16352,15 +16190,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL109-2021-1-3
+    // PEL109-2021-1-1
     {
-        "id_oferta": "PEL109-2021-1-3",
+        "id_oferta": "PEL109-2021-1-1",
         "codigo_curso": "PEL109",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -16383,54 +16221,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL111-2021-1-2
+    // PEL111-2021-1-1
     {
-        "id_oferta": "PEL111-2021-1-2",
+        "id_oferta": "PEL111-2021-1-1",
         "codigo_curso": "PEL111",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["6692662-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEL112-2021-1-1
-    {
-        "id_oferta": "PEL112-2021-1-1",
-        "codigo_curso": "PEL112",
         "anio": 2021,
         "semestre": 1,
         "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -16495,41 +16306,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL117-2021-1-3
+    // PEL117-2021-1-2
     {
-        "id_oferta": "PEL117-2021-1-3",
+        "id_oferta": "PEL117-2021-1-2",
         "codigo_curso": "PEL117",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["6692662-1"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEM100-2021-1-2
-    {
-        "id_oferta": "PEM100-2021-1-2",
-        "codigo_curso": "PEM100",
-        "anio": 2021,
-        "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["12485806-2"],
+        "rut_docentes": ["6692662-1"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -16543,6 +16327,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM100-2021-1-1
+    {
+        "id_oferta": "PEM100-2021-1-1",
+        "codigo_curso": "PEM100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -16607,27 +16422,58 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM105-2021-1-1
+    // PEM102-2021-1-2
     {
-        "id_oferta": "PEM105-2021-1-1",
-        "codigo_curso": "PEM105",
+        "id_oferta": "PEM102-2021-1-2",
+        "codigo_curso": "PEM102",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["15465035-0"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM102-2021-1-3
+    {
+        "id_oferta": "PEM102-2021-1-3",
+        "codigo_curso": "PEM102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -16661,27 +16507,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN100-2021-1-1
+    // PEM105-2021-1-3
     {
-        "id_oferta": "PIN100-2021-1-1",
-        "codigo_curso": "PIN100",
+        "id_oferta": "PEM105-2021-1-3",
+        "codigo_curso": "PEM105",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25874123-4"],
+        "seccion": 3,
+        "rut_docentes": ["15465035-0"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -16709,6 +16559,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN100-2021-1-3
+    {
+        "id_oferta": "PIN100-2021-1-3",
+        "codigo_curso": "PIN100",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -16773,27 +16654,62 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN103-2021-1-1
+    // PIN102-2021-1-3
     {
-        "id_oferta": "PIN103-2021-1-1",
+        "id_oferta": "PIN102-2021-1-3",
+        "codigo_curso": "PIN102",
+        "anio": 2021,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN103-2021-1-2
+    {
+        "id_oferta": "PIN103-2021-1-2",
         "codigo_curso": "PIN103",
         "anio": 2021,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -16875,33 +16791,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN108-2021-1-1
-    {
-        "id_oferta": "PIN108-2021-1-1",
-        "codigo_curso": "PIN108",
-        "anio": 2021,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -17406,27 +17295,58 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI106-2021-2-1
+    // ALI106-2021-2-2
     {
-        "id_oferta": "ALI106-2021-2-1",
+        "id_oferta": "ALI106-2021-2-2",
         "codigo_curso": "ALI106",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
+        "seccion": 2,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI106-2021-2-3
+    {
+        "id_oferta": "ALI106-2021-2-3",
+        "codigo_curso": "ALI106",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -17549,27 +17469,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI110-2021-2-3
+    // ALI110-2021-2-2
     {
-        "id_oferta": "ALI110-2021-2-3",
+        "id_oferta": "ALI110-2021-2-2",
         "codigo_curso": "ALI110",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -17692,15 +17612,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI114-2021-2-2
+    // ALI114-2021-2-3
     {
-        "id_oferta": "ALI114-2021-2-2",
+        "id_oferta": "ALI114-2021-2-3",
         "codigo_curso": "ALI114",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["17411599-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -17773,6 +17693,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ALI116-2021-2-3
+    {
+        "id_oferta": "ALI116-2021-2-3",
+        "codigo_curso": "ALI116",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ALI118-2021-2-1
     {
         "id_oferta": "ALI118-2021-2-1",
@@ -17782,37 +17729,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["17411599-0"],
         "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI118-2021-2-2
-    {
-        "id_oferta": "ALI118-2021-2-2",
-        "codigo_curso": "ALI118",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["17411599-0"],
-        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -17924,27 +17840,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU104-2021-2-3
+    // AMU104-2021-2-1
     {
-        "id_oferta": "AMU104-2021-2-3",
+        "id_oferta": "AMU104-2021-2-1",
         "codigo_curso": "AMU104",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -18067,13 +17987,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU120-2021-2-2
+    // AMU120-2021-2-1
     {
-        "id_oferta": "AMU120-2021-2-2",
+        "id_oferta": "AMU120-2021-2-1",
         "codigo_curso": "AMU120",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["13852587-2"],
         "modalidad": "Presencial",
         "evaluacion": [
@@ -18156,6 +18076,33 @@ db.offerings.insertMany([
         "semestre": 2,
         "seccion": 3,
         "rut_docentes": ["19805478-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AST101-2021-2-1
+    {
+        "id_oferta": "AST101-2021-2-1",
+        "codigo_curso": "AST101",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16954805-6"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -18277,6 +18224,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AST106-2021-2-1
+    {
+        "id_oferta": "AST106-2021-2-1",
+        "codigo_curso": "AST106",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16954805-6"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -18420,33 +18394,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE104-2021-2-2
-    {
-        "id_oferta": "ATE104-2021-2-2",
-        "codigo_curso": "ATE104",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -18793,6 +18740,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE122-2021-2-2
+    {
+        "id_oferta": "ATE122-2021-2-2",
+        "codigo_curso": "ATE122",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE122-2021-2-3
     {
         "id_oferta": "ATE122-2021-2-3",
@@ -18820,15 +18794,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE124-2021-2-2
+    // ATE124-2021-2-1
     {
-        "id_oferta": "ATE124-2021-2-2",
+        "id_oferta": "ATE124-2021-2-1",
         "codigo_curso": "ATE124",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -18994,6 +18968,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE142-2021-2-2
+    {
+        "id_oferta": "ATE142-2021-2-2",
+        "codigo_curso": "ATE142",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE143-2021-2-1
     {
         "id_oferta": "ATE143-2021-2-1",
@@ -19025,15 +19030,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE143-2021-2-2
+    // ATE143-2021-2-3
     {
-        "id_oferta": "ATE143-2021-2-2",
+        "id_oferta": "ATE143-2021-2-3",
         "codigo_curso": "ATE143",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -19052,15 +19057,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE143-2021-2-3
+    // ATE146-2021-2-1
     {
-        "id_oferta": "ATE143-2021-2-3",
-        "codigo_curso": "ATE143",
+        "id_oferta": "ATE146-2021-2-1",
+        "codigo_curso": "ATE146",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -19100,6 +19105,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE146-2021-2-3
+    {
+        "id_oferta": "ATE146-2021-2-3",
+        "codigo_curso": "ATE146",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -19187,6 +19219,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI107-2021-2-1
+    {
+        "id_oferta": "AVI107-2021-2-1",
+        "codigo_curso": "AVI107",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI107-2021-2-3
     {
         "id_oferta": "AVI107-2021-2-3",
@@ -19218,6 +19277,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI109-2021-2-1
+    {
+        "id_oferta": "AVI109-2021-2-1",
+        "codigo_curso": "AVI109",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI109-2021-2-2
     {
         "id_oferta": "AVI109-2021-2-2",
@@ -19239,33 +19325,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI109-2021-2-3
-    {
-        "id_oferta": "AVI109-2021-2-3",
-        "codigo_curso": "AVI109",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -19330,14 +19389,45 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI114-2021-2-3
+    // AVI111-2021-2-3
     {
-        "id_oferta": "AVI114-2021-2-3",
-        "codigo_curso": "AVI114",
+        "id_oferta": "AVI111-2021-2-3",
+        "codigo_curso": "AVI111",
         "anio": 2021,
         "semestre": 2,
         "seccion": 3,
         "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI114-2021-2-1
+    {
+        "id_oferta": "AVI114-2021-2-1",
+        "codigo_curso": "AVI114",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["18594861-7"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -19351,6 +19441,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI114-2021-2-2
+    {
+        "id_oferta": "AVI114-2021-2-2",
+        "codigo_curso": "AVI114",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -19446,6 +19567,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI118-2021-2-1
+    {
+        "id_oferta": "AVI118-2021-2-1",
+        "codigo_curso": "AVI118",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI118-2021-2-2
     {
         "id_oferta": "AVI118-2021-2-2",
@@ -19467,64 +19615,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI118-2021-2-3
-    {
-        "id_oferta": "AVI118-2021-2-3",
-        "codigo_curso": "AVI118",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI120-2021-2-1
-    {
-        "id_oferta": "AVI120-2021-2-1",
-        "codigo_curso": "AVI120",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -19558,6 +19648,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI120-2021-2-3
+    {
+        "id_oferta": "AVI120-2021-2-3",
+        "codigo_curso": "AVI120",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI123-2021-2-1
     {
         "id_oferta": "AVI123-2021-2-1",
@@ -19579,37 +19700,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI123-2021-2-3
-    {
-        "id_oferta": "AVI123-2021-2-3",
-        "codigo_curso": "AVI123",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -19647,15 +19737,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI126-2021-2-2
+    // AVI126-2021-2-3
     {
-        "id_oferta": "AVI126-2021-2-2",
+        "id_oferta": "AVI126-2021-2-3",
         "codigo_curso": "AVI126",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Seminario",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -19705,6 +19795,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI131-2021-2-2
+    {
+        "id_oferta": "AVI131-2021-2-2",
+        "codigo_curso": "AVI131",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI131-2021-2-3
     {
         "id_oferta": "AVI131-2021-2-3",
@@ -19726,6 +19847,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI135-2021-2-1
+    {
+        "id_oferta": "AVI135-2021-2-1",
+        "codigo_curso": "AVI135",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -19840,31 +19992,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO101-2021-2-3
+    // BIO103-2021-2-1
     {
-        "id_oferta": "BIO101-2021-2-3",
-        "codigo_curso": "BIO101",
+        "id_oferta": "BIO103-2021-2-1",
+        "codigo_curso": "BIO103",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17654321-3"],
+        "seccion": 1,
+        "rut_docentes": ["15715770-1"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -20041,15 +20189,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO106-2021-2-3
+    // BIO106-2021-2-2
     {
-        "id_oferta": "BIO106-2021-2-3",
+        "id_oferta": "BIO106-2021-2-2",
         "codigo_curso": "BIO106",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["19853871-K"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["14785236-3"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -20075,33 +20223,6 @@ db.offerings.insertMany([
         "anio": 2021,
         "semestre": 2,
         "seccion": 1,
-        "rut_docentes": ["19853871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO109-2021-2-2
-    {
-        "id_oferta": "BIO109-2021-2-2",
-        "codigo_curso": "BIO109",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
         "rut_docentes": ["19853871-K"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -20176,27 +20297,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO113-2021-2-2
+    // BIO114-2021-2-1
     {
-        "id_oferta": "BIO113-2021-2-2",
-        "codigo_curso": "BIO113",
+        "id_oferta": "BIO114-2021-2-1",
+        "codigo_curso": "BIO114",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["15715770-1"],
-        "modalidad": "Presencial",
+        "seccion": 1,
+        "rut_docentes": ["15673890-5"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -20481,27 +20602,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CHI103-2021-2-1
+    // CHI103-2021-2-2
     {
-        "id_oferta": "CHI103-2021-2-1",
+        "id_oferta": "CHI103-2021-2-2",
         "codigo_curso": "CHI103",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["26191570-7"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -20767,62 +20888,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ENG103-2021-2-2
+    // ENG103-2021-2-3
     {
-        "id_oferta": "ENG103-2021-2-2",
+        "id_oferta": "ENG103-2021-2-3",
         "codigo_curso": "ENG103",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["18088680-K"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN100-2021-2-1
-    {
-        "id_oferta": "FEN100-2021-2-1",
-        "codigo_curso": "FEN100",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -20887,33 +20973,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN102-2021-2-1
-    {
-        "id_oferta": "FEN102-2021-2-1",
-        "codigo_curso": "FEN102",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // FEN102-2021-2-3
     {
         "id_oferta": "FEN102-2021-2-3",
@@ -20941,96 +21000,46 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN104-2021-2-2
+    // FEN104-2021-2-1
     {
-        "id_oferta": "FEN104-2021-2-2",
+        "id_oferta": "FEN104-2021-2-1",
         "codigo_curso": "FEN104",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN104-2021-2-3
-    {
-        "id_oferta": "FEN104-2021-2-3",
-        "codigo_curso": "FEN104",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN107-2021-2-1
-    {
-        "id_oferta": "FEN107-2021-2-1",
-        "codigo_curso": "FEN107",
         "anio": 2021,
         "semestre": 2,
         "seccion": 1,
         "rut_docentes": ["17544694-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN107-2021-2-2
+    // FEN107-2021-2-3
     {
-        "id_oferta": "FEN107-2021-2-2",
+        "id_oferta": "FEN107-2021-2-3",
         "codigo_curso": "FEN107",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["17544694-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -21080,14 +21089,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN114-2021-2-2
+    // FEN114-2021-2-3
     {
-        "id_oferta": "FEN114-2021-2-2",
+        "id_oferta": "FEN114-2021-2-3",
         "codigo_curso": "FEN114",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["17544694-K"],
+        "seccion": 3,
+        "rut_docentes": ["12720361-K"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
@@ -21304,31 +21313,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS104-2021-2-1
+    // FIS104-2021-2-2
     {
-        "id_oferta": "FIS104-2021-2-1",
+        "id_oferta": "FIS104-2021-2-2",
         "codigo_curso": "FIS104",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20130684-1"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -21416,27 +21421,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS107-2021-2-3
+    // FIS107-2021-2-2
     {
-        "id_oferta": "FIS107-2021-2-3",
+        "id_oferta": "FIS107-2021-2-2",
         "codigo_curso": "FIS107",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20130684-1"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["16393141-9"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -21528,31 +21533,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS115-2021-2-1
+    // FIS115-2021-2-2
     {
-        "id_oferta": "FIS115-2021-2-1",
+        "id_oferta": "FIS115-2021-2-2",
         "codigo_curso": "FIS115",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20130684-1"],
-        "modalidad": "Virtual",
+        "seccion": 2,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -21715,6 +21716,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FRA103-2021-2-1
+    {
+        "id_oferta": "FRA103-2021-2-1",
+        "codigo_curso": "FRA103",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -22007,6 +22039,60 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // GER103-2021-2-3
+    {
+        "id_oferta": "GER103-2021-2-3",
+        "codigo_curso": "GER103",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["10864638-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ICV101-2021-2-1
+    {
+        "id_oferta": "ICV101-2021-2-1",
+        "codigo_curso": "ICV101",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["18393864-9"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ICV101-2021-2-2
     {
         "id_oferta": "ICV101-2021-2-2",
@@ -22088,13 +22174,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL100-2021-2-2
+    // IEL100-2021-2-1
     {
-        "id_oferta": "IEL100-2021-2-2",
+        "id_oferta": "IEL100-2021-2-1",
         "codigo_curso": "IEL100",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["20968696-1"],
         "modalidad": "Taller",
         "evaluacion": [
@@ -22200,14 +22286,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND100-2021-2-2
+    // IND100-2021-2-3
     {
-        "id_oferta": "IND100-2021-2-2",
+        "id_oferta": "IND100-2021-2-3",
         "codigo_curso": "IND100",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["13579246-2"],
+        "seccion": 3,
+        "rut_docentes": ["22038728-3"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
@@ -22316,15 +22402,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND112-2021-2-3
+    // IND112-2021-2-1
     {
-        "id_oferta": "IND112-2021-2-3",
+        "id_oferta": "IND112-2021-2-1",
         "codigo_curso": "IND112",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["13579246-2"],
+        "seccion": 1,
+        "rut_docentes": ["22038728-3"],
         "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND112-2021-2-2
+    {
+        "id_oferta": "IND112-2021-2-2",
+        "codigo_curso": "IND112",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -22455,33 +22568,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF103-2021-2-2
-    {
-        "id_oferta": "INF103-2021-2-2",
-        "codigo_curso": "INF103",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // INF103-2021-2-3
     {
         "id_oferta": "INF103-2021-2-3",
@@ -22565,33 +22651,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ITA100-2021-2-3
-    {
-        "id_oferta": "ITA100-2021-2-3",
-        "codigo_curso": "ITA100",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["18088680-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -22683,6 +22742,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ITA103-2021-2-1
+    {
+        "id_oferta": "ITA103-2021-2-1",
+        "codigo_curso": "ITA103",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ITA103-2021-2-2
     {
         "id_oferta": "ITA103-2021-2-2",
@@ -22737,27 +22823,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // JAP100-2021-2-3
+    // JAP100-2021-2-2
     {
-        "id_oferta": "JAP100-2021-2-3",
+        "id_oferta": "JAP100-2021-2-2",
         "codigo_curso": "JAP100",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["26191570-7"],
-        "modalidad": "Híbrida",
+        "seccion": 2,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -23011,33 +23101,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT105-2021-2-1
-    {
-        "id_oferta": "MAT105-2021-2-1",
-        "codigo_curso": "MAT105",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT105-2021-2-2
     {
         "id_oferta": "MAT105-2021-2-2",
@@ -23063,6 +23126,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT105-2021-2-3
+    {
+        "id_oferta": "MAT105-2021-2-3",
+        "codigo_curso": "MAT105",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -23100,15 +23190,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT107-2021-2-2
+    // MAT107-2021-2-3
     {
-        "id_oferta": "MAT107-2021-2-2",
+        "id_oferta": "MAT107-2021-2-3",
         "codigo_curso": "MAT107",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Virtual",
+        "seccion": 3,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -23127,42 +23217,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT109-2021-2-2
+    // MAT109-2021-2-1
     {
-        "id_oferta": "MAT109-2021-2-2",
+        "id_oferta": "MAT109-2021-2-1",
         "codigo_curso": "MAT109",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["15353897-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT115-2021-2-1
-    {
-        "id_oferta": "MAT115-2021-2-1",
-        "codigo_curso": "MAT115",
-        "anio": 2021,
-        "semestre": 2,
         "seccion": 1,
-        "rut_docentes": ["19927431-7"],
-        "modalidad": "Híbrida",
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -23185,15 +23248,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT115-2021-2-2
+    // MAT115-2021-2-1
     {
-        "id_oferta": "MAT115-2021-2-2",
+        "id_oferta": "MAT115-2021-2-1",
         "codigo_curso": "MAT115",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Seminario",
+        "seccion": 1,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -23359,33 +23422,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT118-2021-2-2
-    {
-        "id_oferta": "MAT118-2021-2-2",
-        "codigo_curso": "MAT118",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["15353897-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT125-2021-2-1
     {
         "id_oferta": "MAT125-2021-2-1",
@@ -23438,6 +23474,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT125-2021-2-3
+    {
+        "id_oferta": "MAT125-2021-2-3",
+        "codigo_curso": "MAT125",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -23587,33 +23650,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT135-2021-2-3
-    {
-        "id_oferta": "MAT135-2021-2-3",
-        "codigo_curso": "MAT135",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["19927431-7"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT136-2021-2-1
     {
         "id_oferta": "MAT136-2021-2-1",
@@ -23693,6 +23729,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT141-2021-2-1
+    {
+        "id_oferta": "MAT141-2021-2-1",
+        "codigo_curso": "MAT141",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -23917,6 +23984,64 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC116-2021-2-2
+    {
+        "id_oferta": "MEC116-2021-2-2",
+        "codigo_curso": "MEC116",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC116-2021-2-3
+    {
+        "id_oferta": "MEC116-2021-2-3",
+        "codigo_curso": "MEC116",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -24290,15 +24415,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PED107-2021-2-2
+    // PED107-2021-2-3
     {
-        "id_oferta": "PED107-2021-2-2",
+        "id_oferta": "PED107-2021-2-3",
         "codigo_curso": "PED107",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["8178061-7"],
-        "modalidad": "Taller",
+        "seccion": 3,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -24348,6 +24473,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PED109-2021-2-2
+    {
+        "id_oferta": "PED109-2021-2-2",
+        "codigo_curso": "PED109",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PED109-2021-2-3
     {
         "id_oferta": "PED109-2021-2-3",
@@ -24375,27 +24527,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF105-2021-2-1
+    // PEF105-2021-2-3
     {
-        "id_oferta": "PEF105-2021-2-1",
+        "id_oferta": "PEF105-2021-2-3",
         "codigo_curso": "PEF105",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -24429,54 +24585,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF106-2021-2-2
+    // PEF106-2021-2-3
     {
-        "id_oferta": "PEF106-2021-2-2",
+        "id_oferta": "PEF106-2021-2-3",
         "codigo_curso": "PEF106",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF107-2021-2-1
-    {
-        "id_oferta": "PEF107-2021-2-1",
-        "codigo_curso": "PEF107",
-        "anio": 2021,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -24539,6 +24672,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEF112-2021-2-2
+    {
+        "id_oferta": "PEF112-2021-2-2",
+        "codigo_curso": "PEF112",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -24823,27 +24983,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL102-2021-2-2
+    // PEL102-2021-2-3
     {
-        "id_oferta": "PEL102-2021-2-2",
+        "id_oferta": "PEL102-2021-2-3",
         "codigo_curso": "PEL102",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["6692662-1"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -24931,58 +25091,54 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL108-2021-2-1
+    // PEL108-2021-2-2
     {
-        "id_oferta": "PEL108-2021-2-1",
+        "id_oferta": "PEL108-2021-2-2",
         "codigo_curso": "PEL108",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Seminario",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL113-2021-2-2
+    // PEL113-2021-2-1
     {
-        "id_oferta": "PEL113-2021-2-2",
+        "id_oferta": "PEL113-2021-2-1",
         "codigo_curso": "PEL113",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -25271,31 +25427,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN101-2021-2-1
+    // PIN101-2021-2-3
     {
-        "id_oferta": "PIN101-2021-2-1",
+        "id_oferta": "PIN101-2021-2-3",
         "codigo_curso": "PIN101",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -25387,13 +25539,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN109-2021-2-1
+    // PIN107-2021-2-3
     {
-        "id_oferta": "PIN109-2021-2-1",
-        "codigo_curso": "PIN109",
+        "id_oferta": "PIN107-2021-2-3",
+        "codigo_curso": "PIN107",
         "anio": 2021,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Virtual",
         "evaluacion": [
@@ -25427,6 +25579,33 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN109-2021-2-3
+    {
+        "id_oferta": "PIN109-2021-2-3",
+        "codigo_curso": "PIN109",
+        "anio": 2021,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -25607,15 +25786,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI103-2022-1-2
+    // ALI100-2022-1-3
     {
-        "id_oferta": "ALI103-2022-1-2",
-        "codigo_curso": "ALI103",
+        "id_oferta": "ALI100-2022-1-3",
+        "codigo_curso": "ALI100",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Seminario",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -25628,6 +25807,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI103-2022-1-1
+    {
+        "id_oferta": "ALI103-2022-1-1",
+        "codigo_curso": "ALI103",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -25723,27 +25933,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI107-2022-1-1
+    // ALI107-2022-1-2
     {
-        "id_oferta": "ALI107-2022-1-1",
+        "id_oferta": "ALI107-2022-1-2",
         "codigo_curso": "ALI107",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25864112-4"],
+        "seccion": 2,
+        "rut_docentes": ["17411599-0"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -25835,27 +26049,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI111-2022-1-2
+    // ALI111-2022-1-1
     {
-        "id_oferta": "ALI111-2022-1-2",
+        "id_oferta": "ALI111-2022-1-1",
         "codigo_curso": "ALI111",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -25951,31 +26165,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI115-2022-1-3
+    // ALI115-2022-1-1
     {
-        "id_oferta": "ALI115-2022-1-3",
+        "id_oferta": "ALI115-2022-1-1",
         "codigo_curso": "ALI115",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["17411599-0"],
-        "modalidad": "Seminario",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -26036,6 +26246,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ALI117-2022-1-3
+    {
+        "id_oferta": "ALI117-2022-1-3",
+        "codigo_curso": "ALI117",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ALI119-2022-1-1
     {
         "id_oferta": "ALI119-2022-1-1",
@@ -26067,15 +26308,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI119-2022-1-3
+    // ALI119-2022-1-2
     {
-        "id_oferta": "ALI119-2022-1-3",
+        "id_oferta": "ALI119-2022-1-2",
         "codigo_curso": "ALI119",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI123-2022-1-1
+    {
+        "id_oferta": "ALI123-2022-1-1",
+        "codigo_curso": "ALI123",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -26094,15 +26362,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI123-2022-1-3
+    // ALI123-2022-1-2
     {
-        "id_oferta": "ALI123-2022-1-3",
+        "id_oferta": "ALI123-2022-1-2",
         "codigo_curso": "ALI123",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -26152,58 +26420,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI127-2022-1-3
+    // AMU100-2022-1-2
     {
-        "id_oferta": "ALI127-2022-1-3",
-        "codigo_curso": "ALI127",
+        "id_oferta": "AMU100-2022-1-2",
+        "codigo_curso": "AMU100",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Virtual",
+        "seccion": 2,
+        "rut_docentes": ["13852587-2"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU100-2022-1-1
-    {
-        "id_oferta": "AMU100-2022-1-1",
-        "codigo_curso": "AMU100",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -26231,6 +26468,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AMU101-2022-1-1
+    {
+        "id_oferta": "AMU101-2022-1-1",
+        "codigo_curso": "AMU101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["13852587-2"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -26289,33 +26557,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU103-2022-1-1
-    {
-        "id_oferta": "AMU103-2022-1-1",
-        "codigo_curso": "AMU103",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -26581,15 +26822,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU109-2022-1-3
+    // AMU109-2022-1-2
     {
-        "id_oferta": "AMU109-2022-1-3",
+        "id_oferta": "AMU109-2022-1-2",
         "codigo_curso": "AMU109",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Taller",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -26770,15 +27011,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU114-2022-1-1
+    // AMU113-2022-1-3
     {
-        "id_oferta": "AMU114-2022-1-1",
-        "codigo_curso": "AMU114",
+        "id_oferta": "AMU113-2022-1-3",
+        "codigo_curso": "AMU113",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Virtual",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -26791,6 +27032,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AMU114-2022-1-3
+    {
+        "id_oferta": "AMU114-2022-1-3",
+        "codigo_curso": "AMU114",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["13852587-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -26859,54 +27131,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU117-2022-1-3
+    // AMU121-2022-1-2
     {
-        "id_oferta": "AMU117-2022-1-3",
-        "codigo_curso": "AMU117",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU121-2022-1-1
-    {
-        "id_oferta": "AMU121-2022-1-1",
+        "id_oferta": "AMU121-2022-1-2",
         "codigo_curso": "AMU121",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -27002,6 +27251,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AST102-2022-1-2
+    {
+        "id_oferta": "AST102-2022-1-2",
+        "codigo_curso": "AST102",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AST102-2022-1-3
     {
         "id_oferta": "AST102-2022-1-3",
@@ -27029,40 +27309,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AST105-2022-1-1
+    // AST105-2022-1-2
     {
-        "id_oferta": "AST105-2022-1-1",
+        "id_oferta": "AST105-2022-1-2",
         "codigo_curso": "AST105",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["7515374-0"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AST105-2022-1-3
-    {
-        "id_oferta": "AST105-2022-1-3",
-        "codigo_curso": "AST105",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["19805478-K"],
         "modalidad": "Taller",
         "evaluacion": [
@@ -27226,27 +27479,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE101-2022-1-1
+    // ATE101-2022-1-2
     {
-        "id_oferta": "ATE101-2022-1-1",
+        "id_oferta": "ATE101-2022-1-2",
         "codigo_curso": "ATE101",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Híbrida",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -27315,68 +27572,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE103-2022-1-2
-    {
-        "id_oferta": "ATE103-2022-1-2",
-        "codigo_curso": "ATE103",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE103-2022-1-3
-    {
-        "id_oferta": "ATE103-2022-1-3",
-        "codigo_curso": "ATE103",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE105-2022-1-1
     {
         "id_oferta": "ATE105-2022-1-1",
@@ -27386,37 +27581,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE105-2022-1-2
-    {
-        "id_oferta": "ATE105-2022-1-2",
-        "codigo_curso": "ATE105",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -27479,6 +27643,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE108-2022-1-2
+    {
+        "id_oferta": "ATE108-2022-1-2",
+        "codigo_curso": "ATE108",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -27603,33 +27794,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE112-2022-1-1
-    {
-        "id_oferta": "ATE112-2022-1-1",
-        "codigo_curso": "ATE112",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -27914,6 +28078,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE117-2022-1-3
+    {
+        "id_oferta": "ATE117-2022-1-3",
+        "codigo_curso": "ATE117",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE121-2022-1-1
     {
         "id_oferta": "ATE121-2022-1-1",
@@ -28076,37 +28267,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE125-2022-1-1
-    {
-        "id_oferta": "ATE125-2022-1-1",
-        "codigo_curso": "ATE125",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE125-2022-1-2
     {
         "id_oferta": "ATE125-2022-1-2",
@@ -28192,37 +28352,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE126-2022-1-2
-    {
-        "id_oferta": "ATE126-2022-1-2",
-        "codigo_curso": "ATE126",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ATE126-2022-1-3
     {
         "id_oferta": "ATE126-2022-1-3",
@@ -28275,33 +28404,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE139-2022-1-2
-    {
-        "id_oferta": "ATE139-2022-1-2",
-        "codigo_curso": "ATE139",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -28474,33 +28576,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE145-2022-1-3
-    {
-        "id_oferta": "ATE145-2022-1-3",
-        "codigo_curso": "ATE145",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI100-2022-1-1
     {
         "id_oferta": "AVI100-2022-1-1",
@@ -28555,31 +28630,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI102-2022-1-3
+    // AVI102-2022-1-2
     {
-        "id_oferta": "AVI102-2022-1-3",
+        "id_oferta": "AVI102-2022-1-2",
         "codigo_curso": "AVI102",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -28613,27 +28684,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI104-2022-1-2
+    // AVI104-2022-1-3
     {
-        "id_oferta": "AVI104-2022-1-2",
+        "id_oferta": "AVI104-2022-1-3",
         "codigo_curso": "AVI104",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Taller",
+        "seccion": 3,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -28674,33 +28749,6 @@ db.offerings.insertMany([
         "anio": 2022,
         "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI106-2022-1-3
-    {
-        "id_oferta": "AVI106-2022-1-3",
-        "codigo_curso": "AVI106",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -28833,6 +28881,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI112-2022-1-1
+    {
+        "id_oferta": "AVI112-2022-1-1",
+        "codigo_curso": "AVI112",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI112-2022-1-2
     {
         "id_oferta": "AVI112-2022-1-2",
@@ -28891,13 +28966,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI113-2022-1-2
+    // AVI113-2022-1-1
     {
-        "id_oferta": "AVI113-2022-1-2",
+        "id_oferta": "AVI113-2022-1-1",
         "codigo_curso": "AVI113",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["9854746-0"],
         "modalidad": "Híbrida",
         "evaluacion": [
@@ -28912,37 +28987,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI113-2022-1-3
-    {
-        "id_oferta": "AVI113-2022-1-3",
-        "codigo_curso": "AVI113",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -28976,54 +29020,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI115-2022-1-3
+    // AVI115-2022-1-2
     {
-        "id_oferta": "AVI115-2022-1-3",
+        "id_oferta": "AVI115-2022-1-2",
         "codigo_curso": "AVI115",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Taller",
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI117-2022-1-1
-    {
-        "id_oferta": "AVI117-2022-1-1",
-        "codigo_curso": "AVI117",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -29061,27 +29078,54 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI119-2022-1-2
+    // AVI117-2022-1-3
     {
-        "id_oferta": "AVI119-2022-1-2",
-        "codigo_curso": "AVI119",
+        "id_oferta": "AVI117-2022-1-3",
+        "codigo_curso": "AVI117",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Híbrida",
+        "seccion": 3,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI119-2022-1-1
+    {
+        "id_oferta": "AVI119-2022-1-1",
+        "codigo_curso": "AVI119",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -29177,33 +29221,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI121-2022-1-3
-    {
-        "id_oferta": "AVI121-2022-1-3",
-        "codigo_curso": "AVI121",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI124-2022-1-1
     {
         "id_oferta": "AVI124-2022-1-1",
@@ -29235,42 +29252,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI124-2022-1-2
+    // AVI124-2022-1-3
     {
-        "id_oferta": "AVI124-2022-1-2",
+        "id_oferta": "AVI124-2022-1-3",
         "codigo_curso": "AVI124",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI125-2022-1-2
-    {
-        "id_oferta": "AVI125-2022-1-2",
-        "codigo_curso": "AVI125",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["18594861-7"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -29287,6 +29277,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI125-2022-1-1
+    {
+        "id_oferta": "AVI125-2022-1-1",
+        "codigo_curso": "AVI125",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -29320,27 +29337,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI127-2022-1-1
+    // AVI127-2022-1-2
     {
-        "id_oferta": "AVI127-2022-1-1",
+        "id_oferta": "AVI127-2022-1-2",
         "codigo_curso": "AVI127",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -29356,33 +29377,6 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["9854746-0"],
         "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI133-2022-1-1
-    {
-        "id_oferta": "AVI133-2022-1-1",
-        "codigo_curso": "AVI133",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -29598,60 +29592,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI137-2022-1-3
-    {
-        "id_oferta": "AVI137-2022-1-3",
-        "codigo_curso": "AVI137",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO100-2022-1-1
-    {
-        "id_oferta": "BIO100-2022-1-1",
-        "codigo_curso": "BIO100",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["14785236-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // BIO100-2022-1-2
     {
         "id_oferta": "BIO100-2022-1-2",
@@ -29733,37 +29673,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO101-2022-1-2
-    {
-        "id_oferta": "BIO101-2022-1-2",
-        "codigo_curso": "BIO101",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["15715770-1"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // BIO101-2022-1-3
     {
         "id_oferta": "BIO101-2022-1-3",
@@ -29818,6 +29727,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // BIO102-2022-1-2
+    {
+        "id_oferta": "BIO102-2022-1-2",
+        "codigo_curso": "BIO102",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // BIO102-2022-1-3
     {
         "id_oferta": "BIO102-2022-1-3",
@@ -29845,31 +29781,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO105-2022-1-1
+    // BIO105-2022-1-2
     {
-        "id_oferta": "BIO105-2022-1-1",
+        "id_oferta": "BIO105-2022-1-2",
         "codigo_curso": "BIO105",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["16387699-K"],
-        "modalidad": "Taller",
+        "seccion": 2,
+        "rut_docentes": ["14785236-3"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -29934,6 +29866,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // BIO107-2022-1-2
+    {
+        "id_oferta": "BIO107-2022-1-2",
+        "codigo_curso": "BIO107",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // BIO107-2022-1-3
     {
         "id_oferta": "BIO107-2022-1-3",
@@ -29959,6 +29918,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO110-2022-1-1
+    {
+        "id_oferta": "BIO110-2022-1-1",
+        "codigo_curso": "BIO110",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["19853871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -29992,15 +29978,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO110-2022-1-3
+    // BIO112-2022-1-1
     {
-        "id_oferta": "BIO110-2022-1-3",
-        "codigo_curso": "BIO110",
+        "id_oferta": "BIO112-2022-1-1",
+        "codigo_curso": "BIO112",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["15673890-5"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -30023,15 +30009,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO112-2022-1-1
+    // BIO112-2022-1-2
     {
-        "id_oferta": "BIO112-2022-1-1",
+        "id_oferta": "BIO112-2022-1-2",
         "codigo_curso": "BIO112",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["15673890-5"],
-        "modalidad": "Híbrida",
+        "seccion": 2,
+        "rut_docentes": ["15715770-1"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -30201,27 +30187,58 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO121-2022-1-1
+    // BIO119-2022-1-3
     {
-        "id_oferta": "BIO121-2022-1-1",
-        "codigo_curso": "BIO121",
+        "id_oferta": "BIO119-2022-1-3",
+        "codigo_curso": "BIO119",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["17587735-5"],
-        "modalidad": "Presencial",
+        "seccion": 3,
+        "rut_docentes": ["15673890-5"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO121-2022-1-2
+    {
+        "id_oferta": "BIO121-2022-1-2",
+        "codigo_curso": "BIO121",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["14785236-3"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -30626,33 +30643,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CHI102-2022-1-2
-    {
-        "id_oferta": "CHI102-2022-1-2",
-        "codigo_curso": "CHI102",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["26191570-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // CHI102-2022-1-3
     {
         "id_oferta": "CHI102-2022-1-3",
@@ -30680,27 +30670,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CHI104-2022-1-1
+    // CHI104-2022-1-2
     {
-        "id_oferta": "CHI104-2022-1-1",
+        "id_oferta": "CHI104-2022-1-2",
         "codigo_curso": "CHI104",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["26191570-7"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -30974,6 +30968,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ENG101-2022-1-1
+    {
+        "id_oferta": "ENG101-2022-1-1",
+        "codigo_curso": "ENG101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["18088680-K"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ENG101-2022-1-2
     {
         "id_oferta": "ENG101-2022-1-2",
@@ -31001,15 +31022,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ENG101-2022-1-3
+    // ENG102-2022-1-1
     {
-        "id_oferta": "ENG101-2022-1-3",
-        "codigo_curso": "ENG101",
+        "id_oferta": "ENG102-2022-1-1",
+        "codigo_curso": "ENG102",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["18088680-K"],
-        "modalidad": "Taller",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -31152,37 +31173,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ENG104-2022-1-3
-    {
-        "id_oferta": "ENG104-2022-1-3",
-        "codigo_curso": "ENG104",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["18088680-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // FEN101-2022-1-1
     {
         "id_oferta": "FEN101-2022-1-1",
@@ -31295,6 +31285,64 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FEN103-2022-1-3
+    {
+        "id_oferta": "FEN103-2022-1-3",
+        "codigo_curso": "FEN103",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN105-2022-1-1
+    {
+        "id_oferta": "FEN105-2022-1-1",
+        "codigo_curso": "FEN105",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FEN105-2022-1-2
     {
         "id_oferta": "FEN105-2022-1-2",
@@ -31326,15 +31374,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN106-2022-1-2
+    // FEN106-2022-1-3
     {
-        "id_oferta": "FEN106-2022-1-2",
+        "id_oferta": "FEN106-2022-1-3",
         "codigo_curso": "FEN106",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Híbrida",
+        "seccion": 3,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -31347,37 +31395,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN108-2022-1-1
-    {
-        "id_oferta": "FEN108-2022-1-1",
-        "codigo_curso": "FEN108",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -31523,6 +31540,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FEN113-2022-1-3
+    {
+        "id_oferta": "FEN113-2022-1-3",
+        "codigo_curso": "FEN113",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FEN115-2022-1-1
     {
         "id_oferta": "FEN115-2022-1-1",
@@ -31544,37 +31592,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN115-2022-1-3
-    {
-        "id_oferta": "FEN115-2022-1-3",
-        "codigo_curso": "FEN115",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -31886,37 +31903,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS102-2022-1-1
-    {
-        "id_oferta": "FIS102-2022-1-1",
-        "codigo_curso": "FIS102",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18934562-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // FIS102-2022-1-2
     {
         "id_oferta": "FIS102-2022-1-2",
@@ -31975,33 +31961,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS104-2022-1-1
-    {
-        "id_oferta": "FIS104-2022-1-1",
-        "codigo_curso": "FIS104",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18934562-3"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // FIS104-2022-1-3
     {
         "id_oferta": "FIS104-2022-1-3",
@@ -32029,27 +31988,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS105-2022-1-1
+    // FIS105-2022-1-3
     {
-        "id_oferta": "FIS105-2022-1-1",
+        "id_oferta": "FIS105-2022-1-3",
         "codigo_curso": "FIS105",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["20130684-1"],
-        "modalidad": "Seminario",
+        "seccion": 3,
+        "rut_docentes": ["15966356-6"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -32137,6 +32100,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FIS108-2022-1-1
+    {
+        "id_oferta": "FIS108-2022-1-1",
+        "codigo_curso": "FIS108",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FIS108-2022-1-2
     {
         "id_oferta": "FIS108-2022-1-2",
@@ -32158,33 +32148,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FIS108-2022-1-3
-    {
-        "id_oferta": "FIS108-2022-1-3",
-        "codigo_curso": "FIS108",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20130684-1"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -32245,15 +32208,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS114-2022-1-1
+    // FIS110-2022-1-3
     {
-        "id_oferta": "FIS114-2022-1-1",
+        "id_oferta": "FIS110-2022-1-3",
+        "codigo_curso": "FIS110",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS114-2022-1-3
+    {
+        "id_oferta": "FIS114-2022-1-3",
         "codigo_curso": "FIS114",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["18934562-3"],
-        "modalidad": "Presencial",
+        "seccion": 3,
+        "rut_docentes": ["15966356-6"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -32272,31 +32262,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS116-2022-1-2
+    // FIS116-2022-1-3
     {
-        "id_oferta": "FIS116-2022-1-2",
+        "id_oferta": "FIS116-2022-1-3",
         "codigo_curso": "FIS116",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20130684-1"],
+        "seccion": 3,
+        "rut_docentes": ["15966356-6"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -32693,37 +32679,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FRA104-2022-1-3
-    {
-        "id_oferta": "FRA104-2022-1-3",
-        "codigo_curso": "FRA104",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["19001845-8"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // GER100-2022-1-1
     {
         "id_oferta": "GER100-2022-1-1",
@@ -32857,6 +32812,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // GER101-2022-1-3
+    {
+        "id_oferta": "GER101-2022-1-3",
+        "codigo_curso": "GER101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["10864638-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -33010,31 +32996,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ICV100-2022-1-3
+    // ICV100-2022-1-2
     {
-        "id_oferta": "ICV100-2022-1-3",
+        "id_oferta": "ICV100-2022-1-2",
         "codigo_curso": "ICV100",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["18393864-9"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -33126,15 +33108,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL100-2022-1-1
+    // IEL100-2022-1-2
     {
-        "id_oferta": "IEL100-2022-1-1",
+        "id_oferta": "IEL100-2022-1-2",
         "codigo_curso": "IEL100",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20968696-1"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -33238,27 +33220,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL101-2022-1-3
+    // IEL104-2022-1-1
     {
-        "id_oferta": "IEL101-2022-1-3",
-        "codigo_curso": "IEL101",
+        "id_oferta": "IEL104-2022-1-1",
+        "codigo_curso": "IEL104",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["20968696-1"],
-        "modalidad": "Taller",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -33292,27 +33278,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND100-2022-1-1
+    // IEL104-2022-1-3
     {
-        "id_oferta": "IND100-2022-1-1",
-        "codigo_curso": "IND100",
+        "id_oferta": "IEL104-2022-1-3",
+        "codigo_curso": "IEL104",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["22038728-3"],
+        "seccion": 3,
+        "rut_docentes": ["20968696-1"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -33344,33 +33334,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND100-2022-1-3
-    {
-        "id_oferta": "IND100-2022-1-3",
-        "codigo_curso": "IND100",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -33431,37 +33394,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND102-2022-1-1
-    {
-        "id_oferta": "IND102-2022-1-1",
-        "codigo_curso": "IND102",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["22038728-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // IND102-2022-1-2
     {
         "id_oferta": "IND102-2022-1-2",
@@ -33502,6 +33434,33 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["22038728-3"],
         "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND112-2022-1-1
+    {
+        "id_oferta": "IND112-2022-1-1",
+        "codigo_curso": "IND112",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -33599,33 +33558,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND114-2022-1-3
-    {
-        "id_oferta": "IND114-2022-1-3",
-        "codigo_curso": "IND114",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -33833,6 +33765,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // INF101-2022-1-2
+    {
+        "id_oferta": "INF101-2022-1-2",
+        "codigo_curso": "INF101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // INF101-2022-1-3
     {
         "id_oferta": "INF101-2022-1-3",
@@ -33941,42 +33904,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF105-2022-1-1
+    // INF105-2022-1-3
     {
-        "id_oferta": "INF105-2022-1-1",
+        "id_oferta": "INF105-2022-1-3",
         "codigo_curso": "INF105",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // INF106-2022-1-3
-    {
-        "id_oferta": "INF106-2022-1-3",
-        "codigo_curso": "INF106",
         "anio": 2022,
         "semestre": 1,
         "seccion": 3,
         "rut_docentes": ["20073348-7"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -33989,6 +33925,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF106-2022-1-1
+    {
+        "id_oferta": "INF106-2022-1-1",
+        "codigo_curso": "INF106",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -34022,27 +33989,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF115-2022-1-3
+    // INF115-2022-1-2
     {
-        "id_oferta": "INF115-2022-1-3",
+        "id_oferta": "INF115-2022-1-2",
         "codigo_curso": "INF115",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["20073348-7"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -34132,6 +34099,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ITA101-2022-1-1
+    {
+        "id_oferta": "ITA101-2022-1-1",
+        "codigo_curso": "ITA101",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["18088680-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -34451,27 +34445,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // JAP101-2022-1-2
+    // JAP101-2022-1-1
     {
-        "id_oferta": "JAP101-2022-1-2",
+        "id_oferta": "JAP101-2022-1-1",
         "codigo_curso": "JAP101",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["18088680-K"],
-        "modalidad": "Híbrida",
+        "seccion": 1,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -34696,33 +34690,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT101-2022-1-3
-    {
-        "id_oferta": "MAT101-2022-1-3",
-        "codigo_curso": "MAT101",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -35012,6 +34979,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MAT108-2022-1-1
+    {
+        "id_oferta": "MAT108-2022-1-1",
+        "codigo_curso": "MAT108",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT108-2022-1-2
     {
         "id_oferta": "MAT108-2022-1-2",
@@ -35039,33 +35033,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT108-2022-1-3
-    {
-        "id_oferta": "MAT108-2022-1-3",
-        "codigo_curso": "MAT108",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT109-2022-1-1
     {
         "id_oferta": "MAT109-2022-1-1",
@@ -35087,6 +35054,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT109-2022-1-3
+    {
+        "id_oferta": "MAT109-2022-1-3",
+        "codigo_curso": "MAT109",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -35424,6 +35418,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MAT124-2022-1-1
+    {
+        "id_oferta": "MAT124-2022-1-1",
+        "codigo_curso": "MAT124",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT124-2022-1-2
     {
         "id_oferta": "MAT124-2022-1-2",
@@ -35478,27 +35499,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT132-2022-1-1
+    // MAT132-2022-1-2
     {
-        "id_oferta": "MAT132-2022-1-1",
+        "id_oferta": "MAT132-2022-1-2",
         "codigo_curso": "MAT132",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -35683,27 +35704,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT142-2022-1-2
+    // MAT142-2022-1-3
     {
-        "id_oferta": "MAT142-2022-1-2",
+        "id_oferta": "MAT142-2022-1-3",
         "codigo_curso": "MAT142",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Seminario",
+        "seccion": 3,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -35818,6 +35843,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MEC102-2022-1-2
+    {
+        "id_oferta": "MEC102-2022-1-2",
+        "codigo_curso": "MEC102",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MEC102-2022-1-3
     {
         "id_oferta": "MEC102-2022-1-3",
@@ -35926,33 +35982,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC104-2022-1-1
-    {
-        "id_oferta": "MEC104-2022-1-1",
-        "codigo_curso": "MEC104",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["22299439-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MEC104-2022-1-2
     {
         "id_oferta": "MEC104-2022-1-2",
@@ -35978,6 +36007,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MEC104-2022-1-3
+    {
+        "id_oferta": "MEC104-2022-1-3",
+        "codigo_curso": "MEC104",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["22299439-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -36038,37 +36094,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC106-2022-1-3
-    {
-        "id_oferta": "MEC106-2022-1-3",
-        "codigo_curso": "MEC106",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["22299439-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PED102-2022-1-1
     {
         "id_oferta": "PED102-2022-1-1",
@@ -36123,6 +36148,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PED102-2022-1-3
+    {
+        "id_oferta": "PED102-2022-1-3",
+        "codigo_curso": "PED102",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["8178061-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PED104-2022-1-1
     {
         "id_oferta": "PED104-2022-1-1",
@@ -36171,6 +36227,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PED104-2022-1-3
+    {
+        "id_oferta": "PED104-2022-1-3",
+        "codigo_curso": "PED104",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -36401,6 +36484,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PED110-2022-1-3
+    {
+        "id_oferta": "PED110-2022-1-3",
+        "codigo_curso": "PED110",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17564295-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF100-2022-1-1
     {
         "id_oferta": "PEF100-2022-1-1",
@@ -36449,33 +36563,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF100-2022-1-3
-    {
-        "id_oferta": "PEF100-2022-1-3",
-        "codigo_curso": "PEF100",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -36648,33 +36735,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF103-2022-1-1
-    {
-        "id_oferta": "PEF103-2022-1-1",
-        "codigo_curso": "PEF103",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF103-2022-1-2
     {
         "id_oferta": "PEF103-2022-1-2",
@@ -36795,33 +36855,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF104-2022-1-3
-    {
-        "id_oferta": "PEF104-2022-1-3",
-        "codigo_curso": "PEF104",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF108-2022-1-1
     {
         "id_oferta": "PEF108-2022-1-1",
@@ -36849,31 +36882,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF108-2022-1-3
+    // PEF108-2022-1-2
     {
-        "id_oferta": "PEF108-2022-1-3",
+        "id_oferta": "PEF108-2022-1-2",
         "codigo_curso": "PEF108",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -36907,15 +36936,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF109-2022-1-2
+    // PEF109-2022-1-3
     {
-        "id_oferta": "PEF109-2022-1-2",
+        "id_oferta": "PEF109-2022-1-3",
         "codigo_curso": "PEF109",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -36934,15 +36963,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF110-2022-1-3
+    // PEF110-2022-1-1
     {
-        "id_oferta": "PEF110-2022-1-3",
+        "id_oferta": "PEF110-2022-1-1",
         "codigo_curso": "PEF110",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -36970,37 +36999,6 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF111-2022-1-3
-    {
-        "id_oferta": "PEF111-2022-1-3",
-        "codigo_curso": "PEF111",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -37131,33 +37129,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF116-2022-1-2
-    {
-        "id_oferta": "PEF116-2022-1-2",
-        "codigo_curso": "PEF116",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF116-2022-1-3
     {
         "id_oferta": "PEF116-2022-1-3",
@@ -37220,6 +37191,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEF117-2022-1-2
+    {
+        "id_oferta": "PEF117-2022-1-2",
+        "codigo_curso": "PEF117",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF117-2022-1-3
     {
         "id_oferta": "PEF117-2022-1-3",
@@ -37247,15 +37245,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL101-2022-1-2
+    // PEL101-2022-1-1
     {
-        "id_oferta": "PEL101-2022-1-2",
+        "id_oferta": "PEL101-2022-1-1",
         "codigo_curso": "PEL101",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -37359,42 +37357,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL109-2022-1-3
+    // PEL109-2022-1-2
     {
-        "id_oferta": "PEL109-2022-1-3",
+        "id_oferta": "PEL109-2022-1-2",
         "codigo_curso": "PEL109",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEL111-2022-1-3
-    {
-        "id_oferta": "PEL111-2022-1-3",
-        "codigo_curso": "PEL111",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["6692662-1"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -37407,6 +37378,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL111-2022-1-2
+    {
+        "id_oferta": "PEL111-2022-1-2",
+        "codigo_curso": "PEL111",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -37502,27 +37500,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL114-2022-1-1
+    // PEL114-2022-1-2
     {
-        "id_oferta": "PEL114-2022-1-1",
+        "id_oferta": "PEL114-2022-1-2",
         "codigo_curso": "PEL114",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -37556,15 +37558,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL117-2022-1-2
+    // PEL117-2022-1-1
     {
-        "id_oferta": "PEL117-2022-1-2",
+        "id_oferta": "PEL117-2022-1-1",
         "codigo_curso": "PEL117",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -37583,27 +37585,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL125-2022-1-3
+    // PEL125-2022-1-1
     {
-        "id_oferta": "PEL125-2022-1-3",
+        "id_oferta": "PEL125-2022-1-1",
         "codigo_curso": "PEL125",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Seminario",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -37641,27 +37643,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL136-2022-1-3
+    // PEL136-2022-1-2
     {
-        "id_oferta": "PEL136-2022-1-3",
+        "id_oferta": "PEL136-2022-1-2",
         "codigo_curso": "PEL136",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -37689,37 +37691,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEM100-2022-1-2
-    {
-        "id_oferta": "PEM100-2022-1-2",
-        "codigo_curso": "PEM100",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["12485806-2"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -37811,33 +37782,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM102-2022-1-3
-    {
-        "id_oferta": "PEM102-2022-1-3",
-        "codigo_curso": "PEM102",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["12485806-2"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEM105-2022-1-1
     {
         "id_oferta": "PEM105-2022-1-1",
@@ -37865,42 +37809,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM105-2022-1-3
+    // PEM105-2022-1-2
     {
-        "id_oferta": "PEM105-2022-1-3",
+        "id_oferta": "PEM105-2022-1-2",
         "codigo_curso": "PEM105",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["12485806-2"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEM106-2022-1-2
-    {
-        "id_oferta": "PEM106-2022-1-2",
-        "codigo_curso": "PEM106",
-        "anio": 2022,
-        "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["15465035-0"],
-        "modalidad": "Taller",
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -37940,6 +37857,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN100-2022-1-1
+    {
+        "id_oferta": "PIN100-2022-1-1",
+        "codigo_curso": "PIN100",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -38290,33 +38234,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN106-2022-1-3
-    {
-        "id_oferta": "PIN106-2022-1-3",
-        "codigo_curso": "PIN106",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PIN108-2022-1-2
     {
         "id_oferta": "PIN108-2022-1-2",
@@ -38446,6 +38363,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN111-2022-1-3
+    {
+        "id_oferta": "PIN111-2022-1-3",
+        "codigo_curso": "PIN111",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -38800,37 +38744,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI103-2022-1-3
-    {
-        "id_oferta": "QUI103-2022-1-3",
-        "codigo_curso": "QUI103",
-        "anio": 2022,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // QUI119-2022-1-1
     {
         "id_oferta": "QUI119-2022-1-1",
@@ -38885,27 +38798,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI122-2022-1-1
+    // QUI119-2022-1-3
     {
-        "id_oferta": "QUI122-2022-1-1",
-        "codigo_curso": "QUI122",
+        "id_oferta": "QUI119-2022-1-3",
+        "codigo_curso": "QUI119",
         "anio": 2022,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["12272095-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -38939,15 +38856,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI101-2022-2-3
+    // QUI122-2022-1-3
     {
-        "id_oferta": "ALI101-2022-2-3",
+        "id_oferta": "QUI122-2022-1-3",
+        "codigo_curso": "QUI122",
+        "anio": 2022,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI101-2022-2-1
+    {
+        "id_oferta": "ALI101-2022-2-1",
         "codigo_curso": "ALI101",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Taller",
+        "seccion": 1,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -38966,15 +38910,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI104-2022-2-2
+    // ALI104-2022-2-1
     {
-        "id_oferta": "ALI104-2022-2-2",
+        "id_oferta": "ALI104-2022-2-1",
         "codigo_curso": "ALI104",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["17411599-0"],
-        "modalidad": "Seminario",
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -39078,27 +39022,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI108-2022-2-1
+    // ALI108-2022-2-3
     {
-        "id_oferta": "ALI108-2022-2-1",
+        "id_oferta": "ALI108-2022-2-3",
         "codigo_curso": "ALI108",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Presencial",
+        "seccion": 3,
+        "rut_docentes": ["17411599-0"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -39186,15 +39130,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI112-2022-2-1
+    // ALI112-2022-2-2
     {
-        "id_oferta": "ALI112-2022-2-1",
+        "id_oferta": "ALI112-2022-2-2",
         "codigo_curso": "ALI112",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["17411599-0"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -39414,27 +39358,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI120-2022-2-1
+    // ALI120-2022-2-2
     {
-        "id_oferta": "ALI120-2022-2-1",
+        "id_oferta": "ALI120-2022-2-2",
         "codigo_curso": "ALI120",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17411599-0"],
+        "seccion": 2,
+        "rut_docentes": ["25864112-4"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -39462,33 +39406,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI124-2022-2-2
-    {
-        "id_oferta": "ALI124-2022-2-2",
-        "codigo_curso": "ALI124",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["17411599-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -39553,33 +39470,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI128-2022-2-3
-    {
-        "id_oferta": "ALI128-2022-2-3",
-        "codigo_curso": "ALI128",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AMU102-2022-2-1
     {
         "id_oferta": "AMU102-2022-2-1",
@@ -39601,6 +39491,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AMU102-2022-2-2
+    {
+        "id_oferta": "AMU102-2022-2-2",
+        "codigo_curso": "AMU102",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["13852587-2"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -39665,15 +39582,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU104-2022-2-3
+    // AMU104-2022-2-2
     {
-        "id_oferta": "AMU104-2022-2-3",
+        "id_oferta": "AMU104-2022-2-2",
         "codigo_curso": "AMU104",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -39870,40 +39787,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU112-2022-2-1
+    // AMU112-2022-2-3
     {
-        "id_oferta": "AMU112-2022-2-1",
+        "id_oferta": "AMU112-2022-2-3",
         "codigo_curso": "AMU112",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["13852587-2"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AMU115-2022-2-2
-    {
-        "id_oferta": "AMU115-2022-2-2",
-        "codigo_curso": "AMU115",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["13852587-2"],
         "modalidad": "Híbrida",
         "evaluacion": [
@@ -39924,62 +39814,54 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU118-2022-2-3
+    // AMU115-2022-2-1
     {
-        "id_oferta": "AMU118-2022-2-3",
-        "codigo_curso": "AMU118",
+        "id_oferta": "AMU115-2022-2-1",
+        "codigo_curso": "AMU115",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Presencial",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AMU120-2022-2-1
+    // AMU118-2022-2-2
     {
-        "id_oferta": "AMU120-2022-2-1",
-        "codigo_curso": "AMU120",
+        "id_oferta": "AMU118-2022-2-2",
+        "codigo_curso": "AMU118",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["13852587-2"],
-        "modalidad": "Virtual",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -40071,6 +39953,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AST100-2022-2-2
+    {
+        "id_oferta": "AST100-2022-2-2",
+        "codigo_curso": "AST100",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AST100-2022-2-3
     {
         "id_oferta": "AST100-2022-2-3",
@@ -40125,6 +40034,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AST101-2022-2-2
+    {
+        "id_oferta": "AST101-2022-2-2",
+        "codigo_curso": "AST101",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AST101-2022-2-3
     {
         "id_oferta": "AST101-2022-2-3",
@@ -40152,27 +40092,89 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AST104-2022-2-3
+    // AST104-2022-2-1
     {
-        "id_oferta": "AST104-2022-2-3",
+        "id_oferta": "AST104-2022-2-1",
         "codigo_curso": "AST104",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16618863-6"],
-        "modalidad": "Presencial",
+        "seccion": 1,
+        "rut_docentes": ["19805478-K"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AST104-2022-2-2
+    {
+        "id_oferta": "AST104-2022-2-2",
+        "codigo_curso": "AST104",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AST106-2022-2-1
+    {
+        "id_oferta": "AST106-2022-2-1",
+        "codigo_curso": "AST106",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -40206,6 +40208,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AST108-2022-2-1
+    {
+        "id_oferta": "AST108-2022-2-1",
+        "codigo_curso": "AST108",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16618863-6"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AST108-2022-2-2
     {
         "id_oferta": "AST108-2022-2-2",
@@ -40227,37 +40260,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE102-2022-2-1
-    {
-        "id_oferta": "ATE102-2022-2-1",
-        "codigo_curso": "ATE102",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -40289,6 +40291,60 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE102-2022-2-3
+    {
+        "id_oferta": "ATE102-2022-2-3",
+        "codigo_curso": "ATE102",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE104-2022-2-1
+    {
+        "id_oferta": "ATE104-2022-2-1",
+        "codigo_curso": "ATE104",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -40358,6 +40414,33 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE106-2022-2-2
+    {
+        "id_oferta": "ATE106-2022-2-2",
+        "codigo_curso": "ATE106",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -40503,33 +40586,6 @@ db.offerings.insertMany([
         "anio": 2022,
         "semestre": 2,
         "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE111-2022-2-3
-    {
-        "id_oferta": "ATE111-2022-2-3",
-        "codigo_curso": "ATE111",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Virtual",
         "evaluacion": [
@@ -40894,54 +40950,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE127-2022-2-1
+    // ATE127-2022-2-2
     {
-        "id_oferta": "ATE127-2022-2-1",
+        "id_oferta": "ATE127-2022-2-2",
         "codigo_curso": "ATE127",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE127-2022-2-3
-    {
-        "id_oferta": "ATE127-2022-2-3",
-        "codigo_curso": "ATE127",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -41199,6 +41232,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE142-2022-2-3
+    {
+        "id_oferta": "ATE142-2022-2-3",
+        "codigo_curso": "ATE142",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE143-2022-2-1
     {
         "id_oferta": "ATE143-2022-2-1",
@@ -41224,33 +41284,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE143-2022-2-2
-    {
-        "id_oferta": "ATE143-2022-2-2",
-        "codigo_curso": "ATE143",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -41365,6 +41398,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // ATE149-2022-2-1
+    {
+        "id_oferta": "ATE149-2022-2-1",
+        "codigo_curso": "ATE149",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // ATE149-2022-2-2
     {
         "id_oferta": "ATE149-2022-2-2",
@@ -41392,15 +41452,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE149-2022-2-3
+    // ATE152-2022-2-1
     {
-        "id_oferta": "ATE149-2022-2-3",
-        "codigo_curso": "ATE149",
+        "id_oferta": "ATE152-2022-2-1",
+        "codigo_curso": "ATE152",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -41419,27 +41479,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE152-2022-2-3
+    // ATE152-2022-2-2
     {
-        "id_oferta": "ATE152-2022-2-3",
+        "id_oferta": "ATE152-2022-2-2",
         "codigo_curso": "ATE152",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Seminario",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -41539,6 +41599,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI103-2022-2-2
+    {
+        "id_oferta": "AVI103-2022-2-2",
+        "codigo_curso": "AVI103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI103-2022-2-3
     {
         "id_oferta": "AVI103-2022-2-3",
@@ -41587,33 +41678,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI105-2022-2-2
-    {
-        "id_oferta": "AVI105-2022-2-2",
-        "codigo_curso": "AVI105",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -41678,27 +41742,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI107-2022-2-2
+    // AVI107-2022-2-3
     {
-        "id_oferta": "AVI107-2022-2-2",
+        "id_oferta": "AVI107-2022-2-3",
         "codigo_curso": "AVI107",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Taller",
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -41798,27 +41866,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI111-2022-2-2
+    // AVI111-2022-2-3
     {
-        "id_oferta": "AVI111-2022-2-2",
+        "id_oferta": "AVI111-2022-2-3",
         "codigo_curso": "AVI111",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["9854746-0"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -41879,6 +41947,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // AVI114-2022-2-3
+    {
+        "id_oferta": "AVI114-2022-2-3",
+        "codigo_curso": "AVI114",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // AVI117-2022-2-1
     {
         "id_oferta": "AVI117-2022-2-1",
@@ -41888,6 +41987,37 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["18594861-7"],
         "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI117-2022-2-2
+    {
+        "id_oferta": "AVI117-2022-2-2",
+        "codigo_curso": "AVI117",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -41937,14 +42067,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI118-2022-2-1
+    // AVI118-2022-2-2
     {
-        "id_oferta": "AVI118-2022-2-1",
+        "id_oferta": "AVI118-2022-2-2",
         "codigo_curso": "AVI118",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["9854746-0"],
+        "seccion": 2,
+        "rut_docentes": ["18594861-7"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
@@ -41958,33 +42088,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI118-2022-2-3
-    {
-        "id_oferta": "AVI118-2022-2-3",
-        "codigo_curso": "AVI118",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -42022,27 +42125,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI120-2022-2-2
+    // AVI120-2022-2-3
     {
-        "id_oferta": "AVI120-2022-2-2",
+        "id_oferta": "AVI120-2022-2-3",
         "codigo_curso": "AVI120",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
+        "seccion": 3,
+        "rut_docentes": ["18594861-7"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -42080,15 +42183,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI122-2022-2-2
+    // AVI122-2022-2-3
     {
-        "id_oferta": "AVI122-2022-2-2",
+        "id_oferta": "AVI122-2022-2-3",
         "codigo_curso": "AVI122",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -42196,27 +42299,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI126-2022-2-1
+    // AVI126-2022-2-2
     {
-        "id_oferta": "AVI126-2022-2-1",
+        "id_oferta": "AVI126-2022-2-2",
         "codigo_curso": "AVI126",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["9854746-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -42281,27 +42388,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI131-2022-2-3
+    // AVI131-2022-2-2
     {
-        "id_oferta": "AVI131-2022-2-3",
+        "id_oferta": "AVI131-2022-2-2",
         "codigo_curso": "AVI131",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["18594861-7"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -42501,33 +42612,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // AVI141-2022-2-3
-    {
-        "id_oferta": "AVI141-2022-2-3",
-        "codigo_curso": "AVI141",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // AVI142-2022-2-1
     {
         "id_oferta": "AVI142-2022-2-1",
@@ -42549,6 +42633,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // AVI142-2022-2-2
+    {
+        "id_oferta": "AVI142-2022-2-2",
+        "codigo_curso": "AVI142",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["9854746-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -42634,33 +42745,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // AVI143-2022-2-3
-    {
-        "id_oferta": "AVI143-2022-2-3",
-        "codigo_curso": "AVI143",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["9854746-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -42806,37 +42890,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO103-2022-2-3
-    {
-        "id_oferta": "BIO103-2022-2-3",
-        "codigo_curso": "BIO103",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["15715770-1"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // BIO104-2022-2-1
     {
         "id_oferta": "BIO104-2022-2-1",
@@ -42899,33 +42952,6 @@ db.offerings.insertMany([
         "semestre": 2,
         "seccion": 3,
         "rut_docentes": ["19853871-K"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO106-2022-2-1
-    {
-        "id_oferta": "BIO106-2022-2-1",
-        "codigo_curso": "BIO106",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["15673890-5"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -43026,60 +43052,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO108-2022-2-2
-    {
-        "id_oferta": "BIO108-2022-2-2",
-        "codigo_curso": "BIO108",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["15673890-5"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO108-2022-2-3
-    {
-        "id_oferta": "BIO108-2022-2-3",
-        "codigo_curso": "BIO108",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["15673890-5"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // BIO109-2022-2-1
     {
         "id_oferta": "BIO109-2022-2-1",
@@ -43107,15 +43079,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO109-2022-2-3
+    // BIO109-2022-2-2
     {
-        "id_oferta": "BIO109-2022-2-3",
+        "id_oferta": "BIO109-2022-2-2",
         "codigo_curso": "BIO109",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["15673890-5"],
-        "modalidad": "Virtual",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -43165,31 +43137,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO111-2022-2-3
+    // BIO111-2022-2-2
     {
-        "id_oferta": "BIO111-2022-2-3",
+        "id_oferta": "BIO111-2022-2-2",
         "codigo_curso": "BIO111",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16387699-K"],
-        "modalidad": "Híbrida",
+        "seccion": 2,
+        "rut_docentes": ["15715770-1"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -43277,31 +43245,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO114-2022-2-1
+    // BIO114-2022-2-2
     {
-        "id_oferta": "BIO114-2022-2-1",
+        "id_oferta": "BIO114-2022-2-2",
         "codigo_curso": "BIO114",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["16387699-K"],
-        "modalidad": "Híbrida",
+        "seccion": 2,
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -43335,6 +43299,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // BIO115-2022-2-1
+    {
+        "id_oferta": "BIO115-2022-2-1",
+        "codigo_curso": "BIO115",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["15715770-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // BIO115-2022-2-2
     {
         "id_oferta": "BIO115-2022-2-2",
@@ -43356,6 +43347,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO115-2022-2-3
+    {
+        "id_oferta": "BIO115-2022-2-3",
+        "codigo_curso": "BIO115",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["15673890-5"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -43389,13 +43407,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO117-2022-2-3
+    // BIO117-2022-2-2
     {
-        "id_oferta": "BIO117-2022-2-3",
+        "id_oferta": "BIO117-2022-2-2",
         "codigo_curso": "BIO117",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["15673890-5"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -43443,15 +43461,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO120-2022-2-3
+    // BIO120-2022-2-2
     {
-        "id_oferta": "BIO120-2022-2-3",
+        "id_oferta": "BIO120-2022-2-2",
         "codigo_curso": "BIO120",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16387699-K"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -43988,33 +44006,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CIC100-2022-2-1
-    {
-        "id_oferta": "CIC100-2022-2-1",
-        "codigo_curso": "CIC100",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["18336231-3"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // CIC100-2022-2-2
     {
         "id_oferta": "CIC100-2022-2-2",
@@ -44096,33 +44087,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CIC103-2022-2-2
-    {
-        "id_oferta": "CIC103-2022-2-2",
-        "codigo_curso": "CIC103",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["18336231-3"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // CIC103-2022-2-3
     {
         "id_oferta": "CIC103-2022-2-3",
@@ -44157,33 +44121,6 @@ db.offerings.insertMany([
         "anio": 2022,
         "semestre": 2,
         "seccion": 1,
-        "rut_docentes": ["18088680-K"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ENG100-2022-2-2
-    {
-        "id_oferta": "ENG100-2022-2-2",
-        "codigo_curso": "ENG100",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
         "rut_docentes": ["18088680-K"],
         "modalidad": "Híbrida",
         "evaluacion": [
@@ -44521,15 +44458,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ENG105-2022-2-2
+    // ENG105-2022-2-3
     {
-        "id_oferta": "ENG105-2022-2-2",
+        "id_oferta": "ENG105-2022-2-3",
         "codigo_curso": "ENG105",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["18088680-K"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -44542,33 +44479,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN100-2022-2-1
-    {
-        "id_oferta": "FEN100-2022-2-1",
-        "codigo_curso": "FEN100",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -44629,10 +44539,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN102-2022-2-3
+    // FEN104-2022-2-1
     {
-        "id_oferta": "FEN102-2022-2-3",
-        "codigo_curso": "FEN102",
+        "id_oferta": "FEN104-2022-2-1",
+        "codigo_curso": "FEN104",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN104-2022-2-3
+    {
+        "id_oferta": "FEN104-2022-2-3",
+        "codigo_curso": "FEN104",
         "anio": 2022,
         "semestre": 2,
         "seccion": 3,
@@ -44640,43 +44577,20 @@ db.offerings.insertMany([
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN104-2022-2-2
-    {
-        "id_oferta": "FEN104-2022-2-2",
-        "codigo_curso": "FEN104",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -44714,64 +44628,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN109-2022-2-1
+    // FEN107-2022-2-3
     {
-        "id_oferta": "FEN109-2022-2-1",
-        "codigo_curso": "FEN109",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17544694-K"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FEN109-2022-2-3
-    {
-        "id_oferta": "FEN109-2022-2-3",
-        "codigo_curso": "FEN109",
+        "id_oferta": "FEN107-2022-2-3",
+        "codigo_curso": "FEN107",
         "anio": 2022,
         "semestre": 2,
         "seccion": 3,
-        "rut_docentes": ["17544694-K"],
+        "rut_docentes": ["12720361-K"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN114-2022-2-2
+    // FEN109-2022-2-2
     {
-        "id_oferta": "FEN114-2022-2-2",
-        "codigo_curso": "FEN114",
+        "id_oferta": "FEN109-2022-2-2",
+        "codigo_curso": "FEN109",
         "anio": 2022,
         "semestre": 2,
         "seccion": 2,
@@ -44779,20 +44666,16 @@ db.offerings.insertMany([
         "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Presentación",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -44847,6 +44730,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN117-2022-2-3
+    {
+        "id_oferta": "FEN117-2022-2-3",
+        "codigo_curso": "FEN117",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["12720361-K"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -45151,6 +45061,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FIS103-2022-2-2
+    {
+        "id_oferta": "FIS103-2022-2-2",
+        "codigo_curso": "FIS103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["20130684-1"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FIS103-2022-2-3
     {
         "id_oferta": "FIS103-2022-2-3",
@@ -45352,37 +45293,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS107-2022-2-1
-    {
-        "id_oferta": "FIS107-2022-2-1",
-        "codigo_curso": "FIS107",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["18934562-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // FIS107-2022-2-2
     {
         "id_oferta": "FIS107-2022-2-2",
@@ -45557,15 +45467,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS111-2022-2-1
+    // FIS111-2022-2-3
     {
-        "id_oferta": "FIS111-2022-2-1",
+        "id_oferta": "FIS111-2022-2-3",
         "codigo_curso": "FIS111",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["16740308-5"],
+        "seccion": 3,
+        "rut_docentes": ["16393141-9"],
         "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIS114-2022-2-1
+    {
+        "id_oferta": "FIS114-2022-2-1",
+        "codigo_curso": "FIS114",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17824895-2"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -45584,27 +45521,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS114-2022-2-3
+    // FIS114-2022-2-2
     {
-        "id_oferta": "FIS114-2022-2-3",
+        "id_oferta": "FIS114-2022-2-2",
         "codigo_curso": "FIS114",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16740308-5"],
-        "modalidad": "Virtual",
+        "seccion": 2,
+        "rut_docentes": ["20130684-1"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -45692,31 +45629,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS117-2022-2-1
+    // FIS117-2022-2-2
     {
-        "id_oferta": "FIS117-2022-2-1",
+        "id_oferta": "FIS117-2022-2-2",
         "codigo_curso": "FIS117",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["17824895-2"],
-        "modalidad": "Híbrida",
+        "seccion": 2,
+        "rut_docentes": ["18934562-3"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -46102,6 +46035,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // FRA103-2022-2-1
+    {
+        "id_oferta": "FRA103-2022-2-1",
+        "codigo_curso": "FRA103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // FRA103-2022-2-2
     {
         "id_oferta": "FRA103-2022-2-2",
@@ -46158,33 +46118,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FRA105-2022-2-1
-    {
-        "id_oferta": "FRA105-2022-2-1",
-        "codigo_curso": "FRA105",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["19001845-8"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -46272,27 +46205,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // GER100-2022-2-2
+    // GER100-2022-2-3
     {
-        "id_oferta": "GER100-2022-2-2",
+        "id_oferta": "GER100-2022-2-3",
         "codigo_curso": "GER100",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["10864638-1"],
-        "modalidad": "Taller",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -46612,46 +46545,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // GER105-2022-2-3
+    // ICV101-2022-2-2
     {
-        "id_oferta": "GER105-2022-2-3",
-        "codigo_curso": "GER105",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["10864638-1"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ICV101-2022-2-3
-    {
-        "id_oferta": "ICV101-2022-2-3",
+        "id_oferta": "ICV101-2022-2-2",
         "codigo_curso": "ICV101",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["18393864-9"],
-        "modalidad": "Seminario",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -47025,37 +46927,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ICV117-2022-2-2
-    {
-        "id_oferta": "ICV117-2022-2-2",
-        "codigo_curso": "ICV117",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["18393864-9"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // ICV117-2022-2-3
     {
         "id_oferta": "ICV117-2022-2-3",
@@ -47172,13 +47043,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL102-2022-2-1
+    // IEL102-2022-2-2
     {
-        "id_oferta": "IEL102-2022-2-1",
+        "id_oferta": "IEL102-2022-2-2",
         "codigo_curso": "IEL102",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20968696-1"],
         "modalidad": "Virtual",
         "evaluacion": [
@@ -47199,15 +47070,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IEL102-2022-2-2
+    // IEL102-2022-2-3
     {
-        "id_oferta": "IEL102-2022-2-2",
+        "id_oferta": "IEL102-2022-2-3",
         "codigo_curso": "IEL102",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20968696-1"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -47297,37 +47168,6 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["20968696-1"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IEL106-2022-2-1
-    {
-        "id_oferta": "IEL106-2022-2-1",
-        "codigo_curso": "IEL106",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20968696-1"],
-        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -47462,37 +47302,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND101-2022-2-1
-    {
-        "id_oferta": "IND101-2022-2-1",
-        "codigo_curso": "IND101",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // IND101-2022-2-2
     {
         "id_oferta": "IND101-2022-2-2",
@@ -47541,33 +47350,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND102-2022-2-1
-    {
-        "id_oferta": "IND102-2022-2-1",
-        "codigo_curso": "IND102",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["22038728-3"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -47686,27 +47468,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND109-2022-2-1
+    // IND109-2022-2-2
     {
-        "id_oferta": "IND109-2022-2-1",
+        "id_oferta": "IND109-2022-2-2",
         "codigo_curso": "IND109",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -47740,6 +47522,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // IND112-2022-2-2
+    {
+        "id_oferta": "IND112-2022-2-2",
+        "codigo_curso": "IND112",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["22038728-3"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // IND112-2022-2-3
     {
         "id_oferta": "IND112-2022-2-3",
@@ -47761,6 +47574,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND117-2022-2-1
+    {
+        "id_oferta": "IND117-2022-2-1",
+        "codigo_curso": "IND117",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["13579246-2"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -47883,33 +47723,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND118-2022-2-3
-    {
-        "id_oferta": "IND118-2022-2-3",
-        "codigo_curso": "IND118",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["13579246-2"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // INF101-2022-2-1
     {
         "id_oferta": "INF101-2022-2-1",
@@ -48003,33 +47816,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF103-2022-2-1
-    {
-        "id_oferta": "INF103-2022-2-1",
-        "codigo_curso": "INF103",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // INF103-2022-2-3
     {
         "id_oferta": "INF103-2022-2-3",
@@ -48057,10 +47843,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF104-2022-2-3
+    // INF104-2022-2-2
     {
-        "id_oferta": "INF104-2022-2-3",
+        "id_oferta": "INF104-2022-2-2",
         "codigo_curso": "INF104",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["20073348-7"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // INF112-2022-2-3
+    {
+        "id_oferta": "INF112-2022-2-3",
+        "codigo_curso": "INF112",
         "anio": 2022,
         "semestre": 2,
         "seccion": 3,
@@ -48082,60 +47895,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // INF112-2022-2-1
-    {
-        "id_oferta": "INF112-2022-2-1",
-        "codigo_curso": "INF112",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // INF116-2022-2-1
-    {
-        "id_oferta": "INF116-2022-2-1",
-        "codigo_curso": "INF116",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -48329,6 +48088,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ITA102-2022-2-1
+    {
+        "id_oferta": "ITA102-2022-2-1",
+        "codigo_curso": "ITA102",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["10864638-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -48555,6 +48341,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // JAP100-2022-2-2
+    {
+        "id_oferta": "JAP100-2022-2-2",
+        "codigo_curso": "JAP100",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["26191570-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // JAP100-2022-2-3
     {
         "id_oferta": "JAP100-2022-2-3",
@@ -48690,27 +48503,54 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // JAP103-2022-2-3
+    // JAP103-2022-2-1
     {
-        "id_oferta": "JAP103-2022-2-3",
+        "id_oferta": "JAP103-2022-2-1",
         "codigo_curso": "JAP103",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["10864638-1"],
-        "modalidad": "Híbrida",
+        "seccion": 1,
+        "rut_docentes": ["18088680-K"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // JAP103-2022-2-2
+    {
+        "id_oferta": "JAP103-2022-2-2",
+        "codigo_curso": "JAP103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["26191570-7"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -48807,37 +48647,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["15353897-2"],
         "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT102-2022-2-2
-    {
-        "id_oferta": "MAT102-2022-2-2",
-        "codigo_curso": "MAT102",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["15353897-2"],
-        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -48981,33 +48790,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT105-2022-2-2
-    {
-        "id_oferta": "MAT105-2022-2-2",
-        "codigo_curso": "MAT105",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT105-2022-2-3
     {
         "id_oferta": "MAT105-2022-2-3",
@@ -49039,62 +48821,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT106-2022-2-2
+    // MAT106-2022-2-1
     {
-        "id_oferta": "MAT106-2022-2-2",
+        "id_oferta": "MAT106-2022-2-1",
         "codigo_curso": "MAT106",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT106-2022-2-3
-    {
-        "id_oferta": "MAT106-2022-2-3",
-        "codigo_curso": "MAT106",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["9157739-9"],
+        "seccion": 1,
+        "rut_docentes": ["15353897-2"],
         "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -49230,37 +48977,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // MAT108-2022-2-3
-    {
-        "id_oferta": "MAT108-2022-2-3",
-        "codigo_curso": "MAT108",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["15353897-2"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -49531,15 +49247,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT118-2022-2-2
+    // MAT118-2022-2-1
     {
-        "id_oferta": "MAT118-2022-2-2",
+        "id_oferta": "MAT118-2022-2-1",
         "codigo_curso": "MAT118",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["9157739-9"],
-        "modalidad": "Seminario",
+        "seccion": 1,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -49583,6 +49299,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT123-2022-2-2
+    {
+        "id_oferta": "MAT123-2022-2-2",
+        "codigo_curso": "MAT123",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -49656,6 +49399,33 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["8244198-0"],
         "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT125-2022-2-3
+    {
+        "id_oferta": "MAT125-2022-2-3",
+        "codigo_curso": "MAT125",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -49749,6 +49519,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT135-2022-2-1
+    {
+        "id_oferta": "MAT135-2022-2-1",
+        "codigo_curso": "MAT135",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -49902,33 +49703,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT141-2022-2-1
-    {
-        "id_oferta": "MAT141-2022-2-1",
-        "codigo_curso": "MAT141",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // MAT141-2022-2-2
     {
         "id_oferta": "MAT141-2022-2-2",
@@ -49954,6 +49728,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT141-2022-2-3
+    {
+        "id_oferta": "MAT141-2022-2-3",
+        "codigo_curso": "MAT141",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -50041,15 +49842,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC107-2022-2-2
+    // MEC107-2022-2-1
     {
-        "id_oferta": "MEC107-2022-2-2",
+        "id_oferta": "MEC107-2022-2-1",
         "codigo_curso": "MEC107",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["22299439-K"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -50180,13 +49981,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC110-2022-2-3
+    // MEC110-2022-2-2
     {
-        "id_oferta": "MEC110-2022-2-3",
+        "id_oferta": "MEC110-2022-2-2",
         "codigo_curso": "MEC110",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["22299439-K"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -50207,15 +50008,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC115-2022-2-2
+    // MEC110-2022-2-3
     {
-        "id_oferta": "MEC115-2022-2-2",
-        "codigo_curso": "MEC115",
+        "id_oferta": "MEC110-2022-2-3",
+        "codigo_curso": "MEC110",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["22299439-K"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -50802,42 +50603,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PED109-2022-2-2
+    // PED111-2022-2-1
     {
-        "id_oferta": "PED109-2022-2-2",
-        "codigo_curso": "PED109",
+        "id_oferta": "PED111-2022-2-1",
+        "codigo_curso": "PED111",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["17564295-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PED109-2022-2-3
-    {
-        "id_oferta": "PED109-2022-2-3",
-        "codigo_curso": "PED109",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17564295-1"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -51084,6 +50858,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEF107-2022-2-1
+    {
+        "id_oferta": "PEF107-2022-2-1",
+        "codigo_curso": "PEF107",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF107-2022-2-2
     {
         "id_oferta": "PEF107-2022-2-2",
@@ -51227,64 +51032,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF113-2022-2-3
-    {
-        "id_oferta": "PEF113-2022-2-3",
-        "codigo_curso": "PEF113",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF114-2022-2-2
-    {
-        "id_oferta": "PEF114-2022-2-2",
-        "codigo_curso": "PEF114",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF114-2022-2-3
     {
         "id_oferta": "PEF114-2022-2-3",
@@ -51316,6 +51063,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEF118-2022-2-1
+    {
+        "id_oferta": "PEF118-2022-2-1",
+        "codigo_curso": "PEF118",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF118-2022-2-2
     {
         "id_oferta": "PEF118-2022-2-2",
@@ -51325,33 +51103,6 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF118-2022-2-3
-    {
-        "id_oferta": "PEF118-2022-2-3",
-        "codigo_curso": "PEF118",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -51513,33 +51264,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF120-2022-2-3
-    {
-        "id_oferta": "PEF120-2022-2-3",
-        "codigo_curso": "PEF120",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF121-2022-2-1
     {
         "id_oferta": "PEF121-2022-2-1",
@@ -51588,37 +51312,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF121-2022-2-3
-    {
-        "id_oferta": "PEF121-2022-2-3",
-        "codigo_curso": "PEF121",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -51737,27 +51430,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL105-2022-2-3
+    // PEL105-2022-2-2
     {
-        "id_oferta": "PEL105-2022-2-3",
+        "id_oferta": "PEL105-2022-2-2",
         "codigo_curso": "PEL105",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Híbrida",
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -51930,33 +51623,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL126-2022-2-1
-    {
-        "id_oferta": "PEL126-2022-2-1",
-        "codigo_curso": "PEL126",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["6692662-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEL126-2022-2-2
     {
         "id_oferta": "PEL126-2022-2-2",
@@ -51978,6 +51644,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL126-2022-2-3
+    {
+        "id_oferta": "PEL126-2022-2-3",
+        "codigo_curso": "PEL126",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -52015,6 +51712,60 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEL133-2022-2-3
+    {
+        "id_oferta": "PEL133-2022-2-3",
+        "codigo_curso": "PEL133",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEL137-2022-2-1
+    {
+        "id_oferta": "PEL137-2022-2-1",
+        "codigo_curso": "PEL137",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["6692662-1"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEL137-2022-2-2
     {
         "id_oferta": "PEL137-2022-2-2",
@@ -52040,6 +51791,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM101-2022-2-1
+    {
+        "id_oferta": "PEM101-2022-2-1",
+        "codigo_curso": "PEM101",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["15465035-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -52100,31 +51878,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM103-2022-2-1
+    // PEM103-2022-2-2
     {
-        "id_oferta": "PEM103-2022-2-1",
+        "id_oferta": "PEM103-2022-2-2",
         "codigo_curso": "PEM103",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["15465035-0"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -52158,15 +51932,42 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM104-2022-2-2
+    // PEM104-2022-2-3
     {
-        "id_oferta": "PEM104-2022-2-2",
+        "id_oferta": "PEM104-2022-2-3",
         "codigo_curso": "PEM104",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["12485806-2"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM107-2022-2-1
+    {
+        "id_oferta": "PEM107-2022-2-1",
+        "codigo_curso": "PEM107",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -52510,15 +52311,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN109-2022-2-2
+    // PIN109-2022-2-3
     {
-        "id_oferta": "PIN109-2022-2-2",
+        "id_oferta": "PIN109-2022-2-3",
         "codigo_curso": "PIN109",
         "anio": 2022,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["25874123-4"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -52562,6 +52363,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN113-2022-2-2
+    {
+        "id_oferta": "PIN113-2022-2-2",
+        "codigo_curso": "PIN113",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -52626,33 +52454,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN117-2022-2-2
-    {
-        "id_oferta": "PIN117-2022-2-2",
-        "codigo_curso": "PIN117",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PIN117-2022-2-3
     {
         "id_oferta": "PIN117-2022-2-3",
@@ -52662,33 +52463,6 @@ db.offerings.insertMany([
         "seccion": 3,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN118-2022-2-1
-    {
-        "id_oferta": "PIN118-2022-2-1",
-        "codigo_curso": "PIN118",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -52877,33 +52651,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN120-2022-2-2
-    {
-        "id_oferta": "PIN120-2022-2-2",
-        "codigo_curso": "PIN120",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 2,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PIN120-2022-2-3
     {
         "id_oferta": "PIN120-2022-2-3",
@@ -53028,15 +52775,73 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI103-2022-2-1
+    // QUI103-2022-2-2
     {
-        "id_oferta": "QUI103-2022-2-1",
+        "id_oferta": "QUI103-2022-2-2",
         "codigo_curso": "QUI103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI103-2022-2-3
+    {
+        "id_oferta": "QUI103-2022-2-3",
+        "codigo_curso": "QUI103",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI117-2022-2-1
+    {
+        "id_oferta": "QUI117-2022-2-1",
+        "codigo_curso": "QUI117",
         "anio": 2022,
         "semestre": 2,
         "seccion": 1,
         "rut_docentes": ["12272095-0"],
-        "modalidad": "Virtual",
+        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -53082,6 +52887,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // QUI122-2022-2-1
+    {
+        "id_oferta": "QUI122-2022-2-1",
+        "codigo_curso": "QUI122",
+        "anio": 2022,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // QUI122-2022-2-2
     {
         "id_oferta": "QUI122-2022-2-2",
@@ -53113,62 +52945,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI122-2022-2-3
+    // ALI100-2023-1-1
     {
-        "id_oferta": "QUI122-2022-2-3",
-        "codigo_curso": "QUI122",
-        "anio": 2022,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI100-2023-1-2
-    {
-        "id_oferta": "ALI100-2023-1-2",
+        "id_oferta": "ALI100-2023-1-1",
         "codigo_curso": "ALI100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -53237,15 +53034,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI111-2023-1-3
+    // ALI111-2023-1-2
     {
-        "id_oferta": "ALI111-2023-1-3",
+        "id_oferta": "ALI111-2023-1-2",
         "codigo_curso": "ALI111",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -53264,45 +53061,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI115-2023-1-1
+    // ALI115-2023-1-3
     {
-        "id_oferta": "ALI115-2023-1-1",
+        "id_oferta": "ALI115-2023-1-3",
         "codigo_curso": "ALI115",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["25864112-4"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE100-2023-1-2
-    {
-        "id_oferta": "ATE100-2023-1-2",
-        "codigo_curso": "ATE100",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["16657871-K"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
@@ -53322,13 +53088,40 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE101-2023-1-1
+    // ATE100-2023-1-3
     {
-        "id_oferta": "ATE101-2023-1-1",
+        "id_oferta": "ATE100-2023-1-3",
+        "codigo_curso": "ATE100",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE101-2023-1-3
+    {
+        "id_oferta": "ATE101-2023-1-3",
         "codigo_curso": "ATE101",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["16657871-K"],
         "modalidad": "Seminario",
         "evaluacion": [
@@ -53353,54 +53146,62 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE108-2023-1-1
+    // ATE108-2023-1-3
     {
-        "id_oferta": "ATE108-2023-1-1",
+        "id_oferta": "ATE108-2023-1-3",
         "codigo_curso": "ATE108",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE113-2023-1-1
+    // ATE113-2023-1-2
     {
-        "id_oferta": "ATE113-2023-1-1",
+        "id_oferta": "ATE113-2023-1-2",
         "codigo_curso": "ATE113",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -53501,13 +53302,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO100-2023-1-2
+    // BIO100-2023-1-3
     {
-        "id_oferta": "BIO100-2023-1-2",
+        "id_oferta": "BIO100-2023-1-3",
         "codigo_curso": "BIO100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["19853871-K"],
         "modalidad": "Virtual",
         "evaluacion": [
@@ -53528,24 +53329,50 @@ db.offerings.insertMany([
                 "ponderacion": 0.25
             }
         ],
-        "horarios": [
-            {
-                "dia": "Lunes",
-                "bloque_horario": [5, 6]
-            }
-        ]
+        "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO101-2023-1-1
+    // BIO101-2023-1-2
     {
-        "id_oferta": "BIO101-2023-1-1",
+        "id_oferta": "BIO101-2023-1-2",
         "codigo_curso": "BIO101",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["15673890-5"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO102-2023-1-3
+    {
+        "id_oferta": "BIO102-2023-1-3",
+        "codigo_curso": "BIO102",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["17654321-3"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -53564,41 +53391,41 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO102-2023-1-2
+    // BIO105-2023-1-2
     {
-        "id_oferta": "BIO102-2023-1-2",
-        "codigo_curso": "BIO102",
+        "id_oferta": "BIO105-2023-1-2",
+        "codigo_curso": "BIO105",
         "anio": 2023,
         "semestre": 1,
         "seccion": 2,
-        "rut_docentes": ["15673890-5"],
-        "modalidad": "Híbrida",
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO105-2023-1-3
+    // BIO112-2023-1-1
     {
-        "id_oferta": "BIO105-2023-1-3",
-        "codigo_curso": "BIO105",
+        "id_oferta": "BIO112-2023-1-1",
+        "codigo_curso": "BIO112",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["19853871-K"],
+        "seccion": 1,
+        "rut_docentes": ["17654321-3"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
@@ -53612,33 +53439,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // BIO112-2023-1-3
-    {
-        "id_oferta": "BIO112-2023-1-3",
-        "codigo_curso": "BIO112",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["17654321-3"],
-        "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -53738,6 +53538,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // CBC101-2023-1-1
+    {
+        "id_oferta": "CBC101-2023-1-1",
+        "codigo_curso": "CBC101",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["17961936-9"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // CBC101-2023-1-2
     {
         "id_oferta": "CBC101-2023-1-2",
@@ -53786,33 +53613,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // CHI100-2023-1-1
-    {
-        "id_oferta": "CHI100-2023-1-1",
-        "codigo_curso": "CHI100",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["26191570-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -53900,15 +53700,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CHI102-2023-1-3
+    // CHI102-2023-1-2
     {
-        "id_oferta": "CHI102-2023-1-3",
+        "id_oferta": "CHI102-2023-1-2",
         "codigo_curso": "CHI102",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["26191570-7"],
-        "modalidad": "Seminario",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -53985,27 +53785,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // CIC101-2023-1-1
+    // CIC101-2023-1-3
     {
-        "id_oferta": "CIC101-2023-1-1",
+        "id_oferta": "CIC101-2023-1-3",
         "codigo_curso": "CIC101",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["18336231-3"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -54192,15 +53992,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS102-2023-1-2
+    // FIS102-2023-1-3
     {
-        "id_oferta": "FIS102-2023-1-2",
+        "id_oferta": "FIS102-2023-1-3",
         "codigo_curso": "FIS102",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["17824895-2"],
-        "modalidad": "Híbrida",
+        "seccion": 3,
+        "rut_docentes": ["20130684-1"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -54219,27 +54019,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIS106-2023-1-2
+    // FIS106-2023-1-1
     {
-        "id_oferta": "FIS106-2023-1-2",
+        "id_oferta": "FIS106-2023-1-1",
         "codigo_curso": "FIS106",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20130684-1"],
+        "seccion": 1,
+        "rut_docentes": ["18934562-3"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -54327,15 +54131,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FRA100-2023-1-3
+    // GER100-2023-1-2
     {
-        "id_oferta": "FRA100-2023-1-3",
-        "codigo_curso": "FRA100",
+        "id_oferta": "GER100-2023-1-2",
+        "codigo_curso": "GER100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["19001845-8"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["10864638-1"],
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -54354,27 +54158,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // GER100-2023-1-3
+    // GER102-2023-1-1
     {
-        "id_oferta": "GER100-2023-1-3",
-        "codigo_curso": "GER100",
+        "id_oferta": "GER102-2023-1-1",
+        "codigo_curso": "GER102",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["10864638-1"],
-        "modalidad": "Seminario",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -54412,73 +54220,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // GER102-2023-1-3
+    // ICV100-2023-1-1
     {
-        "id_oferta": "GER102-2023-1-3",
-        "codigo_curso": "GER102",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["10864638-1"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ICV100-2023-1-3
-    {
-        "id_oferta": "ICV100-2023-1-3",
+        "id_oferta": "ICV100-2023-1-1",
         "codigo_curso": "ICV100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["18393864-9"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // IND112-2023-1-3
-    {
-        "id_oferta": "IND112-2023-1-3",
-        "codigo_curso": "IND112",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["22038728-3"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -54501,10 +54251,10 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // IND114-2023-1-2
+    // IND112-2023-1-2
     {
-        "id_oferta": "IND114-2023-1-2",
-        "codigo_curso": "IND114",
+        "id_oferta": "IND112-2023-1-2",
+        "codigo_curso": "IND112",
         "anio": 2023,
         "semestre": 1,
         "seccion": 2,
@@ -54522,6 +54272,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // IND114-2023-1-3
+    {
+        "id_oferta": "IND114-2023-1-3",
+        "codigo_curso": "IND114",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["13579246-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -54560,38 +54337,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF100-2023-1-2
-    {
-        "id_oferta": "INF100-2023-1-2",
-        "codigo_curso": "INF100",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": [
-            {
-                "dia": "Jueves",
-                "bloque_horario": [7, 8]
-            }
-        ]
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // INF100-2023-1-3
     {
         "id_oferta": "INF100-2023-1-3",
@@ -54623,27 +54368,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // INF101-2023-1-1
+    // INF101-2023-1-3
     {
-        "id_oferta": "INF101-2023-1-1",
+        "id_oferta": "INF101-2023-1-3",
         "codigo_curso": "INF101",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["20073348-7"],
         "modalidad": "Taller",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -54675,33 +54420,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // INF102-2023-1-2
-    {
-        "id_oferta": "INF102-2023-1-2",
-        "codigo_curso": "INF102",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["20073348-7"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -54816,14 +54534,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ITA102-2023-1-1
+    // ITA102-2023-1-3
     {
-        "id_oferta": "ITA102-2023-1-1",
+        "id_oferta": "ITA102-2023-1-3",
         "codigo_curso": "ITA102",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["10864638-1"],
+        "seccion": 3,
+        "rut_docentes": ["19001845-8"],
         "modalidad": "Taller",
         "evaluacion": [
             {
@@ -54897,31 +54615,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // JAP102-2023-1-2
+    // JAP102-2023-1-1
     {
-        "id_oferta": "JAP102-2023-1-2",
+        "id_oferta": "JAP102-2023-1-1",
         "codigo_curso": "JAP102",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["26191570-7"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -55241,6 +54955,37 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // MAT117-2023-1-1
+    {
+        "id_oferta": "MAT117-2023-1-1",
+        "codigo_curso": "MAT117",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 1,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT117-2023-1-2
     {
         "id_oferta": "MAT117-2023-1-2",
@@ -55295,15 +55040,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT118-2023-1-3
+    // MAT118-2023-1-1
     {
-        "id_oferta": "MAT118-2023-1-3",
+        "id_oferta": "MAT118-2023-1-1",
         "codigo_curso": "MAT118",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["8244198-0"],
-        "modalidad": "Taller",
+        "seccion": 1,
+        "rut_docentes": ["9157739-9"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -55316,6 +55061,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT118-2023-1-2
+    {
+        "id_oferta": "MAT118-2023-1-2",
+        "codigo_curso": "MAT118",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["8244198-0"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -55353,41 +55129,41 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT123-2023-1-1
+    // MAT120-2023-1-2
     {
-        "id_oferta": "MAT123-2023-1-1",
-        "codigo_curso": "MAT123",
+        "id_oferta": "MAT120-2023-1-2",
+        "codigo_curso": "MAT120",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["15353897-2"],
-        "modalidad": "Seminario",
+        "seccion": 2,
+        "rut_docentes": ["19927431-7"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
+                "nombre": "Informe",
+                "ponderacion": 0.2
             },
             {
-                "nombre": "Certamen 2",
+                "nombre": "Presentación",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.4
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MAT124-2023-1-1
+    // MAT123-2023-1-3
     {
-        "id_oferta": "MAT124-2023-1-1",
-        "codigo_curso": "MAT124",
+        "id_oferta": "MAT123-2023-1-3",
+        "codigo_curso": "MAT123",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["19927431-7"],
+        "seccion": 3,
+        "rut_docentes": ["15353897-2"],
         "modalidad": "Seminario",
         "evaluacion": [
             {
@@ -55405,6 +55181,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // MAT124-2023-1-2
+    {
+        "id_oferta": "MAT124-2023-1-2",
+        "codigo_curso": "MAT124",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["15353897-2"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -55527,15 +55330,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // MEC106-2023-1-2
+    // MEC106-2023-1-3
     {
-        "id_oferta": "MEC106-2023-1-2",
+        "id_oferta": "MEC106-2023-1-3",
         "codigo_curso": "MEC106",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["22299439-K"],
-        "modalidad": "Presencial",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -55675,42 +55478,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF100-2023-1-2
+    // PEF100-2023-1-1
     {
-        "id_oferta": "PEF100-2023-1-2",
+        "id_oferta": "PEF100-2023-1-1",
         "codigo_curso": "PEF100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 1,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Seminario",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF100-2023-1-3
-    {
-        "id_oferta": "PEF100-2023-1-3",
-        "codigo_curso": "PEF100",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -55787,33 +55563,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF102-2023-1-3
-    {
-        "id_oferta": "PEF102-2023-1-3",
-        "codigo_curso": "PEF102",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PEF103-2023-1-1
     {
         "id_oferta": "PEF103-2023-1-1",
@@ -55845,13 +55594,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF104-2023-1-2
+    // PEF103-2023-1-3
     {
-        "id_oferta": "PEF104-2023-1-2",
-        "codigo_curso": "PEF104",
+        "id_oferta": "PEF103-2023-1-3",
+        "codigo_curso": "PEF103",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Presencial",
         "evaluacion": [
@@ -55872,15 +55621,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF104-2023-1-3
+    // PEF104-2023-1-1
     {
-        "id_oferta": "PEF104-2023-1-3",
+        "id_oferta": "PEF104-2023-1-1",
         "codigo_curso": "PEF104",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 1,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -55899,15 +55648,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL101-2023-1-3
+    // PEL101-2023-1-2
     {
-        "id_oferta": "PEL101-2023-1-3",
+        "id_oferta": "PEL101-2023-1-2",
         "codigo_curso": "PEL101",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Presencial",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -56012,15 +55761,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN100-2023-1-1
+    // PIN100-2023-1-2
     {
-        "id_oferta": "PIN100-2023-1-1",
+        "id_oferta": "PIN100-2023-1-2",
         "codigo_curso": "PIN100",
         "anio": 2023,
         "semestre": 1,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["25874123-4"],
-        "modalidad": "Presencial",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -56064,33 +55813,6 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN103-2023-1-1
-    {
-        "id_oferta": "PIN103-2023-1-1",
-        "codigo_curso": "PIN103",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -56164,33 +55886,6 @@ db.offerings.insertMany([
         "seccion": 1,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN104-2023-1-2
-    {
-        "id_oferta": "PIN104-2023-1-2",
-        "codigo_curso": "PIN104",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -56302,60 +55997,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN116-2023-1-3
-    {
-        "id_oferta": "PIN116-2023-1-3",
-        "codigo_curso": "PIN116",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // QUI100-2023-1-1
-    {
-        "id_oferta": "QUI100-2023-1-1",
-        "codigo_curso": "QUI100",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 1,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // QUI100-2023-1-2
     {
         "id_oferta": "QUI100-2023-1-2",
@@ -56414,77 +56055,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI102-2023-1-2
+    // QUI102-2023-1-1
     {
-        "id_oferta": "QUI102-2023-1-2",
+        "id_oferta": "QUI102-2023-1-1",
         "codigo_curso": "QUI102",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 2,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // QUI103-2023-1-1
-    {
-        "id_oferta": "QUI103-2023-1-1",
-        "codigo_curso": "QUI103",
         "anio": 2023,
         "semestre": 1,
         "seccion": 1,
         "rut_docentes": ["12272095-0"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // QUI119-2023-1-3
-    {
-        "id_oferta": "QUI119-2023-1-3",
-        "codigo_curso": "QUI119",
-        "anio": 2023,
-        "semestre": 1,
-        "seccion": 3,
-        "rut_docentes": ["12272095-0"],
-        "modalidad": "Taller",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -56503,15 +56082,69 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // QUI122-2023-1-2
+    // QUI103-2023-1-2
     {
-        "id_oferta": "QUI122-2023-1-2",
-        "codigo_curso": "QUI122",
+        "id_oferta": "QUI103-2023-1-2",
+        "codigo_curso": "QUI103",
         "anio": 2023,
         "semestre": 1,
         "seccion": 2,
         "rut_docentes": ["12272095-0"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI119-2023-1-2
+    {
+        "id_oferta": "QUI119-2023-1-2",
+        "codigo_curso": "QUI119",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 2,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI122-2023-1-3
+    {
+        "id_oferta": "QUI122-2023-1-3",
+        "codigo_curso": "QUI122",
+        "anio": 2023,
+        "semestre": 1,
+        "seccion": 3,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -56557,69 +56190,69 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ALI108-2023-2-1
+    // ALI108-2023-2-2
     {
-        "id_oferta": "ALI108-2023-2-1",
+        "id_oferta": "ALI108-2023-2-2",
         "codigo_curso": "ALI108",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI112-2023-2-1
+    {
+        "id_oferta": "ALI112-2023-2-1",
+        "codigo_curso": "ALI112",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["25864112-4"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ALI116-2023-2-1
+    {
+        "id_oferta": "ALI116-2023-2-1",
+        "codigo_curso": "ALI116",
         "anio": 2023,
         "semestre": 2,
         "seccion": 1,
         "rut_docentes": ["17411599-0"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI112-2023-2-3
-    {
-        "id_oferta": "ALI112-2023-2-3",
-        "codigo_curso": "ALI112",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["25864112-4"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ALI116-2023-2-3
-    {
-        "id_oferta": "ALI116-2023-2-3",
-        "codigo_curso": "ALI116",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17411599-0"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -56669,42 +56302,46 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE102-2023-2-3
+    // ATE102-2023-2-2
     {
-        "id_oferta": "ATE102-2023-2-3",
+        "id_oferta": "ATE102-2023-2-2",
         "codigo_curso": "ATE102",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE109-2023-2-1
+    // ATE109-2023-2-3
     {
-        "id_oferta": "ATE109-2023-2-1",
+        "id_oferta": "ATE109-2023-2-3",
         "codigo_curso": "ATE109",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Virtual",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -56723,93 +56360,81 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE114-2023-2-3
+    // ATE114-2023-2-2
     {
-        "id_oferta": "ATE114-2023-2-3",
+        "id_oferta": "ATE114-2023-2-2",
         "codigo_curso": "ATE114",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
+        "modalidad": "Seminario",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ATE122-2023-2-1
+    // ATE122-2023-2-2
     {
-        "id_oferta": "ATE122-2023-2-1",
+        "id_oferta": "ATE122-2023-2-2",
         "codigo_curso": "ATE122",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["16657871-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // ATE140-2023-2-1
+    {
+        "id_oferta": "ATE140-2023-2-1",
+        "codigo_curso": "ATE140",
         "anio": 2023,
         "semestre": 2,
         "seccion": 1,
         "rut_docentes": ["16657871-K"],
-        "modalidad": "Presencial",
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // ATE140-2023-2-3
-    {
-        "id_oferta": "ATE140-2023-2-3",
-        "codigo_curso": "ATE140",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["16657871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -56841,6 +56466,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // BIO101-2023-2-1
+    {
+        "id_oferta": "BIO101-2023-2-1",
+        "codigo_curso": "BIO101",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["17587735-5"],
+        "modalidad": "Presencial",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
             }
         ],
         "horarios": []
@@ -57000,37 +56652,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // BIO104-2023-2-1
-    {
-        "id_oferta": "BIO104-2023-2-1",
-        "codigo_curso": "BIO104",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["19853871-K"],
-        "modalidad": "Taller",
-        "evaluacion": [
-            {
-                "nombre": "Control 1",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Control 2",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Tarea",
-                "ponderacion": 0.25
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.25
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // BIO104-2023-2-2
     {
         "id_oferta": "BIO104-2023-2-2",
@@ -57143,15 +56764,69 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FEN100-2023-2-1
+    // CHI101-2023-2-3
     {
-        "id_oferta": "FEN100-2023-2-1",
+        "id_oferta": "CHI101-2023-2-3",
+        "codigo_curso": "CHI101",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["26191570-7"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FEN100-2023-2-2
+    {
+        "id_oferta": "FEN100-2023-2-2",
         "codigo_curso": "FEN100",
         "anio": 2023,
         "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["17544694-K"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // FIL100-2023-2-1
+    {
+        "id_oferta": "FIL100-2023-2-1",
+        "codigo_curso": "FIL100",
+        "anio": 2023,
+        "semestre": 2,
         "seccion": 1,
-        "rut_docentes": ["12720361-K"],
-        "modalidad": "Presencial",
+        "rut_docentes": ["17473475-5"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -57197,54 +56872,31 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // FIL100-2023-2-3
+    // FIS101-2023-2-2
     {
-        "id_oferta": "FIL100-2023-2-3",
-        "codigo_curso": "FIL100",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17473475-5"],
-        "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // FIS101-2023-2-1
-    {
-        "id_oferta": "FIS101-2023-2-1",
+        "id_oferta": "FIS101-2023-2-2",
         "codigo_curso": "FIS101",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["15966356-6"],
-        "modalidad": "Presencial",
+        "seccion": 2,
+        "rut_docentes": ["16393141-9"],
+        "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Control 1",
+                "ponderacion": 0.25
             },
             {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -57394,15 +57046,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // ICV102-2023-2-2
+    // ICV102-2023-2-3
     {
-        "id_oferta": "ICV102-2023-2-2",
+        "id_oferta": "ICV102-2023-2-3",
         "codigo_curso": "ICV102",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["18393864-9"],
-        "modalidad": "Taller",
+        "modalidad": "Presencial",
         "evaluacion": [
             {
                 "nombre": "Control 1",
@@ -57715,6 +57367,33 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // JAP101-2023-2-3
+    {
+        "id_oferta": "JAP101-2023-2-3",
+        "codigo_curso": "JAP101",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["19001845-8"],
+        "modalidad": "Virtual",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // MAT104-2023-2-1
     {
         "id_oferta": "MAT104-2023-2-1",
@@ -57920,33 +57599,6 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PED100-2023-2-1
-    {
-        "id_oferta": "PED100-2023-2-1",
-        "codigo_curso": "PED100",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["8178061-7"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
     // PED100-2023-2-3
     {
         "id_oferta": "PED100-2023-2-3",
@@ -58086,15 +57738,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PED107-2023-2-3
+    // PED107-2023-2-2
     {
-        "id_oferta": "PED107-2023-2-3",
+        "id_oferta": "PED107-2023-2-2",
         "codigo_curso": "PED107",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["17564295-1"],
-        "modalidad": "Taller",
+        "seccion": 2,
+        "rut_docentes": ["8178061-7"],
+        "modalidad": "Seminario",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -58113,13 +57765,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF105-2023-2-1
+    // PEF105-2023-2-2
     {
-        "id_oferta": "PEF105-2023-2-1",
+        "id_oferta": "PEF105-2023-2-2",
         "codigo_curso": "PEF105",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 2,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Taller",
         "evaluacion": [
@@ -58140,6 +57792,64 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
+    // PEF105-2023-2-3
+    {
+        "id_oferta": "PEF105-2023-2-3",
+        "codigo_curso": "PEF105",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEF106-2023-2-1
+    {
+        "id_oferta": "PEF106-2023-2-1",
+        "codigo_curso": "PEF106",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["20902826-3"],
+        "modalidad": "Seminario",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
     // PEF106-2023-2-2
     {
         "id_oferta": "PEF106-2023-2-2",
@@ -58149,33 +57859,6 @@ db.offerings.insertMany([
         "seccion": 2,
         "rut_docentes": ["20902826-3"],
         "modalidad": "Presencial",
-        "evaluacion": [
-            {
-                "nombre": "Certamen 1",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Certamen 2",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.4
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEF106-2023-2-3
-    {
-        "id_oferta": "PEF106-2023-2-3",
-        "codigo_curso": "PEF106",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 3,
-        "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
         "evaluacion": [
             {
                 "nombre": "Certamen 1",
@@ -58225,15 +57908,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEF107-2023-2-2
+    // PEF107-2023-2-3
     {
-        "id_oferta": "PEF107-2023-2-2",
+        "id_oferta": "PEF107-2023-2-3",
         "codigo_curso": "PEF107",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["20902826-3"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -58252,13 +57935,13 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL100-2023-2-1
+    // PEL100-2023-2-3
     {
-        "id_oferta": "PEL100-2023-2-1",
+        "id_oferta": "PEL100-2023-2-3",
         "codigo_curso": "PEL100",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 1,
+        "seccion": 3,
         "rut_docentes": ["6692662-1"],
         "modalidad": "Taller",
         "evaluacion": [
@@ -58283,41 +57966,14 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEL105-2023-2-2
+    // PEL105-2023-2-3
     {
-        "id_oferta": "PEL105-2023-2-2",
+        "id_oferta": "PEL105-2023-2-3",
         "codigo_curso": "PEL105",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["6692662-1"],
-        "modalidad": "Híbrida",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PEM101-2023-2-1
-    {
-        "id_oferta": "PEM101-2023-2-1",
-        "codigo_curso": "PEM101",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["12485806-2"],
         "modalidad": "Presencial",
         "evaluacion": [
             {
@@ -58337,15 +57993,15 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PEM104-2023-2-3
+    // PEM101-2023-2-2
     {
-        "id_oferta": "PEM104-2023-2-3",
-        "codigo_curso": "PEM104",
+        "id_oferta": "PEM101-2023-2-2",
+        "codigo_curso": "PEM101",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 3,
+        "seccion": 2,
         "rut_docentes": ["12485806-2"],
-        "modalidad": "Híbrida",
+        "modalidad": "Virtual",
         "evaluacion": [
             {
                 "nombre": "Informe",
@@ -58358,6 +58014,37 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PEM104-2023-2-1
+    {
+        "id_oferta": "PEM104-2023-2-1",
+        "codigo_curso": "PEM104",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["12485806-2"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -58391,54 +58078,27 @@ db.offerings.insertMany([
     },
 
     /*--------------------------------------------------------------------------------------------------*/
-    // PIN101-2023-2-2
+    // PIN101-2023-2-3
     {
-        "id_oferta": "PIN101-2023-2-2",
+        "id_oferta": "PIN101-2023-2-3",
         "codigo_curso": "PIN101",
         "anio": 2023,
         "semestre": 2,
-        "seccion": 2,
+        "seccion": 3,
         "rut_docentes": ["25874123-4"],
         "modalidad": "Híbrida",
         "evaluacion": [
             {
-                "nombre": "Informe",
-                "ponderacion": 0.2
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
             },
             {
-                "nombre": "Presentación",
+                "nombre": "Certamen 2",
                 "ponderacion": 0.3
             },
             {
                 "nombre": "Examen",
-                "ponderacion": 0.5
-            }
-        ],
-        "horarios": []
-    },
-
-    /*--------------------------------------------------------------------------------------------------*/
-    // PIN105-2023-2-1
-    {
-        "id_oferta": "PIN105-2023-2-1",
-        "codigo_curso": "PIN105",
-        "anio": 2023,
-        "semestre": 2,
-        "seccion": 1,
-        "rut_docentes": ["25874123-4"],
-        "modalidad": "Virtual",
-        "evaluacion": [
-            {
-                "nombre": "Informe",
-                "ponderacion": 0.2
-            },
-            {
-                "nombre": "Presentación",
-                "ponderacion": 0.3
-            },
-            {
-                "nombre": "Examen",
-                "ponderacion": 0.5
+                "ponderacion": 0.4
             }
         ],
         "horarios": []
@@ -58466,6 +58126,64 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.4
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN105-2023-2-3
+    {
+        "id_oferta": "PIN105-2023-2-3",
+        "codigo_curso": "PIN105",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 3,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Taller",
+        "evaluacion": [
+            {
+                "nombre": "Informe",
+                "ponderacion": 0.2
+            },
+            {
+                "nombre": "Presentación",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // PIN117-2023-2-1
+    {
+        "id_oferta": "PIN117-2023-2-1",
+        "codigo_curso": "PIN117",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 1,
+        "rut_docentes": ["25874123-4"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Control 1",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Control 2",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Tarea",
+                "ponderacion": 0.25
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.25
             }
         ],
         "horarios": []
@@ -58547,6 +58265,33 @@ db.offerings.insertMany([
             {
                 "nombre": "Examen",
                 "ponderacion": 0.5
+            }
+        ],
+        "horarios": []
+    },
+
+    /*--------------------------------------------------------------------------------------------------*/
+    // QUI101-2023-2-2
+    {
+        "id_oferta": "QUI101-2023-2-2",
+        "codigo_curso": "QUI101",
+        "anio": 2023,
+        "semestre": 2,
+        "seccion": 2,
+        "rut_docentes": ["12272095-0"],
+        "modalidad": "Híbrida",
+        "evaluacion": [
+            {
+                "nombre": "Certamen 1",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Certamen 2",
+                "ponderacion": 0.3
+            },
+            {
+                "nombre": "Examen",
+                "ponderacion": 0.4
             }
         ],
         "horarios": []

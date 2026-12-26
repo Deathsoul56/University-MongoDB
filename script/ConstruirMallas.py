@@ -174,6 +174,7 @@ class Constructor:
 
     def construir(self, doc):
         cod = doc["codigo_carrera"]
+        self._cod = cod
         stem = cod in STEM
         labs = LABS.get(cod, 0)
         fijos = codigos_fijos(cod)
@@ -317,6 +318,13 @@ class Constructor:
     def _elegible(self, c, s, colocado):
         if c in EXCLUSIVOS and s < SEM_MIN_EXCLUSIVO:
             return False
+        dep = self.cursos[c]["departamento"]
+        if dep != self._cod and not self.prereqs(c):
+            # un curso básico ajeno no se agrega después de uno más avanzado de la misma materia
+            n = int(c[len(dep):])
+            if any(self.cursos[d]["departamento"] == dep and int(d[len(dep):]) > n and ds < s
+                   for d, ds in colocado.items()):
+                return False
         if any(c in self.prereqs(d) and ds <= s for d, ds in colocado.items()):
             return False
         return all(colocado.get(p, 99) < s for p in self.prereqs(c) if p in colocado or p in self._pendientes)

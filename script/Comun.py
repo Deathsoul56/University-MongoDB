@@ -27,7 +27,8 @@ DIR_CATALOGOS = RAIZ / "Catalogos"
 SEPARADOR = "/*" + "-" * 98 + "*/"
 
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
-DB_NAME = os.environ.get("MONGO_DB", "university")
+DB_OFICIAL = "university"
+DB_NAME = os.environ.get("MONGO_DB", DB_OFICIAL)
 
 # Colección (en inglés) -> archivo de respaldo en `Base Datos/` (nombre sin extensión, en español).
 COLECCIONES = {
@@ -72,10 +73,10 @@ def agregar_args_db(ap, db_por_defecto=DB_NAME):
 
 
 def exigir_confirmacion(db_nombre, yes, accion="modifica"):
-    """Protege la base `university`: las operaciones que la modifican piden --yes."""
-    if db_nombre == "university" and not yes:
-        sys.exit(f"Esto {accion} `university`. Repite el comando con --yes para confirmar "
-                 f"(o usa --db university_test).")
+    """Protege la base oficial: las operaciones que la modifican piden --yes."""
+    if db_nombre == DB_OFICIAL and not yes:
+        sys.exit(f"Esto {accion} `{DB_OFICIAL}`. Repite el comando con --yes para confirmar "
+                 f"(o indica otra base con --db NOMBRE).")
 
 
 def conectar(db_nombre=DB_NAME, uri=MONGO_URI, ping=True):

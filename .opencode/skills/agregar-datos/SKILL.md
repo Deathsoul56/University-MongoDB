@@ -46,9 +46,9 @@ insertar (las plantillas lo traen porque imitan a los archivos de datos).
 
 Después de editar un `.js` a mano, recarga y valida:
 ```powershell
-py "script/CargarDatos.py" --db university_test   # primero en una base de prueba
-py "script/Validaciones.py" --db university_test
-py "script/CargarDatos.py" --db university --yes  # solo cuando valide
+py "script/CargarDatos.py" --yes   # carga la base oficial university
+py "script/Validaciones.py"        # valida university
+# Para probar sin tocar la oficial, agrega --db NOMBRE a ambos comandos.
 py "script/Validaciones.py"
 ```
 

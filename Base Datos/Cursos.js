@@ -11,7 +11,7 @@ db.courses.insertMany([
         "nombre": "Introducción a las Matemáticas",
         "departamento": "MAT",
         "creditos": 30,
-        "electivo": "no",
+        "electivo": "si",
         "pre_requisito": null
     },
 
@@ -5104,7 +5104,7 @@ db.courses.insertMany([
         "nombre": "Diseño Teatral: Escenografía, Iluminación y Vestuario",
         "departamento": "ATE",
         "creditos": 30,
-        "electivo": "no",
+        "electivo": "si",
         "pre_requisito": null
     },
 
@@ -5181,7 +5181,7 @@ db.courses.insertMany([
         "nombre": "Taller Diseño Escénico",
         "departamento": "ATE",
         "creditos": 30,
-        "electivo": "no",
+        "electivo": "si",
         "pre_requisito": null
     },
 
@@ -6061,7 +6061,7 @@ db.courses.insertMany([
         "nombre": "Introducción al Comentario de Textos Dramáticos-Teatrales",
         "departamento": "PEL",
         "creditos": 30,
-        "electivo": "no",
+        "electivo": "si",
         "pre_requisito": null
     },
 
@@ -6072,7 +6072,7 @@ db.courses.insertMany([
         "nombre": "Latín",
         "departamento": "PEL",
         "creditos": 30,
-        "electivo": "no",
+        "electivo": "si",
         "pre_requisito": null
     },
 

@@ -1,5 +1,5 @@
 ﻿codigo_curso;nombre;electivo;pre_requisito;pre_requisito_nombres
-MAT100;Introducción a las Matemáticas;no;;
+MAT100;Introducción a las Matemáticas;si;;
 MAT101;Aritmética y Combinatoria;no;MAT100;Introducción a las Matemáticas
 MAT102;Teoría de Números;no;MAT101;Aritmética y Combinatoria
 MAT103;Cálculo I;no;;
@@ -462,14 +462,14 @@ ATE143;Apreciación y Teorías del Arte;no;;
 ATE144;Taller de Escenotécnica;no;;
 ATE145;Taller de Maquillaje y Caracterización;no;;
 ATE146;Teatro Chileno y Latinoamericano;no;;
-ATE147;Diseño Teatral: Escenografía, Iluminación y Vestuario;no;;
+ATE147;Diseño Teatral: Escenografía, Iluminación y Vestuario;si;;
 ATE148;Teatro y Educación;si;;
 ATE149;Teoría y Estética Teatral;no;;
 ATE150;Taller de Música y Sonoridad Escénica;no;;
 ATE151;Taller de Radio, Doblaje y Locución;si;;
 ATE152;Dirección Teatral;si;ATE126;Taller de Dirección
 ATE153;Taller de Montaje Teatral;si;ATE129;Puesta en Escena
-ATE154;Taller Diseño Escénico;no;;
+ATE154;Taller Diseño Escénico;si;;
 ATE155;Taller Gestión y Producción;si;;
 ENG100;Ingles I;si;;
 ENG101;Ingles II;si;ENG100;Ingles I
@@ -549,8 +549,8 @@ PEL130;Didáctica de la Producción del Discurso Oral;si;PEL122;Didáctica de la
 PEL131;Didáctica Multicultural;si;;
 PEL132;Español Académico para la Pedagogía;no;;
 PEL133;Introducción al Comentario de Textos Liricos;no;;
-PEL134;Introducción al Comentario de Textos Dramáticos-Teatrales;no;;
-PEL135;Latín;no;;
+PEL134;Introducción al Comentario de Textos Dramáticos-Teatrales;si;;
+PEL135;Latín;si;;
 PEL136;Literatura Hispanoamericana Contemporánea;no;;
 PEL137;Lingüística General;no;;
 PEL138;Lingüística Cultural;no;;

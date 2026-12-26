@@ -2,13 +2,12 @@
 Carga los archivos de `Base Datos/` (uno por colección: Alumnos, Docentes, Cursos, Funcionarios,
 Departamentos, Carreras, Ofertas e Inscripciones) en una base de MongoDB.
 
-Es el equivalente en Python de ejecutar los .js con mongosh, pero permite elegir la base
-de destino, por ejemplo una de pruebas, sin tocar `university`.
+Es el equivalente en Python de ejecutar los .js con mongosh. La base de destino es `university`
+por defecto (o la indicada en `MONGO_DB`) y se puede cambiar con `--db`.
 
 Uso:
-  py "script/CargarDatos.py" --db university_test
-  py "script/CargarDatos.py" --db university_test --origen "C:/ruta/a/otra/carpeta"
-  py "script/CargarDatos.py" --db university --yes      # reemplaza los datos reales
+  py "script/CargarDatos.py" --yes                     # reemplaza los datos de university
+  py "script/CargarDatos.py" --db otra_base --origen "C:/ruta/a/otra/carpeta"
 
 Antes de cargar vacía las colecciones de la base de destino.
 """
@@ -25,8 +24,7 @@ a_bson = C.a_bson
 def main():
     C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--db", required=True, help="Base de destino (ej. university_test).")
-    ap.add_argument("--uri", default=C.MONGO_URI)
+    C.agregar_args_db(ap)
     ap.add_argument("--origen", type=Path, default=C.DIR_JS, help="Carpeta con los .js. Por defecto: Base Datos.")
     ap.add_argument("--yes", action="store_true", help="Confirma que se puede reemplazar la base `university`.")
     args = ap.parse_args()
@@ -42,7 +40,7 @@ def main():
         C.insertar(db, coleccion, docs)
         print(f"{args.db}.{coleccion}: {len(docs)} documentos cargados desde {archivo}.js")
     print("\nVuelve a aplicar los esquemas: py \"script/EsquemasMongo.py\" --db " + args.db
-          + (" --yes" if args.db == "university" else ""))
+          + (" --yes" if args.db == C.DB_OFICIAL else ""))
 
 
 if __name__ == "__main__":

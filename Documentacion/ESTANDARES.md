@@ -312,15 +312,15 @@ Se mantiene así:
 ## 9. Validar
 
 ```
-py "script/Validaciones.py"                      # base university
-py "script/Validaciones.py" --db university_test # base de pruebas
+py "script/Validaciones.py"                 # base oficial university
+py "script/Validaciones.py" --db otra_base  # otra base
 ```
 Comprueba todo lo anterior: unicidad y validez de RUT, referencias a `courses`, catálogos, tipos,
 `creditos_aprobados`, horarios, claves en `snake_case`, huecos en los códigos de curso.
 Termina con código de salida distinto de 0 si hay problemas.
 
-Para probar sin riesgo, carga los `.js` en una base aparte:
-`py "script/CargarDatos.py" --db university_test`.
+Para probar sin tocar la oficial, carga los `.js` en una base aparte con
+`py "script/CargarDatos.py" --db NOMBRE`.
 
 ## 9.1 Agregar datos a mano
 

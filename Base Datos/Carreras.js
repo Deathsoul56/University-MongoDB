@@ -38,11 +38,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["ALI101", "PEL102", "PEL107", "PEL115", "PEL135", "PEL134"]
+                "cursos": ["ALI101", "ALI102", "ALI121", "ALI125", "FIL100", "PEL138"]
             },
             {
                 "semestre": 8,
-                "cursos": ["ALI102", "ALI121", "ALI125", "FIL100", "PEL111", "PEL138"]
+                "cursos": ["ALI122", "ALI126", "PEL139", "AVI117", "ATE127", "ATE142"]
             },
             {
                 "semestre": 9,
@@ -194,11 +194,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["AMU100", "ATE144", "ATE147", "AMU118", "ATE118", "ATE107"]
+                "cursos": ["ATE118", "ATE107", "ATE130", "ATE135", "ATE128", "ATE129"]
             },
             {
                 "semestre": 8,
-                "cursos": ["ATE150", "ATE154", "ATE119", "ATE130", "ATE135", "ATE128"]
+                "cursos": ["ATE119", "ATE131", "ATE132", "ATE133", "ATE136", "ATE144"]
             },
             {
                 "semestre": 9,
@@ -298,11 +298,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["BIO132", "QUI126", "BIO130", "FIS106", "BIO118", "BIO123", "CBC105"]
+                "cursos": ["QUI126", "BIO118", "BIO123", "BIO128", "BIO124", "BIO125", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["CBC108", "BIO143", "BIO128", "BIO124", "BIO125", "BIO126", "CBC106"]
+                "cursos": ["CBC108", "BIO126", "BIO127", "BIO129", "BIO132", "BIO130", "CBC106"]
             },
             {
                 "semestre": 9,
@@ -354,7 +354,7 @@ db.programs.insertMany([
             },
             {
                 "semestre": 8,
-                "cursos": ["FEN111", "FEN121", "MAT149", "IND115", "MAT100", "IND116"]
+                "cursos": ["FEN111", "FEN121", "MAT149", "IND115", "IND116", "IND119"]
             },
             {
                 "semestre": 9,
@@ -402,11 +402,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["MAT132", "QUI124", "MAT108", "MAT107", "FIS112", "FIS118", "CBC105"]
+                "cursos": ["QUI124", "FIS112", "FIS118", "FIS120", "FIS121", "MAT132", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["CBC108", "FIS113", "FIS120", "FIS121", "FIS123", "FIS124", "CBC106"]
+                "cursos": ["CBC108", "FIS113", "FIS123", "FIS124", "MAT110", "MAT106", "CBC106"]
             },
             {
                 "semestre": 9,
@@ -454,11 +454,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["FIL100", "FEN100", "ICV111", "ICV108", "ICV109", "ICV112", "CBC105"]
+                "cursos": ["ICV111", "ICV108", "ICV109", "ICV112", "ICV114", "FIS104", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["ICV106", "ICV110", "ICV113", "ICV114", "ICV116", "ICV118", "CBC106"]
+                "cursos": ["ICV106", "ICV110", "ICV113", "ICV116", "ICV118", "MAT133", "CBC106"]
             },
             {
                 "semestre": 9,
@@ -506,11 +506,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["INF107", "FEN100", "IEL103", "IEL107", "IEL109", "IEL111", "CBC105"]
+                "cursos": ["IEL103", "IEL107", "IEL109", "IEL111", "IEL112", "FIS110", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["CBC108", "IEL108", "IEL110", "IEL112", "FIS110", "FIS104", "CBC106"]
+                "cursos": ["CBC108", "IEL108", "IEL110", "FIS104", "MAT133", "CIC101", "CBC106"]
             },
             {
                 "semestre": 9,
@@ -558,11 +558,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["INF103", "IND105", "IND106", "IND108", "IND109", "IND110", "IND113"]
+                "cursos": ["IND105", "IND106", "IND108", "IND109", "IND110", "IND113", "IND114"]
             },
             {
                 "semestre": 8,
-                "cursos": ["IND111", "IND114", "IND115", "IND116", "IND119", "FIS104", "MAT133"]
+                "cursos": ["IND111", "IND115", "IND116", "IND119", "FIS104", "MAT133", "MAT106"]
             },
             {
                 "semestre": 9,
@@ -610,11 +610,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["MAT135", "IND101", "FIS115", "INF109", "INF111", "INF114", "INF116"]
+                "cursos": ["INF109", "INF111", "INF114", "INF116", "INF119", "MAT135", "FIS110"]
             },
             {
                 "semestre": 8,
-                "cursos": ["INF117", "INF119", "INF123", "FIS110", "FIS104", "MAT133", "MAT106"]
+                "cursos": ["INF117", "INF120", "INF121", "INF123", "FIS104", "MAT133", "MAT106"]
             },
             {
                 "semestre": 9,
@@ -662,11 +662,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["MAT121", "INF102", "MAT111", "MAT112", "MAT128", "MAT130", "CBC105"]
+                "cursos": ["MAT111", "MAT112", "MAT121", "MAT128", "MAT130", "MAT131", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["CBC108", "MAT149", "MAT114", "MAT122", "MAT131", "MAT137", "CBC106"]
+                "cursos": ["CBC108", "MAT114", "MAT122", "MAT137", "MAT138", "MAT144", "CBC106"]
             },
             {
                 "semestre": 9,
@@ -874,7 +874,7 @@ db.programs.insertMany([
             },
             {
                 "semestre": 8,
-                "cursos": ["MAT111", "MAT119", "MAT120", "INF100", "MAT134", "MAT141"]
+                "cursos": ["MAT111", "MAT119", "INF100", "MAT134", "MAT141", "MAT109"]
             },
             {
                 "semestre": 9,
@@ -894,7 +894,7 @@ db.programs.insertMany([
         "codigo_carrera": "PIN",
         "nombre": "Pedagogía en Inglés",
         "duracion_semestres": 10,
-        "creditos_totales": 1860,
+        "creditos_totales": 1830,
         "malla": [
             {
                 "semestre": 1,
@@ -922,11 +922,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["PIN114", "PED100", "PEL137", "PEL104", "PEL132", "PEL109"]
+                "cursos": ["PIN114", "PEL137", "PEL104", "PEL132", "PEL109", "PEL118"]
             },
             {
                 "semestre": 8,
-                "cursos": ["PIN115", "PIN121", "PEL110", "PEL118", "PEL121", "PEL124"]
+                "cursos": ["PIN115", "PIN121", "PEL110", "PEL138", "FIL100"]
             },
             {
                 "semestre": 9,
@@ -974,11 +974,11 @@ db.programs.insertMany([
             },
             {
                 "semestre": 7,
-                "cursos": ["QUI125", "BIO114", "FIS110", "QUI109", "FIS107", "FIS115", "CBC105"]
+                "cursos": ["QUI125", "QUI109", "FIS110", "FIS107", "FIS115", "PRI100", "CBC105"]
             },
             {
                 "semestre": 8,
-                "cursos": ["CBC108", "QUI110", "QUI114", "QUI115", "QUI123", "PRI100", "CBC106"]
+                "cursos": ["CBC108", "QUI110", "QUI114", "QUI115", "QUI123", "BIO114", "CBC106"]
             },
             {
                 "semestre": 9,

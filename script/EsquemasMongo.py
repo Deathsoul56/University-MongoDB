@@ -7,8 +7,8 @@ Aplica validación `$jsonSchema` e índices a las colecciones de la base.
 - Índices únicos para los identificadores y multikey/compuestos para las consultas habituales.
 
 Uso:
-  py "script/EsquemasMongo.py" [--db university_test]
-  py "script/EsquemasMongo.py" --db university --yes
+  py "script/EsquemasMongo.py" --yes                # aplica sobre university
+  py "script/EsquemasMongo.py" --db otra_base       # aplica sobre otra base
 
 Es idempotente: se puede ejecutar varias veces.
 """
@@ -195,7 +195,7 @@ INDICES = {
 def main():
     C.configurar_salida()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    C.agregar_args_db(ap, db_por_defecto="university_test")
+    C.agregar_args_db(ap)
     ap.add_argument("--yes", action="store_true", help="Confirma aplicar sobre la base `university`.")
     args = ap.parse_args()
     C.exigir_confirmacion(args.db, args.yes, "aplica validadores e índices sobre")

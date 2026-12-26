@@ -63,14 +63,12 @@ Todos los scripts que usan MongoDB aceptan `--db` y `--uri`. Sus valores por def
 de entorno `MONGO_URI` (por defecto `mongodb://localhost:27017`) y `MONGO_DB` (por defecto `university`).
 
 ```powershell
-# Cargar todos los datos en una base de prueba y validar
-py "script/CargarDatos.py" --db university_test
-py "script/Validaciones.py" --db university_test
-
-# Cargar en la base real (reemplaza los datos) y validar
-py "script/CargarDatos.py" --db university --yes
-py "script/EsquemasMongo.py" --db university --yes
+# Cargar la base oficial university (reemplaza los datos), aplicar esquemas y validar
+py "script/CargarDatos.py" --yes
+py "script/EsquemasMongo.py" --yes
 py "script/Validaciones.py"
+
+# Para usar otra base, agrega --db NOMBRE a los comandos
 
 # Agregar alumnos y docentes generados desde los catalogos
 py "script/NuevoAlumno.py" --n 3 --aplicar --cargar
